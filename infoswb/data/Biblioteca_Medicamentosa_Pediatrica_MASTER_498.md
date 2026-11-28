@@ -6929,6 +6929,14 @@ FICHA 147 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 148. Deferoxamina
+REVISÃO DOCUMENTAL • DEFEROXAMINA (DESFERROXAMINA) • 28/11/2026
+APRESENTAÇÃO NO BRASIL. A Anvisa documenta a transferência de titularidade de Novartis (1.0068.0053) para Masters (1.9453.0002). A Lista de Medicamentos de Referência descreve o pó liofilizado injetável como 500 mg/5 mL. Isso não confirma estoque, situação cadastral atual nem concentração de administração. Não foi possível conferir diretamente as duas bulas vigentes do titular atual; as VP/VPS da Novartis abaixo são históricas. [D1–D4]
+RECONSTITUIÇÃO POR VIA, NÃO POR QUOCIENTE NOMINAL. No Desferal Novartis BR histórico, por frasco de 500 mg de mesilato, as tabelas distinguem EV/SC: água estéril adicionada 5 mL, volume total de 5,3 mL e 95 mg/mL nominais; IM: 2 mL adicionados, volume total de 2,35 mL e 213 mg/mL nominais. Não usar 500/5 ou 500/2 como força pós-preparo. A solução reconstituída EV não é a concentração final da infusão; confira a bula vigente do frasco, a via e o protocolo hospitalar. Não converter sal em base de outra apresentação. [D3, D8]
+INTOXICAÇÃO AGUDA POR FERRO. Emergência hospitalar com CIATox/toxicologista. Avaliar a quantidade de ferro elementar ingerido, evolução clínica e acidose; melhora transitória não exclui toxicidade. A ficha retém 6–12 h e o teto usual do protocolo de Ontário, não universais; o RCH descreve habitualmente 12–16 h em quadros significativos. A taxa inicial não é mantida pelo curso inteiro. Reavaliar cedo e acumular dose conforme protocolo; não deixar que cor da urina ou um ferro sérico durante quelação decida isoladamente a suspensão. [D3, D6, D7]
+SOBRECARGA CRÔNICA NÃO É INTOXICAÇÃO. A quelação citada no PCDT segue hematologia, ferro/ferritina, avaliação orgânica, crescimento e tolerabilidade. Via subcutânea lenta com bomba não equivale a bolo; a via intravenosa contínua tem circunstâncias específicas. Dose média diária e dose por sessão são distintas; a faixa do PCDT para populações mistas não substitui o limite pediátrico específico da fonte. Sobrecarga de alumínio em diálise é contexto separado de nefrologia, sem esquema pediátrico automático. [D3, D5, D8]
+SEGURANÇA. Hipotensão e choque podem ocorrer com infusão EV rápida; monitorar diurese/função renal e pulmões no tratamento agudo, além de visão, audição e crescimento na quelação crônica. O rótulo dos EUA contraindica doença renal grave ou anúria e não estabelece segurança/eficácia abaixo de 3 anos; não aplicar isso como regra brasileira para o contexto dialítico separado nem adiar avaliação urgente pela idade. Nenhum cálculo, prescrição, via universal ou dose nova liberada. [D3, D5, D7, D8]
+
+QUADRO ANTERIOR • REFERÊNCIAS POR CONTEXTO • NÃO USAR COMO RECEITA
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -6971,6 +6979,14 @@ Tratamento da intoxicação aguda grave por ferro e sobrecarga crônica de ferro
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] OntarioPoisonCentre - Deferoxamine,2024 (ontariopoisoncentre.ca)
 [S2] NovartisCanadá - Desferal, monografia (novartis.com)
+[D1] Anvisa, IN 428/2026, Anexo V: alteração do número de registro da LMR por transferência: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9428&cod_modulo=310&link=S&numeroAto=00000428&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2026
+[D2] Anvisa, voto ROP 3/2026: Novartis → Masters; identificação da apresentação: https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos/2026/rop-3.2026/2-2-dire-2.pdf
+[D3] Novartis Brasil, VPS5 do Desferal, aprovada em 07/04/2021: fonte histórica, tabelas 1 e 2: https://portal.novartis.com.br/medicamentos/wp-content/uploads/2021/10/Bula-DESFERAL-Po-Liofilizado-para-Solucao-Injetavel-Medico.pdf
+[D4] Novartis Brasil, VP4 do Desferal: fonte histórica do titular anterior: https://portal.novartis.com.br/medicamentos/wp-content/uploads/2021/10/Bula-DESFERAL-Po-Liofilizado-para-Solucao-Injetavel-Paciente.pdf
+[D5] Ministério da Saúde, PCDT Sobrecarga de Ferro, Portaria Conjunta 38/2026; seção mesilato de desferroxamina: https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrecarga-de-ferro
+[D6] Ontario Poison Centre: intoxicação por ferro; diretriz canadense: https://www.ontariopoisoncentre.ca/siteassets/pdfs/english/protocols/deferoxamine.pdf
+[D7] Royal Children’s Hospital: intoxicação por ferro na criança, manejo e monitorização: https://www.rch.org.au/clinicalguide/guideline_index/Iron_Poisoning/
+[D8] DailyMed, Desferal EUA, revisão 06/2025, §§ 2.3, 4 e 8.4; não substituir bula brasileira: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7174843-5965-49fc-b842-f7eff7b48bbc
 FICHA 148 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 160
 ```
