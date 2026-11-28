@@ -7059,6 +7059,13 @@ FICHA 149 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 150. Deltametrina
+DELTAMETRINA • APRESENTAÇÕES, SITUAÇÃO REGULATÓRIA E SEGURANÇA • 28/11/2026
+Deltametril® (MedQuímica, 1.0917.0047) xampu de deltametrina 0,2 mg/mL, frasco 100 mL: registro Inativo no cadastro da Anvisa consultado. O esquema de xampu abaixo é histórico e não deve ser usado para prescrever ou substituir outro produto. Deltametril D® é um dispositivo com dimeticona 4%, não é deltametrina; a faixa etária do dispositivo não se aplica ao medicamento. [D1–D3]
+Deltalab® (Multilab, 1.1819.0006) consta Ativo no cadastro. A apresentação identificada pelo fabricante é loção corporal de deltametrina 0,2 mg/mL, 100 mL (1.1819.0006.001-6), para uso externo no corpo, não no rosto ou couro cabeludo. As cópias de VP/VPS de 15/12/2025 não definem idade mínima numérica; isso não autoriza uso neonatal, em lactentes ou por extrapolação. A VP cita ftiríase, escabiose e infestação por carrapatos na seção de indicações, ao passo que a VPS também menciona pediculose e distingue xampu. Não estender a loção corporal ao couro cabeludo. [D1,D4–D6]
+Para as apresentações líquidas documentadas, 0,2 mg/mL = 20 mg/100 mL = 0,02% massa/volume; não é 0,2% nem mg/g. Não converter formulações sem a base da porcentagem e não substituir medicamento humano por produto agrícola, veterinário, doméstico ou de controle vetorial. Nenhum cálculo, prescrição automática ou dose nova nesta revisão. [D2,D4,D7]
+Loção Deltalab: evitar olhos, mucosas e pele ferida ou queimada; as bulas citam contraindicação por hipersensibilidade, alergia respiratória e condições de maior absorção. Se houver ingestão, não provoque vômito como medida de descontaminação. Procure avaliação e orientação do CIATox (0800 722 6001), com a embalagem. A orientação de induzir vômito presente nas cópias de bula não é adotada; a diretriz do Ministério da Saúde recomenda contra a prática. [D5,D6,D8,D9]
+
+QUADRO POR PRODUTO • DELTAMETRIL XAMPU: DOCUMENTO HISTÓRICO, NÃO USAR COMO RECEITA
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7090,6 +7097,15 @@ Tratamento tópico da pediculose do couro cabeludo e ftiríase.
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] Medquímica - Deltametril,xampu (img.drogasil.com.br)
 [S2] Multilab - Deltalab,loção (multilab.com.br)
+[D1] Anvisa • dados abertos de registro, consulta em 28/11/2026: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[D2] MedQuímica • bula histórica Deltametril xampu: https://img.drogasil.com.br/raiadrogasil_bula/Deltametril.pdf
+[D3] MedQuímica • Deltametril D é dimeticona, não deltametrina: https://medquimica.ind.br/produto/deltametril-d-4/
+[D4] Multilab • Deltalab, apresentação identificada: https://www.multilab.com.br/produtos/isentos-de-prescricao/deltalab/
+[D5] Multilab • VP Deltalab de 15/12/2025, PDF em espelho: https://www.sara.com.br/bula-do-paciente-deltalab-02mgml-com-100ml-de-emulsao-topica-multilab/7896472500253/pdf
+[D6] Multilab • VPS Deltalab de 15/12/2025, texto em espelho: https://bulapedia.com/guia/deltalab/multilab/profissional/
+[D7] Anvisa • D06 deltametrina, usos não medicamentosos: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/agrotoxicos/monografias/monografias-autorizadas/d/4273json-file-1/%40%40download/file
+[D8] Ministério da Saúde • diretriz de intoxicações, capítulos 1 e 5: https://www.gov.br/conitec/pt-br/midias/protocolos/publicacoes_ms/20210113_diretrizes_intoxicacoes_agudas_agrotoxicos.pdf
+[D9] Anvisa • Disque-Intoxicação: https://www.gov.br/anvisa/pt-br/assuntos/agrotoxicos/disque-intoxicacao
 FICHA 150 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 162
 ```
