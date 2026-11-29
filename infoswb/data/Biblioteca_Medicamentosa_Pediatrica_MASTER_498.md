@@ -7168,6 +7168,14 @@ FICHA 151 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 152. Desmopressina
+REVISÃO DOCUMENTAL BRASILEIRA • 28/11/2026
+DDAVP comprimido oral (Ferring, 1.2876.0015): 0,1 mg ou 0,2 mg de acetato por comprimido, equivalentes a 0,089 mg e 0,178 mg de desmopressina. O sulco não assegura duas doses iguais. A bula oral inclui diabetes insípido central, enurese noturna primária a partir de 5 anos com capacidade normal de concentração urinária e noctúria em adultos. Noctúria adulta não equivale a enurese pediátrica.
+Via intranasal: o PCDT brasileiro do diabetes insípido descreve 0,1 mg/mL (100 mcg/mL), solução com cânula graduada e spray com 10 mcg por jato. O dispositivo da solução e o spray não são intercambiáveis; não estimar fração de jato. Não usar spray nasal para enurese. Não converter doses entre vias por fator fixo. Recém-nascidos, lactentes e pacientes com sede comprometida exigem avaliação especializada.
+DDAVP injetável 4 mcg/mL de acetato (3,56 mcg/mL de desmopressina), ampola de 1 mL na VP Ferring. As vias dependem da indicação: não usar uma via descrita para teste renal como via de hemostasia. Não confundir com DDAVP Hemo 15 mcg/mL de acetato (13,4 mcg/mL declarados de base livre; IV/SC, rotulado para uso adulto no documento consultado). A mesma substância e o mesmo volume da ampola não tornam essas apresentações intercambiáveis.
+Hemofilia A e doença de von Willebrand: confirmar diagnóstico, subtipo, contexto do sangramento e resposta individual com hematologia. A janela etária e o regime da bula norte-americana não definem elegibilidade pediátrica no Brasil. Para von Willebrand a diretriz ASH/ISTH/NHF/WFH geralmente contraindica desmopressina antes dos 2 anos, no tipo 2B, no tipo 3 por falta de eficácia e como monoterapia cirúrgica em procedimentos maiores. Não usar a faixa estrangeira a partir de 3 meses como recomendação geral. As doses, vias, diluições e volumes dos produtos hemostáticos não devem ser extrapolados.
+Água e sódio: a bula oral orienta restringir líquidos de 1 hora antes até pelo menos 8 horas após a tomada para enurese primária ou noctúria. Não aplicar essa restrição ao tratamento de diabetes insípido: o RCH orienta acesso a água e acompanhamento especializado se a sede estiver comprometida; o Ministério da Saúde orienta monitorar diurese e sódio e sugere início e titulação em internação. Retenção de água pode causar hiponatremia, convulsões e coma. Conferir bula, função renal e medicamentos concomitantes; não transpor contraindicações e monitorização entre jurisdições e produtos.
+Não foi confirmada apresentação brasileira de liofilizado sublingual ou spray nasal hemostático concentrado nas fontes revisadas. Não presumir registro ou estoque. Nenhuma dose, conversão de via ou cálculo de prescrição foi habilitado.
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7184,24 +7192,9 @@ VO: 0,2 mg ao deitar; se necessário, aumentar para 0,4 mg à noite. Tratar por 
 suspender por pelo menos 1 semana para reavaliar necessidade. Sem resposta em 4 semanas com
 ajuste adequado: interromper. [S1]
 Restringir líquidos desde 1 hora antes até 8 horas após a dose; não utilizar via nasal para enurese.
-Hemorragias leves na
-hemofilia A e doença de von
-Willebrand tipo 1 responsiva
-≥3 meses; resposta ao teste
-documentada
-Administrar 0,3 mcg/kg de peso real, máximo 20 mcg, EV. Diluir em SF 0,9%: 10 mL se peso ≤10
-kg; 50 mL se >10 kg. Infundir em 15-30 minutos; em procedimento, administrar 30 minutos antes.
-Se necessário, repetir após 8-12 horas e depois 1 vez/dia conforme FVIII/VWF e resposta clínica.
-[S2]
-Confirmar responsividade; evitar von Willebrand tipo 2B. Monitorar sódio e balanço hídrico;
-repetições frequentes causam taquifilaxia.
-Diabetes insípido central -
-liofilizado sublingual
-2-17 anos; endocrinologia
-RESTRIÇÃO / CONTEXTO ESPECÍFICO
-Iniciar 60 mcg sublinguais a cada 8 horas; manutenção 60-120 mcg a cada 8 horas, conforme
-diurese e natremia. Uso contínuo. [S3, S4]
-Faixa inicial/manutenção AEP; BNF restringe seu esquema sublingual pediátrico a ≥2 anos.
+HEMOSTASIA • avaliação especializada
+O esquema e a idade mínima da bula estrangeira [S2] não devem ser usados como regra brasileira. Para doença de von Willebrand, consultar a revisão acima sobre subtipo e idade.
+Diabetes insípido central • liofilizado sublingual: referência estrangeira [S3, S4]; apresentação brasileira não confirmada. Sem esquema vigente nesta ficha.
 Diabetes insípido central -
 nasal
 ≥3 meses; solução que permita a
@@ -7210,35 +7203,10 @@ RESTRIÇÃO / CONTEXTO ESPECÍFICO
 3 meses-12 anos: 5-10 mcg/DIA, máximo 20 mcg/dia, em 1-2 aplicações. >12 anos: 10-20 mcg/DIA,
 máximo 40 mcg/dia, em 1-2 aplicações. Ajustar manhã e noite separadamente. [S3]
 Não usar spray de 10 mcg para administrar 5 mcg por estimativa; conferir dispositivo.
-Diabetes insípido central -
-parenteral
-≥12 anos; menores: uso não
-estabelecido na bula
-RESTRIÇÃO / CONTEXTO ESPECÍFICO
-A partir de 12 anos: iniciar 2-4 mcg/DIA EV ou SC, em 1-2 doses; ajustar cada dose à diurese e
-natremia. A faixa citada é o total diário inicial, não 4 mcg duas vezes/dia. Não diluir para esta
-indicação, conforme bula Ferring. Uso contínuo conforme necessidade. [S2, S3]
-De 12 meses a <12 anos, AEP descreve 0,1-1 mcg/DIA em 1-2 doses como orientação não
-padronizada; bula atual não estabelece uso nessa idade. Não converter diretamente entre vias.
-Divergência AEP/bula na dose parenteral de adolescentes: adotado total diário da bula atual.
-Enurese primária - alternativa
-sublingual
->5 anos
-120 mcg sublinguais ao deitar; aumentar, se necessário, até 240 mcg. Reavaliar após 3 meses com
-pausa ≥1 semana. [S3]
-Mesma restrição de líquidos da formulação oral.
-Hemofilia A / von Willebrand
-responsiva - alternativa nasal
-concentrada
->12 anos; hematologia
-RESTRIÇÃO / CONTEXTO ESPECÍFICO
-Solução hemostática 1,5 mg/mL: <50 kg, 150 mcg intranasais; ≥50 kg, 300 mcg (150 mcg em cada
-narina). Usar 30 minutos antes do procedimento; repetição a cada 12 horas por no máximo 2-3
-dias, conforme resposta. [S3]
-Não é o spray de 10 mcg para diabetes insípido; monitorar sódio e atividade hemostática.
-MONITORIZAÇÃO E PRECAUÇÕES Risco de intoxicação hídrica e hiponatremia; controlar sódio e água livre. Contraindicada se depuração <50
-mL/min. A bula parenteral também contraindica uso concomitante com diuréticos de alça ou glicocorticoides sistêmicos/inalados. Lactentes
-exigem endocrinologia.
+Diabetes insípido central • parenteral: não transferir os limites etários e as doses das referências estrangeiras [S2, S3] para a bula brasileira. Indicação, idade, dose e via exigem conferência do produto e do contexto.
+Enurese primária • liofilizado sublingual: referência estrangeira [S3]; apresentação brasileira não confirmada. Sem esquema vigente nesta ficha.
+Alternativa nasal hemostática concentrada: referência estrangeira [S3]; não substituir spray para diabetes insípido. Apresentação brasileira não confirmada.
+MONITORIZAÇÃO E PRECAUÇÕES • ver alertas por indicação, produto e fonte na revisão brasileira acima.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 23)
 Tratamento do diabetes insípido central; enurese noturna primária (a partir de 5 anos); controle de hemorragias leves na hemofilia A e von Willebrand.
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
@@ -7246,6 +7214,14 @@ FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S2] Ferring/DailyMed - DDAVP Injection, bula revisada em 2022 (dailymed.nlm.nih.gov)
 [S3] AEP - Desmopresina, Pediamécum (aeped.es)
 [S4] BNF/NICE - Desmopressin, doses por faixa etária (bnf.nice.org.uk)
+[D1] Ferring • DDAVP, bula do paciente (oral e injetável 4 mcg/mL), §§1, 3, 4, 6: https://www.ferring.com.br/wp-content/uploads/sites/14/2022/09/DDAVP_Bula_Paciente_BUL_DDO_SOL_VP_02-1.pdf
+[D2] Ferring • DDAVP, bula profissional oral, cópia espelhada §§1, 4, 5, 8: https://pill-dev-site-pro-bula-pro.s3.us-east-2.amazonaws.com/7896165600048.pdf
+[D3] Ferring • DDAVP, documentos nasais e Hemo, cópia espelhada: https://img.drogasil.com.br/raiadrogasil_bula/DDAVPFerring.pdf
+[D4] Ministério da Saúde • PCDT Diabete Insípido 2025, §§7.2 e 8: https://www.gov.br/saude/pt-br/assuntos/pcdt/d/diabete-insipido/view
+[D5] RCH Melbourne • diretriz pediátrica, acesso a água e monitorização: https://www.rch.org.au/clinicalguide/guideline_index/Diabetes_insipidus/
+[D6] ASH/ISTH/NHF/WFH • manejo da doença de von Willebrand, recomendações 2 e boas práticas: https://ashpublications.org/bloodadvances/article-pdf/5/1/301/1808484/advancesadv2020003264c.pdf
+[D7] Anvisa • lista de medicamentos de referência, DDAVP 128760015: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
+[D8] Anvisa • comunicado de farmacovigilância da OMS sobre enurese e formulações nasais: https://antigo.anvisa.gov.br/documents/33868/399603/boletim_OMS_06_07.pdf/3042ec4c-d3e8-461c-829c-fa6147520d98
 FICHA 152 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 164
 ```
