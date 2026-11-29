@@ -7080,6 +7080,14 @@ FICHA 150 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 151. Desloratadina
+REVISÃO BRASILEIRA POR APRESENTAÇÃO • 28/11/2026
+Desalex (Organon, 1.0029.0191): xarope oral 0,5 mg/mL, frascos de 60 ou 100 mL com seringa dosadora; comprimido revestido oral de 5 mg, caixas de 10 ou 30. Registro do produto ativo na base Anvisa consultada; não indica estoque nem situação individual de cada embalagem.
+Para alívio sintomático de rinite alérgica (incluindo formas intermitente e persistente) e urticária, a seção 8 do Desalex inclui o xarope desde os 6 meses e o comprimido inteiro a partir dos 12 anos. Menores de 6 meses não têm segurança/eficácia estabelecidas nessa bula. As fronteiras vêm da seção de posologia, não do cabeçalho “acima de”.
+Esalerg Gotas (Aché, 1.0573.0465) e Deconlerg Gotas (Aché, 1.0573.0104): as bulas do paciente de 24/03/2025 documentam, separadamente, solução oral de 1,25 mg/mL, frascos de 10 ou 20 mL, gotejador com 20 gotas/mL e 0,0625 mg/gota. O fator serve apenas para as apresentações descritas. As bulas indicam rinite alérgica e urticária; a VPS vigente das gotas não foi confirmada diretamente. Não deduzir o intervalo exatamente aos 12 anos com base no Desalex: o quadro de gotas escreve “maior de 12 anos”.
+A linha histórica de gotas em concentração de 2,5 mg/mL não foi confirmada para os produtos pesquisados e não deve ser usada como orientação. Não confundir concentração em mg/mL com conteúdo de comprimido orodispersível em mg. Não transpor fatores entre gotejadores, apresentações, fabricantes ou para loratadina.
+Precauções: conferir hipersensibilidade a componentes e história pessoal ou familiar de convulsões. A VP de Esalerg Gotas traz alerta específico para QT longo congênito e antecedentes de arritmia, além de cautelas por outras condições cardíacas e medicamentos. Não derivar ajuste renal ou hepático pediátrico por analogia; conferir a bula exata e o caso.
+As faixas da fonte norte-americana abaixo são referências do respectivo produto e jurisdição, não critério automático de uso no Brasil. Nenhum cálculo, nova dose automatizada, equivalência de produto ou regra de prescrição foi liberado.
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7107,6 +7115,11 @@ Tratamento sintomático da rinite alérgica e urticária crônica (xarope a part
 acima de 12 anos).
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] DailyMed - desloratadine oral solution (dailymed.nlm.nih.gov)
+[D1] Organon • Desalex, bula profissional §§1, 5, 8 e 9: https://organonpro.com/pt-br/wp-content/uploads/sites/4/2026/05/Desalex_bula-profissional.pdf
+[D2] Organon • Desalex, bula do paciente §§1, 4 e 6: https://organonpro.com/pt-br/wp-content/uploads/sites/4/2025/06/desalex_bula_paciente.pdf
+[D3] Aché • Esalerg Gotas, bula do paciente de 24/03/2025 §§1, 4 e 6: https://www.ache.com.br/produto/isentos-de-prescricao/esalerg-gotas/
+[D4] Aché • Deconlerg Gotas, bula do paciente de 24/03/2025 §§1, 4 e 6: https://www.ache.com.br/produto/isentos-de-prescricao/deconlerg-gotas/
+[D5] Anvisa • cadastro de medicamentos, consulta por registro: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
 FICHA 151 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 163
 ```
