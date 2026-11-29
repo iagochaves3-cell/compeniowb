@@ -7280,6 +7280,13 @@ FICHA 154 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 14/09/2026
 
 ```text
 155. Dexclorfeniramina
+REVISÃO DOCUMENTAL — APRESENTAÇÕES, GOTEJADOR E SEGURANÇA
+Cimed (registro indicado na bula 1.4381.0130): solução oral de maleato de dexclorfeniramina 2 mg/5 mL (0,4 mg/mL), frasco de 120 mL com copo-medida graduado. O título da página do fabricante usa “gotas”, mas não caracteriza esta embalagem como frasco gotejador. Medir em mL; não inferir fator de gotas. [D1] [D2] [D3]
+Polaramine (Cosmed, registro 1.7817.0811): nas cópias identificadas da bula, a solução oral em gotas de 2,8 mg/mL, frasco de 20 mL, tem 28 gotas/mL e 0,1 mg de maleato por gota no gotejador correspondente. É sete vezes mais concentrada que a solução de 0,4 mg/mL. Não intercambiar volumes ou aplicar esse fator a outro frasco, marca ou apresentação. Conferir o rótulo e a bula vigentes do produto em mãos. [D4] [D5] [D6]
+Separar solução oral, comprimido de 2 mg, Repetabs de 6 mg de liberação prolongada e creme dermatológico de 10 mg/g. Não transferir a via ou o esquema da solução oral para o creme ou o Repetabs. A lista de referência e a lista de preços não confirmam estoque, vigência do PDF exato ou possibilidade de substituição. [D4] [D6] [D7]
+Na solução Cimed, as duas bulas consultadas contraindicam abaixo de 2 anos e o cabeçalho indica uso acima de 2 anos. A tabela traz faixas de 2 a 6 e de 6 a 12 anos, com 6 anos repetido. A faixa histórica abaixo não resolve a ambiguidade documental. Não automatizar a idade limítrofe ou transferir a faixa etária para outra formulação. A faixa mais alta usa “maiores de 12 anos”. [D2] [D3]
+Na anafilaxia, anti-H1 tem papel adjuvante para sintomas cutâneos. Não substitui nem deve atrasar adrenalina intramuscular; não trata a instabilidade respiratória ou cardiovascular. Nenhum cálculo novo habilitado. [D8]
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7301,6 +7308,14 @@ INDICAÇÕES DO PDF-BASE (registro documental, p. 24)
 Alívio de reações alérgicas agudas, urticária, prurido e rinite alérgica (respeitar faixas etárias).
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] Cimed - maleato de dexclorfeniramina, bula brasileira (cimedremedios.com.br)
+[D1] Cimed — ficha do produto, corpo da página e registro: https://cimedremedios.com.br/remedio/maleato-de-dexclorfeniramina-gotas/
+[D2] Cimed — bula do paciente no fabricante, apresentação e item 6: https://cimedremedios.com.br/wp-content/uploads/2020/03/MALEATO-DE-DEXCLORFENIRAMINA.pdf
+[D3] Cimed — bula profissional, cópia da versão de solução no espelho, seções I, 4 e 8: https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Maleato-de-Dexclorfeniramina-Cimed-Profissional-Consulta-Remedios.pdf
+[D4] Cosmed — bula profissional, cópia no espelho, apresentação, composição e via: https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Polaramine-Profissional-Consulta-Remedios.pdf
+[D5] Cosmed — bula do paciente, cópia no espelho, seção da solução em gotas: https://uploads.consultaremedios.com.br/drug_leaflet/Bula-Polaramine-Paciente-Consulta-Remedios.pdf
+[D6] Anvisa — Lista A de medicamentos de referência, registro 178170811: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
+[D7] CMED — lista de preços por princípio ativo, formas de Polaramine: https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/pdf_conformidade_site_20250707_104547402.pdf
+[D8] World Allergy Organization — orientação de anafilaxia, papel dos anti-H1: https://pmc.ncbi.nlm.nih.gov/articles/pmid/33204386/
 FICHA 155 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 167
 ```
