@@ -7196,27 +7196,28 @@ FICHA 152 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 153. Desonida
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Dermatoses
-inflamatórias leves a
-moderadas; eczema
-infantil; dermatite
-de contato
-Crianças - uso cutâneo
-Desonida 0,05%: aplicar camada fina na área afetada uma vez ao
-dia. Suspender quando houver controle; reduzir frequência conforme
-resposta. A bula não estabelece um número universal de dias. [S1]
-Em crianças, a bula brasileira consultada recomenda uma aplicação
-diária. Cursos repetidos ou extensos exigem reavaliação.
-MONITORIZAÇÃO E PRECAUÇÕES Evitar olhos e aplicação prolongada, extensa ou sob
-fralda/oclusão sem orientação. Não usar isoladamente em infecção cutânea não tratada. Monitorar
-atrofia e absorção sistêmica em lactentes.
+REVISÃO DOCUMENTAL BRASILEIRA • 29/11/2026
+Desonida genérica Aché, 1.0573.0762: gel-creme dermatológico 0,5 mg/g, bisnaga de 30 g. 0,5 mg/g equivale a 0,05% m/m. Não converter para mg/mL nem transferir a equivalência à loção sem rótulo que documente a unidade.
+A bula profissional desse gel-creme o indica nas lesões de dermatite eczematosa aguda ou subaguda com perda de camadas superficiais e descreve uma aplicação diária em crianças. A bula do paciente usa termos mais amplos para as dermatoses; a diferença entre as redações não autoriza ampliar automaticamente a indicação profissional. O cabeçalho diz acima de 3 meses e a contraindicação é para menores de 3 meses; a idade exata de 3 meses não foi liberada por inferência. A frequência não é regra para outras formulações. O tempo de resposta esperado não é a duração do tratamento; uso superior a 2 semanas é advertência de uso prolongado, não curso padrão nem garantia de segurança.
+Adinos simples (Aché, 1.0573.0378) é gel-creme de 0,5 mg/g em bisnagas de 15 g e 30 g no documento do paciente. Não confundir com Adinos Gen, que associa gentamicina. A Germed descreve creme e pomada de 0,5 mg/g, 30 g, como formas distintas; não transferir idade, frequência, indicação ou excipientes sem a bula específica. Apresentação documentada não confirma estoque ou cadastro ativo de cada embalagem.
+Não aplicar nos olhos ou região próxima. A bula do gel-creme contraindica hipersensibilidade e lesões virais, tuberculosas ou sifilíticas. Tratar eventual infecção concomitante e reavaliar resposta. Oclusão, fralda, face e dobras, área extensa e uso prolongado podem aumentar a absorção; crianças exigem atenção a atrofia e efeitos sistêmicos. O rótulo Aché consultado declara proteína do leite como excipiente; conferir a formulação real.
+Desonol creme 0,05% e pomada 0,5 mg/g: a Sanofi comunicou em 22/09/2022 a descontinuação definitiva da fabricação desses dois produtos. Não inferir descontinuação de outras formas ou fabricantes. A fonte Medley antiga é histórica, não sustenta posologia geral vigente.
+O PCDT nacional de Dermatite Atópica de 2025 orienta escolher o corticoide tópico pela idade, local e grau de inflamação; a desonida não integra as opções do Quadro 9. Não confundir indicação de bula, disponibilidade comercial e disponibilização pelo SUS. Nenhum cálculo ou regra de prescrição foi habilitado.
+
+ESQUEMAS POR INDICAÇÃO • CONSULTA POR PRODUTO
+Ver a bula aplicável na revisão acima. A frequência histórica não é recomendação geral.
+MONITORIZAÇÃO E PRECAUÇÕES • Ver advertências por forma, área, idade e duração acima.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 23)
 Dermatoses inflamatórias leves a moderadas, eczema infantil e dermatite de contato.
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] Sanofi Medley - desonida, bula profissional brasileira (uploads.consultaremedios.com.br)
+[D1] Aché • bula do paciente, desonida genérica gel-creme 0,5 mg/g: https://www.ache.com.br/wp-content/uploads/application/pdf/Bula-%E2%80%93-Desonida.pdf
+[D2] Aché • desonida gel-creme, bula profissional BU01, cópia espelhada, §§1, 4, 5 e 8: https://pill-dev-site-pro-bula-pro.s3.us-east-2.amazonaws.com/7896658038402.pdf
+[D3] Aché • Adinos monofármaco, bula do paciente: https://www.ache.com.br/wp-content/uploads/application/pdf/bula-paciente-adinos.pdf
+[D4] Aché • Adinos Gen, produto associado, não equivalente: https://www.ache.com.br/produto/dermomedicamentos/adinos/
+[D5] Germed • creme e pomada apresentados separadamente: https://germedpharma.com.br/produto/desonida/
+[D6] Sanofi • descontinuação de duas apresentações Desonol, setembro de 2022: https://www.sanofi.com.br/pt/noticias/informacoes-de-produtos/2022-09-28-descontinuacao-desonol
+[D7] Ministério da Saúde • PCDT de Dermatite Atópica, Portaria Conjunta 28/2025, Quadro 9 e §6.2.1: https://www.gov.br/saude/pt-br/assuntos/pcdt/d/dermatite-atopica/view
 FICHA 153 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 165
 ```
