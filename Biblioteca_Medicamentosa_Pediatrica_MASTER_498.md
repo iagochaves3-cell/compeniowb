@@ -7200,6 +7200,14 @@ FICHA 153 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 154. Dexametasona
+REVISÃO DOCUMENTAL — FORMA QUÍMICA E CONTEXTO
+Decadron injetável (Aché, registro indicado na bula 1.0573.0302): a ampola de 1 mL rotulada 2 mg/mL contém 2,19 mg de fosfato dissódico por mL, equivalentes a 2,0 mg/mL de dexametasona ácido fosfórico. [D1] [D2]
+No frasco-ampola de 2,5 mL rotulado 4 mg/mL, a bula informa 4,37 mg de fosfato dissódico por mL, equivalentes a 4,0 mg/mL de dexametasona ácido fosfórico; na seção de posologia declara 3,33 mg de dexametasona por mL. Não inferir a equivalência em dexametasona base para a ampola de 2 mg/mL a partir desse arredondamento. [D1] [D2]
+Não intercambiar sal, ácido fosfórico, dexametasona base, elixir oral e acetato. Para converter uma dose em volume, confirmar que protocolo e rótulo expressam a mesma forma química e que o produto é o selecionado. A apresentação injetável brasileira não herda via oral de protocolos estrangeiros; as vias descritas na bula dependem da indicação. Nenhum cálculo novo habilitado.
+Traumatismo cranioencefálico pediátrico grave: a Brain Trauma Foundation não sugere corticosteroides para reduzir a pressão intracraniana ou melhorar o desfecho. Isso não substitui a reposição indicada por supressão ou insuficiência adrenal. Não transpor o esquema de edema vasogênico para TCE. [D3]
+Crupe: no RCH, tosse ladrante isolada sem história de estridor não requer corticoide; estridor, fatores de risco e gravidade orientam a conduta. Não fundir doses entre protocolos. [D4]
+Meningite bacteriana: NICE NG240 trata suspeita forte ou confirmação em maiores de 3 meses, com consulta especializada de 28 dias a 3 meses. Não atrasar antibiótico. A seção 1.8.5 usa atraso menor ou maior que 12 horas e não explicita exatamente 12 horas; essa fronteira não é regra automática. [D5]
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7242,7 +7250,7 @@ refratário. A escolha de corticosteroide e a suspeita de insuficiência adrenal
 choque; não transpor a dose de edema cerebral. [S1] [S2] [R1]
 A indicação original foi conservada; não constitui indicação rotineira de dexametasona com dose
 pediátrica padronizada.
-MONITORIZAÇÃO E PRECAUÇÕES Doses referem-se à dexametasona ativa; conferir equivalência do fosfato no produto. Monitorar glicemia,
+MONITORIZAÇÃO E PRECAUÇÕES Confirme a base química da dose no protocolo e a expressão da concentração na bula do produto; não assuma equivalência entre ácido fosfórico, sal e dexametasona base. Monitorar glicemia,
 PA e infecção. Duração e retirada dependem da causa; não interromper abruptamente tratamento prolongado.
 INDICAÇÕES DO PDF-BASE CORRIGIDO (p. 24)
 Edema cerebral, exacerbação grave de asma, crupe laringotraqueíte viral, meningite bacteriana (adjuvante), choque refratário.
@@ -7253,6 +7261,14 @@ FONTES DO ESQUEMA • REVISÃO FOCAL EM 14/09/2026
 [S4] RCH - Croup, setembro 2024 (rch.org.au)
 [S5] NICE NG 240 - corticosteroides na meningite bacteriana, evidência G4 (2024) (nice.org.uk)
 [R1] NSW Health/ACI ECAT - Croup-like illness (aci.health.nsw.gov.au)
+[D1] Aché — bula profissional, composição e seção 8: https://www.ache.com.br/wp-content/uploads/application/pdf/Bula-Decadron-Injetavel-Hospitalar.pdf
+[D2] Aché — portal da bula do paciente, composição e apresentações: https://www.ache.com.br/produto/sob-prescricao/decadron-injetavel-hospitalar/
+[D3] Brain Trauma Foundation — TCE pediátrico grave, terceira edição: https://braintrauma.org/coma/guidelines/pediatric
+[D4] RCH — crupe, seção de tratamento: https://www.rch.org.au/clinicalguide/guideline_index/Croup_laryngotracheobronchitis/
+[D5] NICE NG240 — recomendações 1.8.1–1.8.5: https://www.nice.org.uk/guidance/ng240/chapter/recommendations
+[D6] CHEO — manual parenteral pediátrico, documento institucional: https://outreach.cheo.on.ca/manual/1542
+[D7] IWK — guia pediátrico, doses e apresentação do serviço: https://www.dir.iwk.nshealth.ca/Home/DDGDetails/aed57259-168d-e911-80f2-005056b200d2?PatientPopulation=Ped
+[D8] Anvisa — identificação do produto e indicação aprovada em 2022: https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2022/anvisa-aprova-o-uso-da-dexametasona-injetavel-para-a-covid-19
 FICHA 154 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 14/09/2026
 166
 ```
