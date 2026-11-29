@@ -7327,6 +7327,13 @@ FICHA 155 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 156. Dexmedetomidina
+REVISÃO DOCUMENTAL — APRESENTAÇÕES, SEDAÇÃO E SEGURANÇA
+Precedex (Pfizer Brasil, registro 1.2110.0372): concentrado EV de uso adulto, 100 mcg de dexmedetomidina base/mL (118 mcg do cloridrato/mL), frasco-ampola de 2 mL. O preparo descrito na bula deste concentrado usa 2 mL + 48 mL de SF 0,9% para 50 mL finais a 4 mcg de base/mL. Nunca confundir com bolsa pronta. [D1] [D2]
+DEX Bolsa (Cristália, registro 1.0298.0558): solução pronta para infusão EV contínua de uso adulto, bolsa de 100 mL, com 4 mcg de base/mL (4,7282 mcg do cloridrato/mL). Não adicionar medicamentos à bolsa nem aplicar o preparo do concentrado. DEX injetável 100 mcg/mL (registro 1.0298.0469) é outra apresentação, com bula própria. Conferir rótulo e via antes de usar. [D3] [D4] [D5] [D6]
+Nos EUA, a indicação pediátrica do Precedex é sedação EV de pacientes não intubados de 1 mês a menos de 18 anos em procedimentos não invasivos. O estudo de RM incluiu pacientes menores de 17 anos. Esta indicação não equivale a aprovação brasileira e não se aplica automaticamente à UTIP, UTIN ou a procedimentos invasivos. [D7]
+UTIP e UTIN: os manuais institucionais CHEO são distintos, não bulas brasileiras. No protocolo neonatal, ventilação mecânica, hipotermia terapêutica e desmame de opioide são contextos diferentes. O ataque opcional associado à hipotermia não deve ser transferido à ventilação neonatal de rotina. [D8] [D9]
+Vias intranasal e IM: não são vias descritas nas bulas brasileiras acima. A referência intranasal de Leeds é da cardiologia pediátrica; não usar o esquema IM investigado como protocolo geral. A sedação exige equipe habilitada, monitorização respiratória e hemodinâmica e atenção a bradicardia, hipotensão e retirada após uso prolongado. Unidade de manutenção EV: mcg/kg/h, não mcg/kg/min. Nenhum cálculo novo habilitado. [D1] [D3] [D7] [D8] [D9] [D10] [D11]
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7345,9 +7352,8 @@ duração prolongada exigem acompanhamento intensivo.
 Sedação para exames
 e procedimentos não
 invasivos
-1 mês a <18 anos;
-esquema da bula
-americana
+1 mês a <18 anos, não intubados;
+esquema da bula dos EUA
 Ataque EV em 10 minutos: 1 mês a <2 anos, 1,5 mcg/kg; 2 a <18 anos, 2
 mcg/kg. Manutenção: iniciar 1,5 mcg/kg/h e titular entre 0,5-1,5 mcg/kg/h
 durante o procedimento. [S2]
@@ -7389,8 +7395,8 @@ de 0,05 mcg/kg/h, teto 0,5 mcg/kg/h; ataque opcional de 0,3 mcg/kg em
 [S5]
 Retirada: reduzir 0,1 mcg/kg/h a cada 6-24 horas, conforme tolerância.
 Monitorar bradicardia, hipotensão e abstinência.
-MONITORIZAÇÃO E PRECAUÇÕES Preparação EV: 200 mcg (2 mL a 100 mcg/mL) + 48 mL de SF 0,9% = 50
-mL a 4 mcg/mL; apresentações prontas a 4 mcg/mL não exigem diluição. Velocidade em mcg/kg/HORA. ECG,
+MONITORIZAÇÃO E PRECAUÇÕES Preparação EV do concentrado Precedex identificado [D2]: 200 mcg de base (2 mL a 100 mcg/mL) + 48 mL de SF 0,9% = 50
+mL a 4 mcg/mL; a apresentação DEX Bolsa identificada é pronta [D3] [D4]. Velocidade em mcg/kg/HORA. ECG,
 PA e oximetria contínuos; reduzir em disfunção hepática. Evitar retirada abrupta após uso prolongado.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 24)
 Sedação em UTI e ventilação mecânica; sedação para exames e procedimentos (uso pediátrico e vias intranasal/IM,
@@ -7401,6 +7407,17 @@ FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S3] Leeds Teaching Hospitals - dexmedetomidina intranasal/bucal, agosto 2025 (leedsformulary.nhs.uk)
 [S4] Bhandari et al. - ensaio randomizado de dexmedetomidina IM em crianças (doi.org)
 [S5] CHEO - dexmedetomidina neonatal, dezembro 2025 (outreach.cheo.on.ca)
+[D1] Pfizer Brasil — Precedex VP 20, 02/01/2026, identificação e alertas: https://www.pfizer.com.br/files/Precedex_Paciente_20.pdf
+[D2] Pfizer Brasil — Precedex VPS 20, composição, preparo e registro: https://www.pfizer.com.br/files/Precedex_Profissional_de_Saude_20.pdf
+[D3] Cristália — DEX Bolsa VPS, 28/04/2026, seções I, 8 e III: https://www.cristalia.com.br/produto/292/bula-profissional
+[D4] Cristália — DEX Bolsa VP, apresentação e composição: https://www.cristalia.com.br/produto/292/bula-paciente
+[D5] Cristália — DEX 100 mcg/mL VPS, apresentação e registro: https://www.cristalia.com.br/produto/413/bula-profissional
+[D6] Cristália — DEX 100 mcg/mL VP, apresentação e composição: https://www.cristalia.com.br/produto/413/bula-paciente
+[D7] Precedex EUA — rotulagem com revisão 05/2026, seções 1.2, 8.4 e 14.2: https://labeling.pfizer.com/ShowLabeling.aspx?id=13247
+[D8] CHEO — manual EV pediátrico, janeiro de 2026, indicação e monitorização: https://outreach.cheo.on.ca/content/2323
+[D9] CHEO — manual neonatal, dezembro de 2025, ventilação e hipotermia: https://outreach.cheo.on.ca/manual/2182-0
+[D10] Leeds Teaching Hospitals — cardiologia pediátrica, revisão de 13/08/2025: https://www.leedsformulary.nhs.uk/docs/files/Paediatric%20cardiology%20Dexmedetomidine%20intranasal%20monograph.pdf
+[D11] Bhandari et al. — ensaio de premedicação IM, 2017, não recomendação de uso rotineiro: https://doi.org/10.3126/jcmc.v7i4.23696
 FICHA 156 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 168
 ```
