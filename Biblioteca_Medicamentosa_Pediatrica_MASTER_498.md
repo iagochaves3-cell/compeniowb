@@ -7845,6 +7845,17 @@ FICHA 162 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 163. Diltiazem
+REVISÃO DOCUMENTAL F163 — APRESENTAÇÃO E POPULAÇÃO
+O comprimido oral EMS descrito na bula do paciente de 11/12/2025 é para adultos; a segurança pediátrica não foi estabelecida nesse documento. A descrição física de sulco não autoriza partir: essa bula orienta não partir nem mastigar. O par vigente de bulas paciente/profissional e a situação atual de cada embalagem não foram confirmados.
+Na Sara, a caixa EMS de 30 mg com 50 comprimidos está identificada pelo registro 1023507400121 e pelo EAN 7896004706733. Não associar o código 1023507400474 a essa caixa: a consulta histórica da Anvisa identifica 0474 como frasco de 60 mg com 50 comprimidos. Esses dados não confirmam estoque ou intercambialidade.
+O algoritmo PALS 2025 não inclui diltiazem no fluxo de rotina da taquicardia supraventricular pediátrica. Os esquemas da AEP abaixo são referência estrangeira e de uso pediátrico off-label, não indicação automática brasileira ou orientação para lactentes. Não inferir apresentação intravenosa nacional vigente ou concentração final por uma referência estrangeira ou pelo volume do diluente.
+
+EMS/Sara — apresentação 30 mg com 50 comprimidos: https://www.sara.com.br/produto/cloridrato-de-diltiazem-30mg-com-50-comprimidos-ems-7896004706733
+EMS/Sara — bula do paciente de 11/12/2025 (não confirmada como última): https://www.sara.com.br/bula-do-paciente-cloridrato-de-diltiazem-30mg-com-50-comprimidos-ems/7896004706733/pdf
+Consulta à Anvisa preservada pelo CONIMS — identificação histórica de 0474: https://www.conims.pr.gov.br/arquivo_usu/documentoanexo/conims-20201014-081227.pdf
+AHA/AAP — algoritmo PALS 2025 de taquiarritmia pediátrica com pulso: https://www.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-PALS-Tachyarrhythmia-250117.pdf
+Associação Espanhola de Pediatria — Pediamécum, ficha de dezembro de 2020: https://www.aeped.es/comites/cm/pediamecum/principios-activos/diltiazem
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
