@@ -7767,6 +7767,13 @@ FICHA 161 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 162. Digoxina
+REVISÃO DOCUMENTAL F162 — SEPARAÇÃO DE APRESENTAÇÕES E FONTES
+Elixir exclusivamente oral Prati-Donaduzzi: 0,05 mg/mL = 50 mcg/mL, frasco de 60 mL. Registro do produto 125680092 ativo no cadastro Anvisa de 27/11/2026; não confirma situação individual de embalagem ou estoque.
+O conta-gotas descrito nas bulas Prati é graduado para medir em mL. Não foi confirmado fator gotas/mL ou volume mínimo. Não aplicar ao elixir a graduação da seringa de um produto dos EUA.
+O rótulo DailyMed do NDC 66689-327 apresenta frações subsequentes com reavaliação, sem fixar duas. As tabelas não são da bula brasileira.
+Protocolos CHEO neonatal e parenteral não neonatal são de contextos diferentes. Não extrapolar concentração de estoque, via, dispositivo, preparo ou tempo de administração para produtos brasileiros.
+Referência documental estrangeira. Não usar como regra de prescrição, conversão ou preparo do produto nacional.
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7781,8 +7788,7 @@ VO, a cada 12 horas: prematuro 2,3-3,9 mcg/kg/dose; RN a termo
 mcg/kg/dose. >10 anos: 3-4,5 mcg/kg uma vez/dia. Tratamento
 contínuo, titulado por clínica e nível sérico. [S1]
 Digitalização não é obrigatória na IC estável. Começar
-conservadoramente; reduzir em insuficiência renal. Faixas etárias e
-arredondamentos seguem a bula da solução oral.
+conservadoramente; reduzir em insuficiência renal. Faixas de referência do produto dos EUA no DailyMed; não se aplicam automaticamente à apresentação brasileira.
 Controle da
 frequência em
 taquiarritmias
@@ -7794,8 +7800,7 @@ RESTRIÇÃO / CONTEXTO
 ESPECÍFICO
 Carga ORAL TOTAL: prematuro 20-30 mcg/kg; termo 25-35; 1-24
 meses 35-60; 2-5 anos 30-45; 5-10 anos 20-35; >10 anos 10-15
-mcg/kg. Administrar metade inicialmente e dividir o restante em 2
-parcelas, espaçadas por 4-8 horas, avaliando antes de cada parcela.
+mcg/kg. Administrar metade inicialmente e administrar frações subsequentes separadas por 4 a 8 horas, avaliando antes de cada parcela.
 Depois, usar manutenção por idade acima. [S1]
 Carga total não é dose única nem dose diária repetida. Não é agente
 de reversão rápida de TSV instável.
@@ -7823,6 +7828,12 @@ taquiarritmias supraventriculares.
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] DailyMed - digoxin oral solution, bula (dailymed.nlm.nih.gov)
 [S2] CHEO - digoxin neonatal, agosto 2026 (outreach.cheo.on.ca)
+Anvisa, cadastro de medicamentos, 27/11/2026 https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+Prati-Donaduzzi, bula profissional em espelho https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Digoxina-Prati-Donaduzzi-Profissional-Consulta-Remedios.pdf
+Prati-Donaduzzi, bula do paciente em espelho https://www.sara.com.br/bula-do-paciente-digoxina-005-mgml-elixir-com-60-ml-c-conta-gotas-prati-donaduzzi/7898148299225/pdf
+DailyMed, produto dos EUA NDC 66689-327 §§ 2.3, 2.4 e 3 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ce62a741-a981-4880-8ce3-93269606a730
+CHEO, manual neonatal de digoxina https://outreach.cheo.on.ca/manual/1328
+CHEO, manual parenteral de digoxina não neonatal https://outreach.cheo.on.ca/manual/1550
 FICHA 162 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 174
 ```
