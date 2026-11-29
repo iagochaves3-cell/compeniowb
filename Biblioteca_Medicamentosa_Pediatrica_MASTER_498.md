@@ -7525,6 +7525,14 @@ FICHA 157 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 158. Diazepam
+REVISÃO DOCUMENTAL F158 • DIAZEPAM POR PRODUTO, VIA E CONTEXTO
+Compaz injetável, Cristália (1.0298.0008): solução IV/IM de 5 mg/mL, 50 ampolas de 2 mL. Cada ampola contém 10 mg nominais; não é uma dose. Contém álcool benzílico e propilenoglicol. A bula alerta para toxicidade do álcool benzílico em recém-nascidos e crianças de até 3 anos. A indicação pediátrica no rótulo não valida automaticamente o uso neonatal. [D1–D2]
+Comprimidos são apresentações orais distintas. A versão profissional consultada identifica Compaz 5 e 10 mg oral como de uso adulto. A lista A da Anvisa identifica Valium Belfar 5 e 10 mg comprimidos (1.0571.0166). Não inferir estoque, fracionamento, posologia pediátrica ou via retal a partir dessa lista. [D1, D3]
+No estado de mal, não confundir a via IM do rótulo com uma via de resgate validada. O RCH prefere IV para diazepam e inclui as doses de benzodiazepínico anteriores à chegada no máximo de duas doses apropriadas de resgate. A via retal descrita pela MSF é de protocolo internacional; não é via de bula do Compaz. A repetição na bula profissional do Compaz difere do intervalo dos protocolos de resgate. Não combinar os regimes nem inferir autorização brasileira para o uso retal. [D1, D4–D5]
+Tétano e infusão: o protocolo MSF separa solução de emulsão e distingue neonatos. O manual de solução do CHEO não recomenda infusão contínua do produto descrito. O Compaz tem condições específicas de perfusão em sua bula; isso não valida o preparo MSF com Compaz, nem um volume final ou taxa universal. A solução pode precipitar ao contato com soluções aquosas de outros fármacos; não pressupor compatibilidade. [D1, D6–D7]
+Sedação pré-procedimento é distinta do resgate convulsivo e de espasmos. Usar protocolo de sedação com vigilância respiratória e hemodinâmica e suporte ventilatório imediatamente disponível. Opioides e outros depressores do sistema nervoso central ampliam o risco. A faixa institucional CHEO não deve ser apresentada como esquema brasileiro universal de sedação ou espasmos. [D1, D7–D8]
+Revisão documental: sem novo cálculo, dose operacional ou autorização de preparo. Consultar bula e protocolo local segundo indicação, apresentação, idade e via.
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7532,29 +7540,21 @@ Estado de mal
 epiléptico;
 convulsões agudas
 1 mês a 11 anos
-EV: 0,2-0,3 mg/kg, máximo 10 mg, lentamente em 3-5 minutos; OU
-via retal: 0,5 mg/kg, máximo 10 mg. Se persistir crise, repetir uma
-vez após 5 minutos. [S1]
+Resgate: consultar o protocolo pediátrico local. O esquema MSF depende da via e do produto; a via retal é documental, fora das vias de bula do Compaz. Não substituir a repetição do protocolo pela da bula, nem o inverso. [D1, D4–D5]
 Contar benzodiazepínicos já administrados: após 2 doses totais,
 avançar no protocolo de estado de mal.
 Estado de mal
 epiléptico;
 convulsões agudas
 ≥12 anos
-EV: 10 mg em 3-5 minutos; alternativa retal: 10-20 mg. Repetir uma
-vez após 5 minutos se necessário; máximo 2 doses de
-benzodiazepínico no resgate inicial. [S1]
+A faixa etária histórica é do protocolo MSF; não constitui critério universal de elegibilidade. Não transpor a via retal ou o esquema de repetição para Compaz. Inclua resgates pré-hospitalares na contagem antes de escalonar. [D1, D4–D5]
 Tétano - controle de
 espasmos
 ≥1 mês; UTI
 RESTRIÇÃO / CONTEXTO
 ESPECÍFICO
-Administrar 0,1-0,3 mg/kg/dose EV lenta a cada 1-4 horas;
-alternativa MSF: infusão EV 0,1-0,5 mg/kg/h. Titular à supressão dos
-espasmos e ventilação; duração conforme evolução. [S1]
-Para infusão, MSF limita concentração a 0,25 mg/mL em SF 0,9% ou
-SG 5%; não misturar outros fármacos. Confirmar compatibilidade do
-produto e sistema.
+Controle de espasmos do tétano em ambiente monitorado. As condições de perfusão variam com a formulação, a população e o protocolo; não utilizar como regime de resgate convulsivo. [D1, D6–D7]
+Não aplicar uma concentração final única: solução e emulsão não são intercambiáveis. Confirmar preparo, excipientes, compatibilidade e dispositivo pela bula e farmácia local. [D1, D6–D7]
 Espasmos
 musculares
 intensos; sedação
@@ -7564,12 +7564,8 @@ monitorização de
 sedação
 RESTRIÇÃO / CONTEXTO
 ESPECÍFICO
-Administrar 0,04-0,3 mg/kg/dose EV lenta; pode repetir após 2-4
-horas se necessário, sem exceder 0,6 mg/kg em 8 horas. No
-procedimento, administrar a menor dose titulada suficiente. [S2]
-CHEO admite IM profunda, porém a absorção é imprevisível; evitar
-como primeira escolha. Adolescentes: 2-10 mg/dose EV a cada 3-4
-horas se necessário.
+Faixa CHEO é institucional e vinculada à sedação, não um esquema comum para espasmos e sedação pré-procedimento. Não aplicar regime de resgate ou de tétano. [D1, D7–D8]
+A autorização IM da apresentação não torna a via adequada ao resgate convulsivo; avaliar o contexto. Não extrapolar esquema de adultos para adolescentes por idade isolada. [D1, D4, D7]
 MONITORIZAÇÃO E PRECAUÇÕES Suporte ventilatório imediato disponível; monitorar consciência,
 FR, PA e SpO 2. Evitar veias pequenas; solução EV pode precipitar. CHEO não admite infusão contínua
 do seu produto: a alternativa MSF exige verificação farmacêutica da apresentação.
@@ -7579,6 +7575,15 @@ pré-procedimento.
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] MSF - diazepam injetável, Essential drugs (medicalguidelines.msf.org)
 [S2] CHEO - diazepam (outreach.cheo.on.ca)
+[D1] Cristália — Compaz, bula profissional (injetável: R_0008_03, 01/07/2026): https://www.cristalia.com.br/index.php/produto/209/bula-profissional
+[D2] Cristália — Compaz injetável, bula do paciente: https://www.cristalia.com.br/produto/209/bula-paciente
+[D3] Anvisa — lista oficial A de medicamentos de referência: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
+[D4] RCH — manejo de convulsões agudas: https://www.rch.org.au/clinicalguide/guideline_index/Seizures_-_acute_management/
+[D5] MSF — diazepam injetável, protocolo internacional: https://medicalguidelines.msf.org/en/viewport/EssDr/english/diazepam-solution-16682644.html
+[D6] MSF — tétano e distinção entre solução e emulsão: https://medicalguidelines.msf.org/en/viewport/CG/english/tetanus-16689919.html
+[D7] CHEO — diazepam solução, manual parenteral: https://outreach.cheo.on.ca/manual/1547
+[D8] CHEO — sedação e estado de mal, manual institucional: https://outreach.cheo.on.ca/manual/1326
+[D9] RCH — toxicologia pediátrica: benzodiazepínicos: https://www.rch.org.au/clinicalguide/guideline_index/Benzodiazepine_poisoning/
 FICHA 158 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 170
 ```
