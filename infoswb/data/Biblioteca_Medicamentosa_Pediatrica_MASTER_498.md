@@ -7683,39 +7683,44 @@ FICHA 159 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 ```text
 160. Diclofenaco (Potássico / Sódico /
 Resinato)
+REVISÃO DOCUMENTAL F160 • DICLOFENACO POR SAL, APRESENTAÇÃO E INDICAÇÃO
+Cimed, registro identificado na bula do paciente como 1.4381.0158: suspensão oral em gotas, frasco de 20 mL; 15 mg/mL em equivalente de diclofenaco potássico. Não é 15 mg/mL de massa da resina, nem comprovação de estoque, vigência cadastral ou equivalência entre fabricantes. [D1]
+A bula Cimed documenta 15 mg/mL em equivalente potássico e 28 gotas/mL; descreve cerca de 0,5 mg/gota, com nomenclatura de resina/potássico não uniforme no texto. Não usar o valor aproximado como fator exato. A multiplicação reversa do valor arredondado por 28 dá 14 mg/mL, não 15; a divisão 15/28 dá cerca de 0,536 mg/gota se a base for a mesma. São conferências documentais, não fatores de dispensação ou conversão clínica. [D1]
+Cataflam Novartis histórico, VP7/VPS7: 44,94 mg/mL de resinato correspondem a 15 mg/mL de diclofenaco potássico. A Anvisa documenta exclusão da apresentação oral em gotas do registro 100680038 em 06/11/2020 por cancelamento. Não usar a bula histórica como prova de disponibilidade atual nem transpor o gotejador para Cimed ou outra marca. [D2–D4]
+A bula da Cimed cita artrite juvenil crônica no bloco pediátrico de 1 a 14 anos e traz no cabeçalho uso acima de 1 ano. A ficha não resolve o limite exato de 1 ano nem fornece esquema automatizado. A seção de indicações para dor pós-operatória e pós-traumática da bula Cimed é para pacientes acima de 14 anos. Não interpretar a menção de 14 anos na seção posológica histórica como indicação automática aos 14 anos exatos. Febre isolada não é indicação. [D1–D3]
+A Anvisa distingue comprimidos de diclofenaco sódico de liberação retardada, comprimidos potássicos revestidos ou dispersíveis e a suspensão oral de resinato; não os tratar como intercambiáveis. Não aplicar regras da suspensão oral a injetável, tópico ou supositório; conferir a bula da via e apresentação. [D5]
+Evitar duplicidade de AINEs. Não administrar diclofenaco sistêmico na suspeita de dengue. Para a apresentação oral, conferir hipersensibilidade a AINEs, úlcera ou sangramento gastrointestinal e insuficiência renal, hepática ou cardíaca grave; desidratação ou hipovolemia exige avaliação pelo risco renal. [D1, D6–D7]
+Revisão documental, sem novo cálculo ou sugestão de dose. Conversão gotas/mL, limites etários ambíguos e posologias genericamente extraídas não foram liberados; usar o rótulo e a bula da apresentação identificada.
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
 Artrite idiopática
 juvenil
-≥1 ano; formulação
-oral pediátrica
-Administrar 0,5-2 mg/kg/DIA VO, divididos em 2-3 tomadas; máximo
-150 mg/dia. Ajustar ao controle da doença e reavaliar
-periodicamente. [S1]
-Dose calculada como diclofenaco equivalente; bula de resinato
-consultada equivale a 15 mg/mL, 0,5 mg/gota. Não usar a
-concentração de 50 mg/mL citada no original sem conferir produto.
+Formulação oral pediátrica Cimed; faixa e idade mínima conforme a bula
+A bula da Cimed cita artrite juvenil crônica no bloco pediátrico de 1 a 14 anos e traz no cabeçalho uso acima de 1 ano. A ficha não resolve o limite exato de 1 ano nem fornece esquema automatizado. [D1]
+A bula Cimed documenta 15 mg/mL em equivalente potássico e 28 gotas/mL; descreve cerca de 0,5 mg/gota, com nomenclatura de resina/potássico não uniforme no texto. Não usar o valor aproximado como fator exato. [D1]
 Dor pós-operatória e
 pós-traumática
-≥14 anos na bula
-brasileira consultada
+Acima de 14 anos na seção de indicações da bula Cimed; sem liberação no ponto exato
 RESTRIÇÃO / CONTEXTO
 ESPECÍFICO
-VO: 75-100 mg/dia, divididos em 2-3 tomadas, suficientes em
-quadros menos intensos; conforme gravidade, até 150 mg/dia. Usar
-pelo menor período necessário. [S1]
-A bula limita a indicação entre 1 e 14 anos à artrite juvenil; analgesia
-em menores de 14 anos requer protocolo pediátrico off-label
-específico.
+A seção de indicações para dor pós-operatória e pós-traumática da bula Cimed é para pacientes acima de 14 anos. Não interpretar a menção de 14 anos na seção posológica histórica como indicação automática aos 14 anos exatos. [D1]
+Não extrapolar indicação de dor ou dose a outra idade, produto ou via. Febre isolada não é indicação. [D1]
 MONITORIZAÇÃO E PRECAUÇÕES Não combinar AINEs. Evitar desidratação, disfunção renal,
 sangramento digestivo e hipersensibilidade a AINEs. Sal sódico, potássico e resinato não autorizam
 troca indiscriminada de formulação ou via.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 24)
-Dor pós-operatória e pós-traumática; artrite idiopática juvenil (gotas a partir de 1 ano, conforme
-formulação).
+Dor pós-operatória ou pós-traumática e artrite juvenil constam no acervo histórico. Não utilizar esta lista para inferir idade, via ou equivalência.
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] Cimed - diclofenaco resinato oral, bula brasileira (bula.cimedremedios.com.br)
+[D1] Cimed — diclofenaco resinato 15 mg/mL, bula do paciente, reg. 1.4381.0158: https://bula.cimedremedios.com.br/008/001/003/007/100326/100326-B.pdf
+[D2] Novartis — Cataflam gotas, bula profissional histórica, VPS7: https://portal.novartis.com.br/medicamentos/wp-content/uploads/2021/10/Bula-CATAFLAM-Suspensao-Gotas-Medico.pdf
+[D3] Novartis — Cataflam gotas, bula do paciente histórica, VP7: https://portal.novartis.com.br/medicamentos/wp-content/uploads/2021/10/Bula-CATAFLAM-Suspensao-Gotas-Paciente.pdf
+[D4] Anvisa — Lista A excluídos, registro Novartis 100680038, suspensão oral em gotas: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-excluidos-05022025.pdf
+[D5] Anvisa — parecer de manutenção de prescrição para as formas listadas de diclofenaco: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-isentos-de-prescricao/arquivos/parecer-diclofenaco.pdf
+[D6] Ministério da Saúde — Dengue: diagnóstico e manejo clínico, adulto e criança: https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view
+[D7] NICE NG148 — risco renal associado a hipovolemia e AINEs: https://www.nice.org.uk/guidance/ng148/chapter/Recommendations
 FICHA 160 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 172
 ```
