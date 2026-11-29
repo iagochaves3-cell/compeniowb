@@ -7732,6 +7732,15 @@ FICHA 160 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 161. Difenidramina
+REVISÃO DOCUMENTAL F161 • DIFENIDRAMINA POR PRODUTO E CONTEXTO
+Difenidrin, Cristália, registro identificado nas bulas como 1.0298.0170: solução injetável de cloridrato de difenidramina 50 mg/mL, ampola de 1 mL, caixa com 25; vias IV e IM. Uma ampola contém 50 mg do cloridrato, não 50 mg de base livre. Uso restrito a estabelecimentos de saúde. [D1–D2]
+Difenidrin: cabeçalho e posologia acima de 2 anos; contraindicado para menores de 2 anos, neonatos e prematuros. O aniversário de 2 anos não é liberado por inferência. A informação antiga de início a partir de quatro semanas não se aplica a este produto. [D1–D2]
+Na anafilaxia, adrenalina IM é a primeira linha e não deve ser atrasada por anti-histamínico. A eventual ação do anti-H1 é sobre sintomas cutâneos após estabilização, não sobre obstrução respiratória ou choque. [D5]
+Na suspeita de reação transfusional imediata, interromper a transfusão, manter o acesso venoso e comunicar a equipe assistente e a hemoterapia. A retomada do mesmo componente não é automática e só pode ser considerada em reação alérgica leve com urticária, após avaliação do serviço. Sinais respiratórios ou circulatórios exigem avaliação imediata. [D3–D5]
+Anti-histamínico H1 de primeira geração, com ação sedativa e anticolinérgica; pode causar excitação paradoxal em crianças. A bula contraindica na lactação e na asma aguda; verificar contraindicações, sedativos concomitantes, efeitos anticolinérgicos e hipotensão. [D1–D2]
+A concentração comercial não é concentração final de infusão. Nenhuma diluição, velocidade IV, regime pediátrico, neonatal ou calculadora foi liberada. Não reutilizar preparos de outras instituições ou formulações como instrução da Cristália. [D1–D2]
+As duas bulas estão disponíveis no fabricante; a versão profissional consultada não preenche a data de aprovação em seu rodapé. O número do registro não comprova vigência cadastral nesta consulta ou estoque.
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7741,34 +7750,24 @@ manifestações
 cutâneas após
 estabilização de
 anafilaxia
-≥4 semanas; evitar em
-prematuros/RN
+Difenidrin: cabeçalho e posologia acima de 2 anos; contraindicado para menores de 2 anos, neonatos e prematuros. O aniversário de 2 anos não é liberado por inferência.
 RESTRIÇÃO / CONTEXTO
 ESPECÍFICO
-Difenidramina EV/IM: 1 mg/kg/dose, máximo 50 mg, a cada 6-8
-horas se necessário; não exceder 5 mg/kg/dia. Suspender ao
-controle dos sintomas. [S1, S2]
+Na anafilaxia, adrenalina IM é a primeira linha e não deve ser atrasada por anti-histamínico. A eventual ação do anti-H1 é sobre sintomas cutâneos após estabilização, não sobre obstrução respiratória ou choque. [D5]
 Anafilaxia exige adrenalina IM e suporte; difenidramina não trata
 obstrução respiratória ou choque e pode piorar hipotensão.
 Reações
 transfusionais
 alérgicas
-≥4 semanas
-Administrar 1 mg/kg EV/IM, máximo 50 mg/dose; se necessário,
-repetir a cada 6-8 horas, até 5 mg/kg/dia. EV: diluir a 5 mg/mL em SF
-0,9% ou SG 5% e infundir em 10-15 minutos. [S1, S2]
+Faixa etária não transposta de protocolo estrangeiro
+Na suspeita de reação transfusional imediata, interromper a transfusão, manter o acesso venoso e comunicar a equipe assistente e a hemoterapia. A retomada do mesmo componente não é automática e só pode ser considerada em reação alérgica leve com urticária, após avaliação do serviço. Sinais respiratórios ou circulatórios exigem avaliação imediata. [D3–D5]
 Interromper transfusão e investigar a reação antes de considerar
 retomada.
 Cinetose
-Crianças >9 kg;
-apresentação oral que
-permita dose exata
+Formulação oral: registro, idade e produto não confirmados para este esquema
 RESTRIÇÃO / CONTEXTO
 ESPECÍFICO
-VO: 5 mg/kg/DIA, divididos em 3-4 tomadas; teto da bula 300
-mg/dia. Alternativa da bula: 12,5-25 mg por dose 3-4 vezes/dia.
-Primeira dose 30 minutos antes do movimento; continuar apenas
-durante exposição. [S3]
+Cinetose: apresentação oral e faixa etária devem ser verificadas separadamente. Não extrapolar monografia oral estrangeira para o Difenidrin injetável ou uso pediátrico no Brasil. Sem esquema liberado.
 Não utilizar cápsula de 50 mg para improvisar dose pequena;
 sedação e excitação paradoxal limitam uso.
 Reações
@@ -7778,13 +7777,10 @@ medicamentosas
 Crianças; off-label
 RESTRIÇÃO / CONTEXTO
 ESPECÍFICO
-Administrar 1 mg/kg EV ou IM, máximo 50 mg/dose; reavaliar
-resposta. Se necessário, manutenção a cada 6-8 horas, máximo 5
-mg/kg/dia, até resolução e retirada do agente causal. [S1]
+Reações extrapiramidais: referência hospitalar estrangeira, não validação automática de indicação brasileira ou esquema pediátrico. Sem esquema liberado.
 CHEO inclui reação extrapiramidal na indicação; duração depende
 da meia-vida do fármaco causador.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar PA, sedação e ventilação. EV nunca mais rápido que
-25 mg/min. Não usar em neonatos/prematuros; cautela especial abaixo de 2 anos.
+MONITORIZAÇÃO E PRECAUÇÕES Monitorar PA, sedação e ventilação. Difenidrin: cabeçalho e posologia acima de 2 anos; contraindicado para menores de 2 anos, neonatos e prematuros. O aniversário de 2 anos não é liberado por inferência. [D1–D2]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 24)
 Reações alérgicas graves e anafilaxia (como adjuvante); reações transfusionais; cinetose; reações
 extrapiramidais agudas (off-label).
@@ -7792,6 +7788,11 @@ FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] CHEO - diphenhydramine (outreach.cheo.on.ca)
 [S2] Perth Children’s Hospital - diphenhydramine (pch.health.wa.gov.au)
 [S3] DailyMed - diphenhydramine hydrochloride oral, prescribing information (dailymed.nlm.nih.gov)
+[D1] Cristália — Difenidrin, bula profissional R_0170_00-1: https://www.cristalia.com.br/produto/256/bula-profissional
+[D2] Cristália — Difenidrin, bula do paciente: https://www.cristalia.com.br/produto/256/bula-paciente
+[D3] Ministério da Saúde — Portaria GM/MS 11.685/2026, arts. 211–218: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt11685_03_07_2026.html
+[D4] Anvisa — Manual do Sistema Nacional de Hemovigilância, §4.1.1: https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/hemovigilancia/sistema-nacional/arquivos/manual_de_hemovigilancia__dez22.pdf
+[D5] Resuscitation Council UK — Diretriz de anafilaxia, §5.4: https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf
 FICHA 161 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 173
 ```
