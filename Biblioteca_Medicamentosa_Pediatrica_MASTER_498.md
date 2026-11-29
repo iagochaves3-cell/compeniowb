@@ -7429,6 +7429,14 @@ FICHA 156 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 157. Dexpantenol
+REVISÃO DOCUMENTAL F157 • DEXPANTENOL POR PRODUTO E VIA
+Bepantriz, Cimed (1.4381.0133): pomada dermatológica de 50 mg/g, bisnaga de 30 g; uso adulto e pediátrico conforme a bula do produto. O fabricante também lista kit com três bisnagas; o kit não altera a concentração. Não se aplica aos olhos. Contraindicado se houver hipersensibilidade a algum componente. [D1–D2]
+Na VP de Bepantriz: para assaduras, aplicar na pele limpa a cada troca de fralda; no cuidado mamilar, aplicar após a mamada; nas demais lesões cutâneas, 1 a 3 vezes ao dia ou conforme orientação profissional. A bula consultada não fixa dias de tratamento nem esclarece a remoção de resíduo antes da próxima mamada. Não inferir dispensa de remoção ou extrapolar instruções de outro produto. Avaliar a causa da fissura e a pega; aplicação materna não é posologia para o bebê. [D2]
+Epithelize, Cristália (1.0298.0580): gel oftálmico 50 mg/g, frasco de 10 g, uso adulto. A bula o descreve como suporte em lesões da córnea, não substituto do tratamento da causa. Hipersensibilidade à cetrimida ou a outro componente contraindica o produto. A VP orienta retirar as lentes, aguardar 15 minutos antes de recolocá-las e descartar o frasco quatro semanas após aberto. Não extrapolar para pediatria, para outros géis ou para todo quadro ocular. [D3–D4]
+Epitegel, BL (1.1961.0012): gel oftálmico 50 mg/g, bisnaga de 10 g, uso adulto na bula consultada; contém cetrimida. Suporte em lesões de córnea sob avaliação oftalmológica. A cópia de VP foi conferida; não trate a cópia como prova de versão regulatória vigente nem de posologia pediátrica. Não transportar os cuidados específicos de Epithelize para Epitegel por equivalência nominal. [D5–D6]
+Bepantol Baby creme antiassaduras é cosmético preventivo para pele íntegra segundo a Bayer; não corresponde à pomada medicamentosa indicada para tratamento, não se usa em feridas ou pele irritada e deve-se evitar contato direto com os olhos. Não atribuir a toda a linha Baby/Derma uma dose, concentração ou indicação de medicamento. [D7]
+Conferência dimensional: 50 mg/g equivale a 5% m/m e descreve a concentração no produto, não uma dose; 30 g contêm 1.500 mg e 10 g contêm 500 mg apenas como conteúdo nominal total. A concentração idêntica não autoriza intercâmbio dermatológico–ocular. Nenhum cálculo novo habilitado.
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7436,25 +7444,20 @@ Prevenção e
 tratamento de
 assaduras
 Lactentes e crianças
-Pomada dermatológica 5%: aplicar camada na pele limpa a cada
-troca de fralda. Manter enquanto houver exposição à fralda ou até
-recuperação da lesão. [S1]
+Bepantriz pomada dermatológica 50 mg/g: na pele limpa, a cada troca de fralda. Duração individualizada; a VP consultada não fixa dias de tratamento. [D2]
 Não existe dose em mg/kg para proteção cutânea.
 Fissuras mamilares
 Pessoa que amamenta
 - indicação do catálogo,
 não dose da criança
-Pomada dermatológica 5%: aplicar camada no mamilo após cada
-mamada, até recuperação da fissura. [S1]
+Bepantriz pomada dermatológica 50 mg/g: após cada mamada, segundo a VP, sem prazo fixo descrito. Consultar orientação específica sobre resíduo. [D2]
 Avaliar pega e causa da lesão; não é administração sistêmica ao
 lactente.
 Cicatrização de
 lesões cutâneas
 superficiais
 Uso cutâneo
-Pomada 5%: aplicar camada na lesão 1-3 vezes ao dia até
-cicatrização; reavaliar se houver infecção ou ausência de melhora.
-[S1]
+Bepantriz pomada 50 mg/g: 1 a 3 aplicações ao dia ou conforme orientação profissional. Reavaliar se houver suspeita de infecção ou ausência de melhora. [D2]
 Ceratites / lesões
 corneanas
 Uso oftálmico
@@ -7475,6 +7478,13 @@ superficiais e ceratites.
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] Cimed - Bepantriz, bula profissional (bula.gratis)
 [S2] Bausch & Lomb - Epitegel, bula brasileira (bulas.med.br)
+[D1] Cimed — Bepantriz pomada: produto e registro: https://cimedremedios.com.br/higiene-e-beleza/bepantriz-pomada/
+[D2] Cimed — Bepantriz VP: identificação, contraindicações e modo de usar: https://storage.googleapis.com/gc-conteudo-prod/006/001/002/001/100031/100031-B.pdf?ignoreCache=1
+[D3] Cristália — Epithelize VPS, revisão aprovada em 06/11/2025: https://www.cristalia.com.br/produto/429/bula-profissional
+[D4] Cristália — Epithelize VP, revisão aprovada em 06/11/2025: https://www.cristalia.com.br/produto/429/bula-paciente
+[D5] Bausch + Lomb — Epitegel, registro e acesso às bulas: https://www.bausch.com.br/produtos/alivio-dos-sintomas-de-olho-seco/gel-para-cicatrizacao-e-reepitelizacao/
+[D6] BL — Epitegel VP, cópia documental da apresentação 1196100120020: https://bula-anvisa.s3.sa-east-1.amazonaws.com/1196100120020_paciente.pdf
+[D7] Bayer — FAQ oficial, enquadramento e uso do Bepantol Baby: https://www.bepantol.com.br/perguntas-frequentes
 FICHA 157 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 169
 ```
