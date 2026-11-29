@@ -7566,6 +7566,14 @@ FICHA 158 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 159. Diazóxido
+REVISÃO DOCUMENTAL F159 • DIAZÓXIDO POR PRODUTO, VIA E INDICAÇÃO
+Tensuril, Cristália: solução exclusivamente intravenosa de 15 mg/mL, ampola de 20 mL com 300 mg nominais de diazóxido. A bula brasileira descreve uso por curto prazo na hipertensão aguda grave em crianças hospitalizadas. Não utilizar para hipertensão compensatória, como na coartação de aorta. A indicação em bula não significa preferência em diretriz. A fonte cadastral CMED lista 1029800410015, sem confirmar estoque ou situação sanitária atual. [D1–D3]
+Hyperstat EV (CHEO, 2005) é referência histórica de outra apresentação, não protocolo atual, nem evidência para copiar preparo ou repetição para Tensuril. Na emergência pediátrica, selecionar manejo e agente titulável segundo lesão aguda de órgão-alvo, etiologia e protocolo institucional, com monitorização em ambiente intensivo. Não importar metas de adultos para crianças. [D1, D4–D5]
+Proglycem, bula FDA: suspensão oral de 50 mg/mL, com cerca de 7,25% de álcool. A bula exige diagnóstico definido de hipoglicemia associada às condições especificadas. A diretriz de hiperinsulinismo recomenda diazóxido como primeira linha após diagnóstico estabelecido, sob assistência especializada e avaliação de resposta. Não é tratamento pela via EV nem substitui o resgate da hipoglicemia aguda. Hipoglicemia funcional e hipersensibilidade ao diazóxido, excipientes ou outros tiazídicos são contraindicações na bula consultada. [D6–D7]
+No tratamento oral, retenção de líquidos pode precipitar insuficiência cardíaca. A bula alerta para hipertensão pulmonar em recém-nascidos e lactentes e orienta suspender se houver suspeita. Destaca também enterocolite necrosante, particularmente em prematuros ou baixo peso ao nascer. A diretriz indica vigiar balanço hídrico e sinais respiratórios; recomenda ecocardiograma após uma semana de tratamento, além do acompanhamento hematológico e de ácido úrico. Individualizar a avaliação em endocrinologia pediátrica. [D6–D7]
+Brasil: o estudo técnico do Ministério da Saúde de 2025 relata ausência de registro para as formas orais então avaliadas. O anexo da IN 1/2014 lista cápsulas de 50 e 100 mg e suspensão oral de 50 mg/mL para importação excepcional. O voto de 2022 sobre 25 mg foi um pleito específico, não registro brasileiro ou autorização genérica. Não inferir permissão, disponibilidade atual, estoque ou equivalência de formulação. [D8–D10]
+Revisão documental, sem novo cálculo, sugestão de dose ou diluição. O esquema EV histórico e a posologia oral não reconciliada da importação antiga não são opções operacionais. Consulte a bula do produto e a equipe especializada.
+
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
@@ -7577,20 +7585,26 @@ hospitalar
 especializado histórico
 RESTRIÇÃO / CONTEXTO
 ESPECÍFICO
-Diazóxido injetável: 1-3 mg/kg/dose EV, máximo 150 mg/dose, sem
-diluir, em menos de 30 segundos. A fonte admite repetir após 5-15
-minutos até resposta e, depois, a cada 4-24 horas se necessário.
+O protocolo CHEO de 2005 permanece como registro histórico, fora de dose, preparo ou cálculo. Consultar bula e protocolo pediátrico institucional para qualquer uso IV.
 [S1]
 Monografia CHEO de 2005: opção histórica, não esquema
 preferencial contemporâneo; disponibilidade e escolha devem ser
 confirmadas por intensivista.
-MONITORIZAÇÃO E PRECAUÇÕES Não confundir com diazóxido VO para hiperinsulinismo.
-Monitorar PA a cada 1-5 minutos inicialmente, ECG, glicemia e retenção hídrica. Manter deitado
-durante e por 60 minutos após administração. Redução pressórica excessiva pode causar isquemia.
+MONITORIZAÇÃO E PRECAUÇÕES Não confundir a via intravenosa com a suspensão oral para hiperinsulinismo. O histórico EV não define monitorização universal; seguir a bula e o protocolo institucional.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 24)
 Tratamento de emergências hipertensivas graves em ambiente hospitalar especializado.
 FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
 [S1] CHEO - diazoxide / Hyperstat, monografia histórica 2005 (outreach.cheo.on.ca)
+[D1] Cristália — Tensuril, bula profissional: https://www.cristalia.com.br/produto/164/bula-profissional
+[D2] Cristália — Tensuril, bula do paciente: https://www.cristalia.com.br/produto/164/bula-paciente
+[D3] Anvisa — voto CD 658/2024, escopo de Tensuril e medicamento importado: https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos-1/2024/cd-658-2024-voto.pdf/%40%40download/file
+[D4] CHEO — Hyperstat, referência histórica de 2005: https://outreach.cheo.on.ca/manual/1549
+[D5] SBC/SBN/SBH — diretrizes brasileiras de hipertensão 2020, emergência em pediatria: https://doi.org/10.36660/abc.20201238
+[D6] FDA — Proglycem suspensão oral, referência 5881181: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017453s025lbl.pdf
+[D7] De Leon et al. — diretriz internacional de hiperinsulinismo, seção 2.4: https://doi.org/10.1159/000531766
+[D8] Ministério da Saúde — estudo técnico do pregão 90131/2025: https://www.gov.br/saude/pt-br/acesso-a-informacao/licitacoes-e-contratos/licitacoes/pregoes/2025/pregao-eletronico-no-90131-2025-dlog/edital-pe-no-90131-2025.pdf
+[D9] Anvisa — IN 1/2014 compilada, anexo; importação excepcional: https://anvisalegis-empresa.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00000001&orgao=DC%2FANVISA%2FMS&seqAto=002&tipo=INM&valorAno=2014
+[D10] Anvisa — voto 153/2022, pleito específico de 25 mg: https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos-1/2022/cd-917-2022-voto.pdf
 FICHA 159 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 171
 ```
