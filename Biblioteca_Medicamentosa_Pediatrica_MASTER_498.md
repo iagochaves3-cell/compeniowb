@@ -8829,33 +8829,31 @@ FICHA 187 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 199
 
 ```text
 188. Etambutol
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Tuberculose
-pulmonar e
-extrapulmonar, em
-esquema combinado
-Crianças, inclusive
-pequenas quando
-indicado pela diretriz
-Etambutol 20 mg/kg VO uma vez/dia; faixa 15-25 mg/kg/dia.
-Geralmente compõe os primeiros 2 meses da fase intensiva com
-outros antituberculosos; duração total do esquema depende de
-forma, gravidade e sensibilidade. Ao aproximar-se de 25 kg, aplicar
-tabela adulta do programa, sem aumentar indefinidamente pela
-faixa pediátrica. [S1]
-O limite > 6 anos do original não é universal: OMS admite crianças
-menores quando necessário. Não usar sozinho.
-MONITORIZAÇÃO E PRECAUÇÕES Acuidade visual e discriminação vermelho/verde antes/durante
-uso quando viável; interromper e avaliar alteração visual. Ajustar na insuficiência renal; vigiar adesão
-e peso. TB meníngea e osteoarticular têm estratégia/duração próprias do esquema combinado.
+APRESENTAÇÕES BRASILEIRAS • NÃO INTERCAMBIAR
+FURP-Etambutol, registro 1.1039.0102: comprimido revestido oral com 400 mg de dicloridrato de etambutol por unidade. Bulas profissional e do paciente aprovadas em 17/09/2025. A apresentação não deve ser partida ou mastigada. As bulas descrevem uso acima de 6 anos e contraindicação em menores de 6; não assumir autorização aos 6 anos exatos a partir dessa redação. O registro informado na bula não comprova estoque. [S1–S2]
+A combinação RHZE de Farmanguinhos tem por comprimido 150 mg de rifampicina, 75 mg de isoniazida, 400 mg de pirazinamida e 275 mg de cloridrato de etambutol. As bulas dessa apresentação delimitam idade ≥10 anos e peso ≥20 kg, simultaneamente. Não trocar pelo comprimido simples, nem presumir concentração em mg/mL ou equivalência entre base e sal. [S3–S4]
+
+INDICAÇÕES • TUBERCULOSE SENSÍVEL NO SUS
+O etambutol não é monoterapia. Na TB sensível, o tratamento de 6 meses continua como esquema principal; a opção de 4 meses se restringe à TB não grave elegível, sem suspeita de resistência, conforme o Quadro 1 e a avaliação clínica, radiológica e bacteriológica descrita na Nota Informativa nº 5/2024. O quadro exclui do encurtamento bebês com idade ≤3 meses ou peso <4 kg e usa, para TB pulmonar não grave elegível, RHZ sem etambutol na fase intensiva dos maiores de 3 meses e menores de 10 anos; dos 10 anos aos menores de 16 anos usa RHZE quando a apresentação é aplicável. A manutenção do esquema encurtado utiliza RH. Não usar o peso de 25 kg como gatilho isolado para a tabela de adolescentes. Se a evolução não for satisfatória, reavaliar com a equipe de referência antes de alterar o esquema. [S5–S6]
+Os critérios operacionais brasileiros não são idênticos aos da OMS. O estudo SHINE comparou duração de regimes combinados em TB sensível não grave com baciloscopia negativa; não demonstrou benefício de etambutol isolado nem autoriza encurtar formas graves, meníngeas, osteoarticulares ou resistentes. Nessas formas, seguir a estratégia específica e a avaliação da referência em TB. Não há seleção, cálculo posológico ou prescrição automática nesta ficha. [S5, S7–S8]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+A bula FURP contraindica esta apresentação em neurite óptica ou hipersensibilidade. Avaliar visão antes e durante o tratamento, incluindo acuidade e discriminação de cores quando avaliáveis para a idade. Orientar comunicação imediata de visão borrada, perda visual ou mudança na percepção de cores; suspeita de toxicidade ocular exige avaliação imediata e decisão da equipe sobre suspensão e ajuste do esquema. Monitorar função renal, que pode exigir individualização, e acompanhar adesão, evolução e peso. Não gerar ajuste renal a partir desta ficha. [S1–S2, S5, S7]
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 27)
-Tratamento da tuberculose pulmonar e extrapulmonar em esquema combinado (uso oral acima de 6 anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] OMS - Treatment of TB in children (ncbi.nlm.nih.gov)
-[S2] OMS - TB children/adolescents 2022 (ncbi.nlm.nih.gov)
-FICHA 188 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+A fonte histórica descreve via oral acima de 6 anos para tuberculose pulmonar ou extrapulmonar em associação. A antiga faixa ponderal agrupada não deve ser usada como regra brasileira universal; o texto anterior permanece no histórico.
+
+FONTES DO ESQUEMA • CONSULTA EM 30/11/2026
+[S1] FURP — bula profissional REV05, §§4–9 https://www.furp.sp.gov.br/dx/api/dam/v1/collections/a27a83c0-1bc5-47f6-a2b6-ee89435dc035/items/6782453b-3c19-406f-b360-7d433e5b7202/renditions/07afb2f8-4154-4547-aa0a-adabe5eae338?binary=true
+[S2] FURP — bula do paciente REV04 https://www.furp.sp.gov.br/dx/api/dam/v1/collections/a27a83c0-1bc5-47f6-a2b6-ee89435dc035/items/c60326fa-f5da-4056-988f-94e31b27634d/renditions/fa483460-ddb0-416c-aa11-e58a3f9976f2?binary=true
+[S3] Farmanguinhos RHZE 4 em 1 — bula profissional 008/2026 https://www.far.fiocruz.br/wp-content/uploads/2026/05/2026-05-11-Farmanguinhos-4x1_Bula-profissional.pdf
+[S4] Farmanguinhos RHZE 4 em 1 — bula do paciente 2026 https://www.far.fiocruz.br/wp-content/uploads/2026/05/2026-05-11-Farmanguinhos-4x1_Bula-paciente.pdf
+[S5] Ministério da Saúde — Nota Informativa nº 5/2024, Quadro 1 e §§3–5 https://www.saude.mg.gov.br/wp-content/uploads/2025/01/2-NOTA-INFORMATIVA-No-5-2024-CGTM.pdf
+[S6] Ministério da Saúde — Tratamento de tuberculose em crianças https://www.gov.br/aids/pt-br/central-de-conteudo/publicacoes/2023/folder-de-mesa_tratamento_tb_criancas_eletronico.pdf/@@display-file/file
+[S7] OMS — manual operacional de tuberculose 2025, recomendação 2.2 e apêndice de etambutol https://www.who.int/publications/i/item/9789240108141
+[S8] Turkova et al. — SHINE, NEJM 2022, PMID 35263517 https://pubmed.ncbi.nlm.nih.gov/35263517/
+[S9] OMS — diretriz consolidada de tratamento, 2ª edição de 25/09/2026 https://www.who.int/publications/i/item/9789240125124
+FICHA 188 / 498 • REFERÊNCIAS CLICÁVEIS • 30/11/2026
 200
 ```
 
