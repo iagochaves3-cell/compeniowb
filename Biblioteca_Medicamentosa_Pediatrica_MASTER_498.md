@@ -8472,40 +8472,29 @@ FICHA 175 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 187
 
 ```text
 176. Enalapril
+APRESENTAÇÕES E REGISTRO DOCUMENTAL NO BRASIL
+Renitec (Organon), registro-base 1.0029.0031 na Lista A da Anvisa consultada: comprimidos orais de 5, 10 e 20 mg de maleato de enalapril, 30 unidades, com uso adulto nas duas bulas. A composição descreve, respectivamente, 3,82; 7,64; e 15,29 mg de enalapril base livre; não substituir a unidade do rótulo pela quantidade de base. A lista de referência não demonstra estoque, nova indicação pediátrica nem vigência de cada embalagem. Não presumir solução comercial brasileira, fracionamento ou concentração de manipulado com essas fontes.
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hipertensão arterial
-> 1 mês
-Iniciar 0,08 mg/kg VO 24/24 h (máximo inicial 5 mg). Titular à PA;
-doses acima de 0,58 mg/kg/dia ou 40 mg/dia não estudadas.
-Alternativa ≥ 6 anos e ≥ 20 kg: 20-50 kg, iniciar 2,5 mg/dia, teto 20
-mg/dia; > 50 kg, iniciar 5 mg/dia, teto 40 mg/dia. Uso contínuo. [S1]
-Insuficiência
-cardíaca
-> 1 mês
-Iniciar 0,1 mg/kg/dia VO em 1-2 tomadas; aumentar gradualmente
-em cerca de 2 semanas até 0,5 mg/kg/dia conforme tolerância,
-respeitando teto adulto. Uso contínuo com reavaliação. [S1]
-Off-label; evidência pediátrica limitada.
-Hipertensão
-neonatal
-RN, uso excepcional
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-0,04 mg/kg/dia VO inicial; faixa publicada 0,04-0,1 mg/kg/dia; teto
-publicado 0,27 mg/kg/dia. [S1]
-Off-label de alto risco: 0,1 mg/kg como primeira dose já se associou
-a oligúria/hipotensão; não recomendado rotineiramente.
-MONITORIZAÇÃO E PRECAUÇÕES PA, K e creatinina antes/após titulação; risco de hiperpotassemia
-com espironolactona. Evitar gestação, angioedema por IECA, estenose bilateral renal; uso pediátrico
-com TFG < 30 exige especialista.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 26)
-Hipertensão arterial e insuficiência cardíaca (uso adulto na bula; uso pediátrico off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Enalapril (aeped.es)
-FICHA 176 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-188
+Hipertensão arterial: a Diretriz Brasileira de Hipertensão 2025 discute os IECA por classe em contextos pediátricos específicos. Não aplicar o quadro adulto ao paciente pediátrico.
+Epaned (EUA) é solução oral pronta de maleato de enalapril a 1 mg/mL. O rótulo distingue hipertensão após 1 mês de vida das demais indicações e não recomenda uso com idade ≤1 mês, em prematuros que ainda não alcançaram 44 semanas de idade pós-concepcional corrigida, nem em pacientes pediátricos com TFG <30 mL/min/1,73 m². Ensaios de eficácia pediátrica do rótulo incluíram 6–16 anos, não menores de 6 anos; publicação estrangeira não equivale a indicação no Brasil. Limite estudado não é teto universal.
+No SmPC britânico dos comprimidos consultados, as duas faixas para hipertensão são 20 a <50 kg e ≥50 kg, em quem consegue deglutir comprimido. Exatos 50 kg pertencem à faixa superior naquele produto. O estudo envolveu crianças de 6–16 anos e ≥20 kg; não importar esses limites para Epaned ou Renitec.
+Insuficiência cardíaca: a evidência pediátrica depende da etiologia e da fisiologia. O rótulo de Epaned não estabelece segurança e eficácia pediátricas para insuficiência cardíaca ou disfunção ventricular esquerda assintomática. O ensaio em lactentes com ventrículo único não apoia uso rotineiro nessa população; não generalizar o achado para outras cardiopatias.
+Neonatologia: não transformar o esquema neonatal histórico em dose selecionável. Coorte observacional associou início antes de 30 dias a mais eventos adversos; não estabelece dose segura nem causalidade. A tabela anterior e a expressão “teto adulto” foram preservadas no histórico, não são instruções operacionais.
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir pressão arterial, potássio, função renal e estado volêmico antes do início e após mudanças, com supervisão clínica. Depleção de volume pode aumentar o risco de hipotensão. Conferir uso de poupadores de potássio, suplementos de potássio e outros fármacos do sistema renina–angiotensina. A bula brasileira contraindica quando há antecedente de angioedema por IECA, angioedema hereditário/idiopático e alisquireno com diabetes; também contraindica associação com inibidor de neprilisina e exige intervalo mínimo de 36 horas antes ou após sacubitril/valsartana. Evitar exposição na gestação. Edema de língua ou dificuldade respiratória exige avaliação urgente.
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+Ficha documental; sem cálculo ou conversão para mL. Para uso individual, confirmar produto, concentração, população, indicação, função renal e protocolo aplicável. Não usar a apresentação estrangeira como substituto de cadastro brasileiro.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+Anvisa — Lista A de medicamentos de referência, 11/03/2026 — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
+Organon Brasil — Renitec, bula profissional — https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/renitec_bula_profissional.pdf
+Organon Brasil — Renitec, bula do paciente — https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/renitec_bula_paciente.pdf
+EUA — rótulo de Epaned, §§2.1, 3 e 8.4 — https://dailymed-us-east-1.awsprod.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e6dbda02-779e-420c-893d-d0fea09432be
+Reino Unido — SmPC de enalapril, §§4.2 e 5.1 — https://www.medicines.org.uk/emc/product/2673/smpc
+Diretriz Brasileira de Hipertensão 2025, cap. 9 — https://doi.org/10.36660/abc.20250624
+Coorte de segurança neonatal, PubMed 27826711 — https://pubmed.ncbi.nlm.nih.gov/27826711/
+Ensaio em lactentes com ventrículo único — https://pmc.ncbi.nlm.nih.gov/articles/PMC3692364/
+FICHA 176 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 188
 ```
 
 
