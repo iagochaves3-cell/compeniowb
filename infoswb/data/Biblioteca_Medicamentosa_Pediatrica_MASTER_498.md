@@ -8229,6 +8229,21 @@ FICHA 168 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 169. Dopamina
+REVISÃO DOCUMENTAL F169 — CLORIDRATO, INFUSÃO E POPULAÇÃO
+Não usar o esquema histórico abaixo para prescrever, diluir ou ajustar bomba. Dopacris (Cristália, registro-base 1.0298.0106) é solução injetável com 5 mg de cloridrato de dopamina por mL, caixa com 10 ampolas de 10 mL na apresentação examinada. O teor da ampola pertence ao sal declarado e não é a concentração final de infusão. Não inferir equivalência com dopamina base, outra apresentação ou as concentrações padronizadas no manual estrangeiro.
+A bula do paciente e a profissional disponibilizadas pelo titular declaram aprovação pela Anvisa em 23/06/2026 e uso adulto, por infusão intravenosa lenta após diluição, nunca por injeção intravenosa direta. A VPS não estabelece segurança e eficácia em crianças. Não misturar com bicarbonato ou outras soluções alcalinas. Não se confirma volume final por volume nominal de bolsa; esta nota não libera preparo nem compatibilidade em conexão em Y.
+A ficha histórica remete ao Manual Parenteral do CHEO (pediátrico/adulto), que separa o manual neonatal. As faixas, limites e concentrações institucionais não substituem a bula brasileira e não devem ser transferidos para recém-nascidos. A VPS cita diretriz antiga ao mencionar dopamina como primeira linha no choque séptico; isso não representa a orientação pediátrica atual. O algoritmo SSC pediátrico de 2026 indica adrenalina ou noradrenalina, sem preferência estabelecida entre elas. A diretriz KDIGO publicada desaconselha dopamina em baixa dose para prevenir ou tratar lesão renal aguda. Nenhuma nova dose, diluição ou regra de cálculo foi liberada.
+
+Cristália: apresentação Dopacris: https://www.cristalia.com.br/produto/solucao-injetavel-5-mgml-2
+Cristália: bula profissional aprovada em 23/06/2026: https://www.cristalia.com.br/produto/85/bula-profissional
+Cristália: bula do paciente aprovada em 23/06/2026: https://www.cristalia.com.br/produto/85/bula-paciente
+CHEO: Manual Parenteral, referência pediátrica/adulta estrangeira: https://outreach.cheo.on.ca/manual/1555
+CHEO e The Ottawa Hospital: manual neonatal estrangeiro: https://outreach.cheo.on.ca/manual/1332
+SCCM: Surviving Sepsis Campaign pediátrica 2026: https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in
+SCCM: algoritmo pediátrico de sepse e choque 2026: https://sccm.org/SCCM/media/SCCM/PDFs/SSC-Children-Quick-Guide-Infographic-2026.pdf
+KDIGO: diretriz publicada de lesão renal aguda, recomendação 3.5.1: https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf
+
+ESQUEMA HISTÓRICO PARA CONSULTA (ver ressalvas acima)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
