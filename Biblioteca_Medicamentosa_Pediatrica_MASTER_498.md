@@ -8680,54 +8680,28 @@ FICHA 182 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 194
 ## Ficha 183: Escopolamina (Butilbrometo de — página 195
 
 ```text
-183. Escopolamina (Butilbrometo de
-Escopolamina)
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Espasmos/cólicas
-gastrointestinais,
-biliares e
-geniturinárias
-> 6 anos, via oral
-Butilbrometo de escopolamina: 10-20 mg VO por dose, 3-5
-vezes/dia; teto derivado da faixa: 100 mg/dia. Uso breve, conforme
-causa; dor persistente exige diagnóstico. [S1]
-Espasmos/cólicas
-quando via
-parenteral indicada
-1 mês-17 anos
-EV lenta: 1 mês-4 anos, 0,3-0,6 mg/kg/dose, máximo 5 mg, a cada
-6-8 h; 5-11 anos, 5-10 mg/dose a cada 6-8 h; 12-17 anos, 10-20
-mg/dose a cada 6-8 h. Não exceder 1,5 mg/kg/dia. Usar menor
-duração necessária. [S1]
-Esquemas pediátricos da AEP são off-label conforme formulação.
-Aplicar sempre o menor dos limites.
-Secreções
-respiratórias na fase
-final de vida
-≥ 1 mês, cuidados
-paliativos
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Bolus SC/EV/IM: 1 mês-4 anos 0,3-0,5 mg/kg/dose, máximo 5 mg; 3-4
-vezes/dia; 5-11 anos 5-10 mg 3-4 vezes/dia; ≥ 12 anos 10-20 mg 3-4
-vezes/dia. Alternativa SC contínua: 1 mês-4 anos 1,5 mg/kg/DIA,
-máximo 15 mg/dia; 5-11 anos 30 mg/dia; ≥ 12 anos 60-80 mg/dia.
-Titular ao conforto, mantendo enquanto benefício. EV lenta em ≥ 1
-min. [S2]
-Off-label. Não confundir com bromidrato; soluções/doses diferentes.
-MONITORIZAÇÃO E PRECAUÇÕES Evitar obstrução/íleo, retenção urinária, megacólon, miastenia,
-glaucoma de ângulo fechado e taquiarritmia. Monitorar FC, distensão e diurese; não usar para
-mascarar abdome agudo.
+183. Escopolamina (Butilbrometo de Escopolamina)
+REVISÃO DOCUMENTAL • SEM CÁLCULO OU PRESCRIÇÃO
+A substância desta ficha é o butilbrometo de escopolamina, não o bromidrato de escopolamina. Não substituir por nome abreviado, não recalcular dose pela equivalência química com escopolamina e não confundir a monodroga com a associação que contém dipirona.
+
+APRESENTAÇÕES BRASILEIRAS CONFIRMADAS NA LISTA DE REFERÊNCIA
+Buscopan (Cosmed, registro 1.7817.0890): comprimido revestido de 10 mg e solução oral de 10 mg/mL. Na bula de paciente do frasco de 20 mL, 1 mL corresponde a 20 gotas e cada gota a 0,5 mg do butilbrometo. Este fator vale para essa apresentação e seu gotejador, não para outros produtos, frascos ou vias. A bula do fabricante disponível é de 02/02/2021; a edição profissional vigente no Bulário para o produto oral não foi confirmada. Não extrapolar o limite etário do comprimido para as gotas nem inferir indicação neonatal. As orientações por faixa etária e por peso da bula não devem ser somadas, intercambiadas ou convertidas em um algoritmo sem conciliação.
+Hypofarma (registro 1.0387.0080): monodroga injetável de 20 mg/mL, ampola de 1 mL, vias IV, IM ou SC, conforme as bulas do fabricante. A Lista A registra a entrada dessa apresentação em 03/11/2025. A exclusão na mesma data por descontinuação temporária de fabricação é da apresentação injetável Cosmed, não das formas orais Cosmed nem do produto Hypofarma. Lista de referência não comprova estoque ou intercambialidade de vias e regimes.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+As bulas Hypofarma não indicam o injetável na diarreia aguda ou persistente da criança e contraindicam a via IM em pacientes sob anticoagulação. Verificar contraindicações do produto, incluindo miastenia gravis, megacólon, obstrução ou íleo, retenção urinária, glaucoma de ângulo fechado e taquicardia, conforme a apresentação. A via parenteral exige ambiente assistencial com capacidade de monitorização e resposta a reações graves. Dor abdominal importante, inexplicada, persistente ou em piora exige investigação clínica; o antiespasmódico não substitui a avaliação.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 27)
-Espasmos e cólicas do trato gastrointestinal, biliar e geniturinário; secreções respiratórias na fase final de
-vida (off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Butilbrometo de escopolamina (aeped.es)
-[S2] APPM 2024 - Butilbrometo de escopolamina,pp 107-108 (appm.org.uk)
-FICHA 183 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-195
+Cólicas e espasmos gastrointestinais, biliares e geniturinários; secreções respiratórias em fim de vida constam como contexto especializado em referência estrangeira histórica. As tabelas estrangeiras AEP/APPM da versão anterior não são posologias brasileiras nem aplicáveis de modo universal por idade ou via; conservar na versão histórica sem uso operacional. Em ensaio canadense de emergência (236 pacientes de 8 a 17 anos), a via oral não demonstrou superioridade sobre paracetamol para dor abdominal cólica inespecífica; não extrapolar para lactentes, via parenteral ou cuidados paliativos.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+Anvisa — inclusões na Lista A — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
+Anvisa — exclusão específica do injetável Cosmed — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-excluidos-05022025.pdf
+Cosmed — bula para o paciente, gotas 10 mg/mL — https://www.buscopan.com.br/assets/files/bula-buscopan-gotas.pdf
+Hypofarma — bula profissional do injetável — https://hypofarma.com.br/wp-content/uploads/2022/07/1-0387-0080.pdf
+Hypofarma — bula para o paciente do injetável — https://hypofarma.com.br/wp-content/uploads/2022/07/1-0387-0080_paciente.pdf
+Poonai et al., CMAJ 2020 — ensaio randomizado — https://pmc.ncbi.nlm.nih.gov/articles/PMC7721397/
+FICHA 183 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 195
 ```
 
 
