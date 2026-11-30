@@ -8769,34 +8769,25 @@ FICHA 185 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 197
 
 ```text
 186. Espiramicina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Toxoplasmose na
-gestante para
-reduzir transmissão
-vertical
-Tratamento MATERNO,
-inclusive gestante
-adolescente
-Espiramicina 1 g (3.000.000 UI) VO a cada 8 h. Iniciar diante de
-infecção materna no período em que espiramicina é indicada;
-manter até esclarecimento diagnóstico/amniocentese e definição da
-estratégia fetal. Diretriz MS usa espiramicina inicialmente até 16
-semanas; após esse marco, avaliar sulfadiazina/pirimetamina/ácido
-folínico conforme investigação fetal. [S1]
-Não é posologia do RN nem tratamento suficiente da infecção fetal
-confirmada.
-MONITORIZAÇÃO E PRECAUÇÕES Acompanhar no pré-natal de alto risco, sorologia e
-ultrassonografia; confirmar necessidade de troca conforme idade gestacional/PCR fetal. Cautela com
-QT, hepatopatia e interação com outros prolongadores de QT.
+APRESENTAÇÃO BRASILEIRA E UNIDADE • TRATAMENTO MATERNO
+Rovamicina (Sanofi Medley), registro 1.8326.0363, comprimido revestido oral de 1,5 MUI (1.500.000 UI) por unidade. A Anvisa a relaciona como medicamento de referência. O termo de aquisição do Ministério da Saúde de 2025 identifica a apresentação 1.8326.0363.001-9; a informação de aquisição não prova estoque local nem validade atual do registro. As cópias do fabricante localizadas em espelho trazem uso adulto; a edição mais recente no Bulário não foi confirmada. [S1–S3]
+TOXOPLASMOSE NA GESTAÇÃO IMUNOCOMPETENTE • SEM CÁLCULO OU PRESCRIÇÃO
+A espiramicina é parte do manejo da infecção materna para reduzir a transmissão vertical nos ramos aplicáveis da NT 100/2022 do Ministério da Saúde. É uma decisão obstétrica, inclusive quando a gestante é adolescente, não uma dose pediátrica por peso. Como referência documental de SES-SP para o ramo em que a espiramicina está indicada: 3.000.000 UI VO a cada 8 h, equivalentes a 2 comprimidos de 1.500.000 UI. A equivalência em massa descrita no protocolo é específica; não usar fator UI↔mg genérico nem assumir que 3 MUI seja a concentração do comprimido. [S4–S5]
+A diretriz nacional distingue a primeira sorologia até 16 semanas da sorologia posterior e das sorologias seriadas. Não usar 16 semanas como troca automática universal: o ramo depende de sorologia, avidez quando interpretável, ultrassonografia, acesso à amniocentese e PCR. No pré-natal de alto risco, a amniocentese, quando indicada, é após 18 semanas e com pelo menos 4 semanas desde a provável infecção. Isso não é o limite de início da espiramicina. Quando a avaliação fetal por amniocentese não pode ser feita, a diretriz descreve trocar para o esquema combinado no ramo correspondente a partir de 16 semanas. Suspeita ou confirmação fetal requer o ramo especializado, incluindo as exceções do primeiro trimestre; espiramicina isolada não é tratamento da infecção fetal confirmada. A Linha de Cuidado contém limiar de 18 semanas para esquema e não deve ser misturada com os fluxogramas da NT 100/2022. [S4,S6]
+MONITORIZAÇÃO E PRECAUÇÕES
+Acompanhar pelo pré-natal de alto risco, conforme sorologia e imagem; confirmar tempo de infecção e plano materno-fetal. Rever interações e risco de QT longo, distúrbios eletrolíticos, deficiência de G6PD, hipersensibilidade e função hepática conforme bula. Não reutilizar o esquema materno em recém-nascido ou no tratamento da toxoplasmose congênita. Investigar o recém-nascido exposto conforme a diretriz, mesmo quando a triagem negativa não afasta a suspeita. [S3–S4,S7]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 27)
-Tratamento da toxoplasmose adquirida na gestação para prevenção da transmissão vertical (uso materno).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] MS - Nota Técnica 480/2021, disponibilidade e posologia de toxoplasmose (farmaciacidada.es.gov.br)
-[S2] MS - Tratamento da gestante com toxoplasmose (gov.br)
-FICHA 186 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-198
+Toxoplasmose adquirida na gestação e redução do risco de transmissão vertical. O texto anterior permanece no histórico; não extrapolar limiar, dose, duração ou população.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+[S1] Anvisa • IN 353/2025 • referência Rovamicina 1,5 MUI — https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000353&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2025
+[S2] Ministério da Saúde • aquisição de espiramicina 1.500.000 UI • Contrato 318/2025 — https://www.gov.br/saude/pt-br/acesso-a-informacao/licitacoes-e-contratos/contratos-dlog/dlog-2025/contrato-no-318-2025-processo-no-25000-013164-2025-94/contrato-no-318-2025-processo-no-25000-013164-2025-94
+[S3] Sanofi Medley • VP e VPS Rovamicina (cópias datadas de 02/07/2025 em espelho) — https://ecompedpharma.retailon.com.br/rovamicina-1-5-16cpr-2984
+[S4] Ministério da Saúde • diretriz nacional, Nota Técnica 100/2022 — https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-1002022-cgpam-dsmi-saps-ms.pdf
+[S5] SES-SP • Documento Técnico de Vigilância Epidemiológica da Toxoplasmose, Quadro 7 — https://portal.saude.sp.gov.br/resources/cve-centro-de-vigilancia-epidemiologica/areas-de-vigilancia/doencas-transmitidas-por-agua-e-alimentos/doc/2023/toxoplasmosedocteucnico.pdf#page=25
+[S6] Ministério da Saúde • Linha de Cuidado do Pré-Natal • limiar distinto — https://linhasdecuidado.saude.gov.br/portal/pre-natal-baixo-risco/unidade-de-atencao-primaria/planejamento-terapeutico/index.php/hoki69
+[S7] SES-MG • assistência farmacêutica e fluxo da toxoplasmose — https://ajudasaf.saude.mg.gov.br/54273-2/componente-estrategico/fluxos/toxoplasmose/
+FICHA 186 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 198
 ```
 
 
