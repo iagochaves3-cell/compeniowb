@@ -8594,63 +8594,27 @@ FICHA 179 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 191
 
 ```text
 180. Eritromicina
+APRESENTAÇÕES E REGISTRO DOCUMENTAL NO BRASIL
+Estolato oral, eritromicina base, etilsuccinato, lactobionato EV e formulação oftálmica são apresentações distintas. Na VP/VPS documental de Rubromicin (Prati-Donaduzzi, registro 1.2568.0089), 25 e 50 mg/mL referem-se ao equivalente de eritromicina, e não à massa de estolato. A cópia do fabricante não comprova a vigência de cada embalagem. O genérico Prati é outro registro, 1.2568.0208; não transferir para ele especificações do similar. A Lista A de exclusões da Anvisa informa caducidade do registro 1.0575.0068 de Ilosone (inclui suspensões de 25 e 50 mg/mL), não de toda eritromicina oral. Não há confirmação aqui de estoque, da bula atual do genérico ou da apresentação brasileira EV exata.
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Coqueluche
-Crianças; evitar
-escolha inicial em RN
-40-50 mg/kg/DIA VO divididos em 4 tomadas (de 6/6 h), máximo 2
-g/dia, por 14 dias. Alternativa ChAMP para ≥ 4 semanas: 10
-mg/kg/dose VO de 6/6 h, máximo 250 mg/dose, por 7 dias. As
-durações pertencem a diretrizes distintas; não encurtar o esquema
-CDC sem adoção formal de protocolo. [S2, S3]
-No RN < 1 mês, azitromicina é preferida; se eritromicina necessária,
-vigiar estenose hipertrófica de piloro.
-Conjuntivite
-neonatal por
-clamídia
-RN a termo
-50 mg/kg/dia VO divididos de 6/6 h durante 14 dias. Pode ser
-necessário novo ciclo após documentar persistência. [S1]
-Tratamento tópico isolado não erradica infecção sistêmica.
-Pneumonia atípica
-por agente
-suscetível
-Crianças/adolescentes
-≥ 4 semanas: 30-50 mg/kg/DIA VO em 3-4 tomadas; alternativa EV
-15-20 mg/kg/DIA em 4 doses, máximo 4 g/dia. Diluir EV em SF para
-1-5 mg/mL, preferir ≤ 1 mg/mL, e infundir em 20-60 min. Para
-Mycoplasma sensível, consenso japonês: 25-50 mg/kg/DIA VO em
-4-6 tomadas por 14 dias. Outros agentes/sítios exigem duração
-própria e reavaliação em 48-72 h. [S3, S4]
-Uso procinético
-gastrointestinal
-Neonatos > 14 dias,
-dados limitados
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Regimes estudados VO: 1,5-2,5 mg/kg/dose de 6/6 h (baixa dose); 5
-mg/kg/dose de 6/6 h por 14 dias (intermediária); 10-12,5 mg/kg/dose
-de 6/6 h (alta dose). ChAMP ≥ 4 semanas: 3 mg/kg/dose VO de 6/6 h,
-titulável até 10 mg/kg/dose (máximo 250 mg/dose); EV 3
-mg/kg/dose de 6-8 h, máximo 250 mg/dose. Duração conforme
-resposta/tolerância; reavaliar uso prolongado. [S1, S3]
-Off-label; eficácia variável, sobretudo dose alta; não prescrever
-todas as alternativas simultaneamente.
-MONITORIZAÇÃO E PRECAUÇÕES QT, interação CYP 3A4, função hepática e tolerância
-gastrointestinal. Nos RN, vigiar vômitos em jato/estenose pilórica. Evitar associação com
-domperidona.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 26)
-Tratamento da coqueluche, pneumonia atípica, conjuntivite neonatal por clamídia; procinético
-gastrointestinal (off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Eritromicina (aeped.es)
-[S2] CDC - Antimicrobial agents for pertussis (cdc.gov)
-[S3] ChAMP/PCH - Eritromicina, março 2023 (pch.health.wa.gov.au)
-[S4] Japanese Society of Mycoplasmology - Guiding principles 2014 (square.umin.ac.jp)
-FICHA 180 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-192
+Coqueluche: a Nota Técnica Conjunta 165/2025 do Ministério da Saúde, citada pela SES-MG, prioriza azitromicina e coloca eritromicina como terceira escolha após claritromicina. O Quadro 1 distingue tratamento de casos e elegibilidade dos contatos prioritários à quimioprofilaxia. Nas linhas pediátricas, o quadro apresenta 40 mg/kg/dia em quatro tomadas; para menores de seis meses indica 14 dias, e dos seis meses a menores de 12 anos indica 7 a 14 dias e teto de 2 g/dia. A linha para adolescentes com 12 anos ou mais ou peso de pelo menos 45 kg e adultos é específica. Não fundir os ramos em pacientes próximos ao limite nem usar os esquemas CDC/PCH como substituto do quadro brasileiro. Em recém-nascidos não selecionar eritromicina de rotina; avaliação especializada, apresentação e protocolo local são indispensáveis.
+Oftalmia neonatal por clamídia: avaliação e tratamento sistêmico são diferentes da profilaxia ocular ao nascimento. O CDC especifica eritromicina base ou etilsuccinato no tratamento sistêmico e não respalda uso tópico isolado. Não transportar diretamente a regra estrangeira para o estolato brasileiro nem usar a pomada profilática como tratamento. A Nota Técnica 11/2024 do Ministério da Saúde trata da profilaxia ocular, não libera esquema sistêmico ou intercambialidade. Em lactentes pequenos, monitorar sinais compatíveis com estenose pilórica quando houver exposição indicada a macrolídeo.
+Pneumonia: distinguir etiologia e idade; pneumonia do lactente por clamídia não é o mesmo cenário de pneumonia atípica em escolares e adolescentes. Não usar um esquema oral genérico como preparo EV. O uso procinético neonatal é outro contexto e não foi liberado, nem deve usar os esquemas anti-infecciosos.
+MONITORIZAÇÃO E PRECAUÇÕES
+Verificar hepatopatia para o estolato, risco de QT prolongado e interações, incluindo medicamentos que prolongam QT. Não extrapolar contraindicações, diluição, estabilidade ou velocidade entre sais, vias e produtos.
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+Ficha documental, sem cálculo automático ou conversão para mL. A posologia e diluições do registro anterior estão no histórico, não são regras operacionais. Não calcular concentração final EV, doses neonatais ou fracionamento sem produto exato e validação específica.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+Ministério da Saúde — Nota Técnica Conjunta 165/2025, coqueluche, Quadro 1 — https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-conjunta-no-165-2025-dpni-svsa-ms.pdf
+SES-MG — fluxo de assistência farmacêutica da coqueluche — https://ajudasaf.saude.mg.gov.br/54273-2/componente-estrategico/fluxos/coqueluche/
+Anvisa — exclusões da Lista A, Ilosone estolato — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-excluidos-05022025.pdf
+Prati-Donaduzzi — VP/VPS de Rubromicin, edição documental identificada — https://pratidonaduzzi.com.br/produtos/marcas?file=bula_medicamento&id=247&task=download
+Anvisa — estolato Prati, registro 1.2568.0208, consulta por processo — https://consultas.anvisa.gov.br/#/medicamentos/25351470367200801/
+Anvisa — Farmacopeia Brasileira, estolato suspensão oral — https://www.bibliotecadigital.anvisa.ibict.br/jspui/handle/anvisa/1182
+Ministério da Saúde — Nota Técnica 11/2024, profilaxia ocular ao nascimento — https://www.gov.br/saude/pt-br/composicao/saps/publicacoes/notas-tecnicas/nota-tecnica-no-11-2024-cacriad-cgaci-dgci-saps-ms
+CDC — infecção neonatal por clamídia: base/etilsuccinato, tratamento e seguimento — https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm
+FICHA 180 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 192
 ```
 
 
