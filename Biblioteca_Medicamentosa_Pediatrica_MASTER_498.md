@@ -8537,38 +8537,26 @@ FICHA 177 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 189
 
 ```text
 178. Enzimas Pancreáticas (Pancrelipase)
+APRESENTAÇÕES E REGISTRO DOCUMENTAL NO BRASIL
+Pancreatina é a denominação usada nas bulas brasileiras. Creon (Abbott, registro 1.0553.0337) tem cápsulas de microgrânulos acidorresistentes com 10.000 ou 25.000 unidades de atividade de lipase por cápsula nas bulas BU38 (paciente) e BU39 (profissional) de 18/08/2026. Amilase e protease têm atividades próprias; seus números variam entre farmacopeias e não substituem a unidade de lipase. Não converter para mg nem assumir equivalência entre produtos pelo nome.
+O relatório 1001 da Conitec também identifica Suprenz, registro 1.2576.0023. Não foram confirmadas neste levantamento as duas bulas atuais de cada forma de Suprenz, nem a atividade por medida da apresentação de microcomprimidos com dosador. Não transferir para ele a técnica, as apresentações ou as medidas de Creon.
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Insuficiência
-pancreática
-exócrina: fibrose
-cística, pancreatite
-crônica e síndrome
-de Shwachman-Diam
-ond
-Do nascimento à
-adolescência
-VO junto às refeições. ≤ 12 meses: 3.000 U de lipase por 120 mL de
-fórmula ou por mamada. > 12 meses-< 4 anos: iniciar 1.000 U de
-lipase/kg/refeição; ≥ 4 anos: 500 U/kg/refeição. Lanches: cerca de
-metade da dose da refeição. Titular à absorção/esteatorreia e
-crescimento; limites usuais 2.500 U/kg/refeição, 10.000 U/kg/dia ou
-4.000 U/g de gordura ingerida/dia. Uso contínuo enquanto houver
-insuficiência. [S1]
-Unidade é de LIPASE; não de massa total da pancrelipase.
-Necessidade maior exige investigação de resposta/aderência, não
-escalada automática.
-MONITORIZAÇÃO E PRECAUÇÕES Não triturar/mastigar microgrânulos. Não misturar à mamadeira
-inteira. Vigiar constipação, dor e colonopatia fibrosante em altas doses; hiperuricemia em pacientes
-de risco.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 26)
-Insuficiência pancreática exócrina na fibrose cística, pancreatite crônica e síndrome de
-Shwachman-Diamond.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AbbVie - Creon, prescrição profissional (rxabbvie.com)
-FICHA 178 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-190
+A bula brasileira de Creon contempla insuficiência pancreática exócrina em crianças e adultos, inclusive associada a fibrose cística, pancreatite crônica e síndrome de Shwachman-Diamond. A presença do diagnóstico de base, isoladamente, não estabelece insuficiência exócrina. O PCDT de fibrose cística é específico para essa doença e inclui cenários de avaliação por elastase fecal e de suspeita qualificada nos primeiros meses. O PCDT de insuficiência pancreática exócrina e a Portaria 40/2025 têm escopo próprio; ampliação no SUS não comprova estoque ou intercambialidade.
+Na fibrose cística, o PCDT indica faixa inicial de 500 a 1.000 unidades de lipase/kg por refeição principal, conforme peso, gordura da dieta e resposta, com limites de 2.500 unidades/kg por refeição e 10.000 unidades/kg por dia. São limites em dimensões diferentes, não metas de titulação. A bula específica de Creon usa menos de 4 e mais de 4 anos; a idade exata de 4 anos não está explicitada nesses ramos. Não substituir esse limite por ≥4 anos de rótulo estrangeiro. A dose fixa por mamada ou por volume de fórmula da ficha histórica não foi validada para as cápsulas brasileiras; não deduzir fração de conteúdo ou concentração líquida por equivalência aritmética.
+MONITORIZAÇÃO E PRECAUÇÕES
+Acompanhar crescimento, estado nutricional, esteatorreia e sintomas abdominais. Distensão, dor nova ou constipação persistente justificam reavaliação antes de aumentar a dose; doses altas se associam a colonopatia fibrosante. Não esmagar ou mastigar microgrânulos. Para quem não consegue engolir a cápsula, a bula específica e o PCDT têm instruções distintas sobre o veículo e o momento em relação às refeições; não fundir as instruções nem misturar à mamadeira inteira. A bula profissional de Creon descreve gastrostomia, com teste prévio do sistema, e não recomenda calibre PEG abaixo de 16 Fr para as cápsulas de 10.000/25.000. Isso não valida uso em qualquer sonda, preparo neonatal ou volume de lavagem universal.
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+Ficha documental, sem cálculo automático. Confirmar diagnóstico de insuficiência exócrina, indicação, produto, via, atividade de lipase por unidade e técnica com equipe de referência; a ficha não calcula frações de cápsula, doses neonatais nem preparos enterais. O quadro estrangeiro anterior foi preservado no histórico.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+Abbott Brasil — Creon 10.000 e 25.000, bula profissional BU39, 18/08/2026 — https://www.abbott.com/content/dam/abbottdam/corp/gmea/global/corporate-sites/br/documents/nossas-bulas/BU-39-Creon-10-000-25-000-Bula-Profissional-FINAL.pdf
+Abbott Brasil — Creon, bula do paciente BU38, 18/08/2026 — https://www.abbottbrasil.com.br/nossas-bulas/creon-bula-do-paciente.html
+Ministério da Saúde — PCDT Fibrose Cística, Portaria Conjunta 5/2024 — https://www.gov.br/conitec/pt-br/midias/protocolos/20211230_portal-portaria-conjunta-no-25_pcdt_fibrose-cistica.pdf/@@display-file/file
+Ministério da Saúde — PCDT Insuficiência Pancreática Exócrina, Portaria 112/2016 — https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt_insuficienciapancreaticaexocrina-fev2016.pdf/@@display-file/file
+Conitec — relatório técnico 1001, registro e escopo de indicação — https://www.gov.br/conitec/pt-br/midias/relatorios/2025/relatorio-de-recomendacao-no-1001-ampliacao-de-uso-da-pancreatina
+Ministério da Saúde — ampliação da pancreatina no SUS, Portaria 40/2025 — https://bvsms.saude.gov.br/bvs/saudelegis/sctie/2025/prt0040_29_05_2025.html
+Anvisa — Bulário Eletrônico — https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+FICHA 178 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 190
 ```
 
 
