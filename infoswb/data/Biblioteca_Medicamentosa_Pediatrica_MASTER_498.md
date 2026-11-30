@@ -8509,45 +8509,26 @@ FICHA 174 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 186
 
 ```text
 175. Emulsão Lipídica 20%
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Aporte energético e
-ácidos graxos
-essenciais em
-nutrição parenteral
-Crianças; adolescentes
-Emulsão 20% = 0,2 g/mL: iniciar 0,5-1 g/kg/dia EV; aumentar 0,5
-g/kg/dia, até 3 g/kg/dia nas crianças. Adolescentes: iniciar 1 g/kg/dia;
-máximo 2,5 g/kg/dia. Velocidade nutricional máxima 0,25 g/kg/h =
-1,25 mL/kg/h. Se infundida em 24 h: mL/h = g/kg/dia × peso ÷ 4,8.
-Manter enquanto houver necessidade de nutrição parenteral. [S1]
-Toxicidade sistêmica
-por anestésicos
-locais
-Pediatria até 70 kg;
-acima desse peso ver
-esquema fixo ASRA
-Emulsão 20%: 1,5 mL/kg EV em 2-3 min; seguir 0,25 mL/kg/min. Se
-instabilidade persistir, repetir bolus e dobrar infusão para 0,5
-mL/kg/min. Continuar > 15 min após estabilidade, respeitando
-máximo acumulado 12 mL/kg (ASRA). CHEO descreve alternativa
-mais conservadora: bolus em 1 min e teto 10 mL/kg em 30 min; não
-somar protocolos. Acima de 70 kg: bolus aproximadamente 100 mL
-em 2-3 min e 250 mL em 15-20 min, com os mesmos critérios de
-escalonamento/teto cumulativo. [S1, S2]
-Off-label; velocidade de resgate é distinta da velocidade nutricional;
-não substituir por propofol.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar triglicérides, função hepática e tolerância; risco de
-sobrecarga lipídica. Resgate integra ressuscitação e exige controle da dose cumulativa.
+ESQUEMAS POR INDICAÇÃO • CONSULTA DOCUMENTAL
+NUTRIÇÃO PARENTERAL — Não usar um teto genérico de velocidade para todas as emulsões 20%. A concentração de lipídios (0,2 g/mL) não torna os produtos intercambiáveis: confirmar composição, apresentação, faixa etária e situação do registro. A referência anterior do CHEO descrevia prática de um serviço estrangeiro; não aplicar suas taxas às bulas brasileiras.
+SMOFlipid 20% — Fresenius Kabi, bula BU 05, registro-base informado na bula 1.0041.0112. Emulsão IV de soja, triglicerídeos de cadeia média, oliva e peixe, 200 mg/mL de lipídios, frascos de 100 ou 500 mL no documento. Uso nutricional hospitalar. Para recém-nascidos e lactentes, a bula indica início de 0,5–1 g/kg/dia, aumento gradual de 0,5–1 g/kg/dia, teto de 3 g/kg/dia e taxa de até 0,125 g/kg/h; para crianças, teto de 3 g/kg/dia e até 0,15 g/kg/h, com progressão na primeira semana. A bula não dá corte separado para adolescentes. Em prematuros e recém-nascidos de baixo peso, descreve infusão contínua por aproximadamente 24 h. Em neonatos e menores de 2 anos, protege-se a solução e o equipo da luz durante a administração. Confirmar registro por apresentação, tolerância a lipídios e protocolo local antes do uso.
+LIPOVENOS 20% SIMPLES (soja; não MCT) — Registro-base histórico 1.0041.0048. A Anvisa publicou cancelamento por caducidade do processo 25001.017103/84-01 na RE 2.518/2025; não oferecer como apresentação vigente. A bula histórica de 2021 também tem uma divergência de unidade: 0,1 g/kg/h ÷ 0,2 g/mL resulta matematicamente em 0,5 mL/kg/h; os 0,625 mL/kg/h citados equivalem a 0,125 g/kg/h. Esta conferência não define uma velocidade recomendada e não deve ser usada para programar bomba. A medida sanitária não se estende automaticamente ao Lipovenos MCT ou a outras emulsões.
+RESGATE EM TOXICIDADE SISTÊMICA POR ANESTÉSICO LOCAL (LAST) — Uso off-label distinto de nutrição. A AHA 2025 recomenda emulsão lipídica IV para adultos e crianças com intoxicação que ameaça a vida (classe 1, C-LD); a dose ideal não está determinada pela diretriz. Acionar imediatamente a equipe de ressuscitação e o protocolo local de LAST. Conferir com o serviço qual produto compõe o kit; não assumir equivalência pelo rótulo 20% e não substituir por propofol.
+A ASRA 2020 v1.1 distingue abaixo de 70 kg e acima de 70 kg, sem ramo explícito para 70 kg exatos. Seguir o checklist original e o protocolo institucional nesses limites e nas fases de resgate; não mesclar a duração, a taxa e os tetos de outros protocolos. O checklist não é um esquema de nutrição nem uma autorização para empregar qualquer formulação.
+MONITORIZAÇÃO E PRECAUÇÕES
+Em nutrição parenteral, individualizar conforme eliminação de lipídios; acompanhar triglicerídeos, glicemia e função hepática, e, em neonatos especialmente prematuros com uso prolongado, plaquetas. A bula SMOFlipid lista contraindicações, incluindo hipersensibilidade a peixe/ovo/soja ou componentes, hiperlipidemia grave e choque agudo no contexto da indicação nutricional. Aplicabilidade e escolha do produto em ressuscitação são decisões do protocolo de LAST.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 26)
-Aporte calórico e de ácidos graxos essenciais em nutrição parenteral; resgate em toxicidade sistêmica por
-anestésicos locais (off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Emulsão lipídica 20% (outreach.cheo.on.ca)
-[S2] ASRA - LAST checklist 2020, vigente durante revisão 2026 (asra.com)
-FICHA 175 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-187
+Aporte energético e ácidos graxos essenciais na nutrição parenteral; resgate em LAST fora da indicação nutricional. Nenhuma prescrição, taxa ou troca de produto é automatizada nesta ficha.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+DOU, RE 2.518/2025: caducidade do Lipovenos simples — https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=07%2F07%2F2025&jornal=515&pagina=341
+Fresenius: SMOFlipid 20%, bula profissional BU 05 — https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/SMOFlipid%C2%AE%2020-%20-%20Bula%20Profissional%20de%20Sa%C3%BAde%20%28204%20KB%29.pdf.coredownload.inline.pdf
+Fresenius: SMOFlipid 20%, bula do paciente BU 05 — https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/SMOFlipid%C2%AE%2020-%20-%20Bula%20Paciente%20%28183%20KB%29.pdf.coredownload.inline.pdf
+Fresenius: Lipovenos 20%, bula profissional histórica BU 05 — https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Lipovenos%C2%AE%20%28glicerol%20e%20lecitina%20de%20ovo%20e%20%C3%B3leo%20de%20soja%29%20-%20Bula%20Profissional%20de%20Sa%C3%BAde%20%28220%20KB%29.pdf.coredownload.inline.pdf
+Fresenius: Lipovenos 20%, bula do paciente histórica BU 04 — https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Lipovenos%C2%AE%20%28glicerol%20e%20lecitina%20de%20ovo%20e%20%C3%B3leo%20de%20soja%29%20-%20Bula%20Paciente%20%28210%20KB%29.pdf.coredownload.inline.pdf
+AHA 2025: intoxicação grave por anestésicos locais — https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation
+ASRA 2020 v1.1: checklist oficial, em revisão — https://asra.com/docs/default-source/guidelines-articles/local-anesthetic-systemic-toxicity-rgb.pdf?sfvrsn=33b348e_2
+FICHA 175 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 187
 ```
 
 
