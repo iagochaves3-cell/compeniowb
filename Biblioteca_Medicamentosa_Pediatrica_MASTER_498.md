@@ -8105,6 +8105,21 @@ FICHA 167 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 168. Domperidona
+REVISÃO DOCUMENTAL F168 — APRESENTAÇÕES, POPULAÇÃO E RISCO CARDÍACO
+Não usar o esquema histórico abaixo para prescrever ou calcular. Nos PDFs V09 disponibilizados pela Eurofarma para o registro-base 1.0043.1163, a via é oral: suspensão de 1 mg/mL em frasco de 100 mL com seringa dosadora e comprimidos de 10 mg. Não extrapolar a outro fabricante ou apresentação. A página da suspensão também disponibiliza arquivos antigos; não foi possível autenticar a versão vigente no Bulário da Anvisa.
+A capa dos PDFs V09 descreve comprimidos acima de 35 kg e suspensão acima de 12 anos ou acima de 35 kg; as seções de uso empregam limites inclusivos em alguns subgrupos. Não transformar essa divergência na fronteira de idade e peso em liberação automática. A bula discute náuseas e vômitos e síndromes dispépticas, mas relata eficácia não estabelecida em lactentes e crianças abaixo de 12 anos e de 35 kg. O estudo em gastroenterite aguda pediátrica não mostrou benefício ao acrescentar domperidona à reidratação oral. Não interpretar a existência da suspensão como indicação para essa população.
+Há risco de prolongamento de QTc, arritmias ventriculares e morte cardíaca súbita. A VPS Eurofarma desaconselha o uso em QTc prolongado, distúrbios eletrolíticos relevantes, bradicardia ou cardiopatia subjacente, e contraindica associação com os inibidores potentes do CYP3A4 que também prolongam QT, insuficiência hepática moderada/grave, prolactinoma, hipersensibilidade e situações em que estimular a motilidade é perigoso, como hemorragia, obstrução mecânica ou perfuração gastrointestinal.
+A EMA revisou o risco cardíaco e restringiu as indicações europeias em 2014. A MHRA (2019) e a AEMPS (2020) especificaram náuseas e vômitos a partir de 12 anos e 35 kg, ambos os critérios. São decisões estrangeiras, não atos da Anvisa. O esquema fora da bula citado pela AEP é referência histórica, não prova de eficácia nem autorização brasileira. Nenhuma dose, duração, regra de conversão ou cálculo foi liberado.
+
+Eurofarma: VPS V09 de comprimido e suspensão oral: https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-domperidona-comprimido.pdf
+Eurofarma: VP com as duas apresentações: https://eurofarma.com.br/produtos/bulas/patient/pt/bula-domperidona-comprimido.pdf
+Eurofarma: suspensão oral, página do produto: https://eurofarma.com.br/produtos/domperidona-suspensao-oral
+EMA: revisão europeia de segurança cardíaca, 2014: https://www.ema.europa.eu/pt/medicines/human/referrals/domperidone-containing-medicines
+AEMPS: restrição espanhola, 2020: https://www.aemps.gob.es/informa/notasInformativas/medicamentosUsoHumano/seguridad/2020/docs/NI_MUH_FV-3-2020-Domperidona.pdf
+MHRA: restrição britânica, 2019: https://www.gov.uk/drug-safety-update/domperidone-for-nausea-and-vomiting-lack-of-efficacy-in-children-reminder-of-contraindications-in-adults-and-adolescents
+AEP: Pediamécum, referência histórica não regulatória: https://www.aeped.es/pediamecum/generatepdf/api?n=83680
+
+ESQUEMA HISTÓRICO PARA CONSULTA (ver ressalvas acima)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
