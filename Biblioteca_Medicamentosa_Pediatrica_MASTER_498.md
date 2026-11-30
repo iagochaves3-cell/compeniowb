@@ -8212,6 +8212,17 @@ FICHA 169 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 170. Doxazosina
+REVISÃO DOCUMENTAL F170 — FORMULAÇÃO, POPULAÇÃO E HIPOTENSÃO
+Não usar o esquema histórico abaixo para prescrever, fracionar ou substituir apresentações. Duomo (Eurofarma, registro-base 1.0043.1005) é comprimido convencional oral, com 2 ou 4 mg declarados de doxazosina base, formulados como mesilato. Carduran XL (Upjohn/Viatris, registro-base 1.1535.0006) é comprimido oral de liberação prolongada com 4 mg declarados de doxazosina base, formulados como mesilato; deve ser engolido inteiro, sem partir, mastigar ou triturar. Mesmo teor rotulado não demonstra equivalência entre formas de liberação. Não inferir equivalência com o sal, intercâmbio, conversão nem possibilidade de fracionamento de outro produto.
+As bulas brasileiras consultadas são de uso adulto, com indicações de hipertensão e hiperplasia prostática benigna. A segurança e a eficácia pediátricas não foram estabelecidas nessas bulas. Ambas alertam para hipotensão postural e possível síncope, particularmente no início do tratamento. O estudo exploratório histórico de Kroll e colaboradores, com 14 crianças de 6 a 16 anos com bexiga neurogênica, não demonstrou benefício global significativo. Não sustenta titulação para hipertensão pediátrica, extrapolação para outras causas de sintomas urinários nem uso da formulação de liberação prolongada em crianças. Nenhuma nova dose ou regra de cálculo foi liberada.
+
+Eurofarma: bula profissional do Duomo: https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-duomo-3.pdf
+Eurofarma: bula do paciente do Duomo: https://eurofarma.com.br/produtos/bulas/patient/pt/bula-duomo-3.pdf
+Viatris: bula profissional do Carduran XL: https://www.viatris.com.br/-/media/project/common/viatriscombr/pdf/leaflets_legacy_myl_brazil/carduran-xl_cxlclc_16_bula-profissional.pdf
+Viatris: bula do paciente do Carduran XL: https://www.viatris.com.br/-/media/project/common/viatriscombr/pdf/leaflets_legacy_myl_brazil/carduran-xl_cxlclc_16_bula-paciente.pdf
+Kroll et al.: estudo exploratório original: https://www.mdpi.com/1660-4601/13/3/321
+
+ESQUEMA HISTÓRICO PARA CONSULTA (ver ressalvas acima)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
