@@ -8797,33 +8797,29 @@ FICHA 186 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 198
 
 ```text
 187. Espironolactona
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Insuficiência
-cardíaca; edema
-nefrótico; ascite
-cirrótica;
-hipertensão e
-hiperaldosteronismo
-Neonatos,
-crianças/adolescentes
-Como diurético/antagonista mineralocorticoide: 1-3 mg/kg/dia VO;
-RN em 1 tomada, crianças em 1-2 tomadas; máximo 100 mg/dia.
-Manter enquanto houver retenção/indicação; titular à resposta e
-potássio. [S1]
-O teste diagnóstico de hiperaldosteronismo tem regime diferente e
-não deve ser confundido com manutenção. Não corrige rapidamente
-edema pulmonar agudo.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar K/Na, creatinina e PA. Evitar hipercalemia, anúria,
-insuficiência renal grave e Addison. Risco de hiperpotassemia com IECA, BRA e suplementação de K.
+APRESENTAÇÕES BRASILEIRAS • NÃO INTERCAMBIAR COM SUSPENSÕES
+Aldactone (Pfizer Brasil; registro 1.2110.0419): comprimidos orais de 25, 50 ou 100 mg de espironolactona por unidade. A Lista de Medicamentos de Referência da Anvisa relaciona as três concentrações. Não confundir listagem regulatória com disponibilidade comercial. A bula não autoriza partir o comprimido. A menção específica a suspensão preparada a partir do produto no item de edema pediátrico não fornece concentração final padronizada: não calcular mL sem identificação e verificação do preparo pela farmácia. CaroSpir 25 mg/5 mL é uma formulação dos EUA (5 mg/mL); a FDA não a considera terapeuticamente equivalente aos comprimidos de Aldactone. Não é apresentação brasileira confirmada nem fator de volume para preparações locais.
+
+INDICAÇÕES • DIFERENCIAR CONTEXTO E POPULAÇÃO
+No item de edema em crianças, a bula brasileira descreve como início aproximadamente 3,3 mg/kg/dia fracionados e ajuste à resposta e à tolerabilidade. Esse valor documental é por dia, não por tomada; não estabelece intervalo, apresentação líquida ou teto universais nem se aplica automaticamente ao recém-nascido.
+Na insuficiência cardíaca pediátrica, a ISHLT 2025 considera razoável um antagonista da aldosterona na disfunção sistólica sintomática do ventrículo esquerdo sistêmico, com evidência C; não é rotina na insuficiência cardíaca com fração de ejeção preservada. Não é estratégia de alívio imediato do edema pulmonar agudo. Na doença respiratória ambulatorial pós-prematuridade, a ATS não sugere diuréticos de rotina e orienta retirada criteriosa quando já recebidos cronicamente na alta neonatal (recomendações condicionais; evidência de certeza muito baixa).
+O protocolo da AEP de hipertensão pediátrica trata a dose inicial em cenário próprio. Síndrome nefrótica, ascite por cirrose, hipertensão e hiperaldosteronismo não compartilham automaticamente o esquema de edema pediátrico. Testes diagnósticos e tratamento do hiperaldosteronismo são fluxos distintos. A antiga faixa agrupada, o teto e o intervalo neonatal não devem ser aplicados como regra única. Sem prescrição ou cálculo automático nesta revisão.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir potássio, sódio, função renal e pressão arterial antes e durante o tratamento, com reavaliação após ajustes conforme o contexto especializado. A bula contraindica uso em hipercalemia, insuficiência renal aguda, redução renal significativa, anúria, doença de Addison, hipersensibilidade e associação com eplerenona. Revisar IECA/BRA, outros poupadores de potássio, suplementos/substitutos do sal com potássio, AINEs e heparinas pelo risco de hiperpotassemia. Não transportar cortes ou cronogramas de insuficiência cardíaca grave em adultos para neonatos ou crianças sem protocolo aplicável.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 27)
-Insuficiência cardíaca, edema na síndrome nefrótica e ascite cirrótica; hipertensão arterial e
-hiperaldosteronismo.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Espironolactona (aeped.es)
-FICHA 187 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-199
+Insuficiência cardíaca, edema na síndrome nefrótica e ascite cirrótica; hipertensão arterial e hiperaldosteronismo. A relação documental não equivale a uma regra posológica.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+Anvisa • lista A de medicamentos de referência, IN 428/2026 — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf#page=17
+Pfizer • bula profissional brasileira, ADNCOM_24a — https://www.pfizer.com.br/files/Aldactone_Profissional_de_Saude_ADNCOM_24a.pdf
+Pfizer • bula do paciente brasileira, ADNCOM_24 — https://www.pfizer.com.br/files/Aldactone_Paciente_24.pdf
+ISHLT 2025 • insuficiência cardíaca pediátrica, seções 4.2 e 5 — https://www.ishlt.org/docs/default-source/standards-guidelines/2025_guideline_ishlt_pedshfmanagement.pdf
+ATS 2021 • doença respiratória pós-prematuridade, recomendações 3A e 3B — https://doi.org/10.1164/rccm.202110-2269ST
+AEP • hipertensão pediátrica, tabela de início, protocolo atualizado em 2022 — https://www.aeped.es/sites/default/files/documentos/12_hipertension_art_final_0.pdf#page=18
+FDA • CaroSpir, formulação dos EUA, seções 2.1 e 3 — https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/209478s006lbl.pdf
+FICHA 187 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 199
 ```
 
 
