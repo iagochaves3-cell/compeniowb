@@ -8653,36 +8653,24 @@ FICHA 180 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 192
 
 ```text
 181. Ertapenem Sódico
+APRESENTAÇÕES E REGISTRO DOCUMENTAL NO BRASIL
+Invanz (MSD), registro 1.0171.0224 na Lista de Medicamentos de Referência, pó liofilizado para preparo IV ou IM. As duas bulas brasileiras BU19 de 13/04/2026 identificam 1,046 g de ertapeném sódico como equivalente a 1 g de ertapeném por frasco-ampola. A quantidade nominal de ertapeném não é a massa do sal nem uma concentração pronta. Não inferir mL a aspirar a partir apenas do volume de diluente adicionado.
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Infecção
-intra-abdominal
-complicada
-≥ 3 meses
-3 meses-12 anos: 15 mg/kg/dose EV ou IM 12/12 h, máximo total 1
-g/dia; ≥ 13 anos: 1 g 24/24 h. Duração descrita: 5-14 dias, reduzida
-conforme controle do foco e evolução. [S1]
-Infecção urinária
-grave/pielonefrite e
-pneumonia
-comunitária
-≥ 3 meses
-Mesma dose: 15 mg/kg/dose 12/12 h (máximo 1 g/dia) até 12 anos;
-≥ 13 anos 1 g/dia. Duração descrita na monografia: 10-14 dias, com
-transição VO quando apropriado. EV em 30 min. [S1]
-Não cobre Pseudomonas, Acinetobacter ou enterococo. Não usar
-apresentação IM reconstituída com lidocaína por via EV.
-MONITORIZAÇÃO E PRECAUÇÕES Ajustar na insuficiência renal grave com infectologia/farmácia,
-pois esquema pediátrico renal validado é escasso. Risco de convulsões; carbapenêmicos reduzem
-fortemente nível de valproato.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 26)
-Infecções intra-abdominais complicadas, infecções urinárias graves e pneumonia comunitária por bactérias
-sensíveis (a partir de 3 meses).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Ertapenem (aeped.es)
-FICHA 181 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-193
+A indicação pediátrica da bula começa aos 3 meses. A referência para 3 meses a 12 anos descreve 15 mg/kg por administração, duas administrações ao dia, sem ultrapassar 1 g/dia. A VP e o cabeçalho de preparo da VPS usam a expressão “a partir de 13 anos”, mas a frase posológica e a Tabela 10 da VPS usam “acima de 13 anos” para o ramo fixo. A diferença de redação não deve virar seleção ou dose automática no limite exato. A bula tampouco fornece esquema pediátrico na insuficiência renal ou hemodiálise; não extrapolar o ajuste adulto.
+Entre as indicações do produto para microrganismos suscetíveis, a Tabela 10 diferencia infecção intra-abdominal complicada, pneumonia adquirida na comunidade e infecção urinária complicada, inclusive pielonefrite. As durações descritas são totais e dependem de foco, gravidade e resposta; não correspondem a uma duração parenteral obrigatória. A profilaxia colorretal documentada é adulta. Não escolher ertapeném automaticamente por diagnóstico sem avaliação microbiológica e clínica.
+MONITORIZAÇÃO E PRECAUÇÕES
+Separar via e preparo. A VPS não permite dextrose para preparo IV e, na faixa pediátrica de 3 meses a 12 anos, identifica cloreto de sódio 0,9% para diluição final, com concentração final de no máximo 20 mg/mL. Essa linha não especifica concentração do estoque nem autoriza preparo de outros fabricantes. A lidocaína é exclusivamente do preparo IM descrito na bula; a solução reconstituída com lidocaína nunca deve ser injetada IV. Conferir alergia, função renal e risco de convulsões. A bula alerta para redução do nível de ácido valproico/divalproato e risco de perda de controle das crises; a associação não é recomendada.
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+Ficha documental, sem cálculo automático. A VP descreve infusão durante 30 minutos; o texto posológico da VPS diz duração superior a 30 minutos. O cartão não escolhe automaticamente entre as redações nem calcula velocidade, diluição ou estabilidade. Confirmar a instrução profissional aplicável ao produto com farmácia e protocolo do serviço. O rótulo dos EUA é fonte separada e não autoriza usar o preparo estrangeiro no Brasil. O esquema anterior está preservado no histórico.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+Anvisa — IN 353 consolidada, Invanz 1.0171.0224 — https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000353&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2025
+MSD Brasil — Invanz, bula profissional BU19 de 13/04/2026 — https://www.msd.com.br/wp-content/uploads/sites/86/2026/04/invanz_pro.pdf
+MSD Brasil — Invanz, bula do paciente BU19 de 13/04/2026 — https://www.msd.com.br/wp-content/uploads/sites/86/2026/04/invanz_pac.pdf
+MSD Brasil — índice oficial de bulas — https://www.msd.com.br/bulas-msd-brasil/
+Anvisa — Bulário Eletrônico — https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+DailyMed EUA — Invanz, referência de outra jurisdição — https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=33f3b99b-fa82-42e0-26bf-f49891ae3d22
+FICHA 181 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 193
 ```
 
 
