@@ -8041,6 +8041,15 @@ FICHA 166 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 167. Dobutamina
+ALERTA SANITÁRIO F167 — RECOLHIMENTO E SUSPENSÃO DE LOTES
+As medidas abaixo são específicas de lotes do cloridrato de dobutamina Hypofarma 12,5 mg/mL, solução injetável, caixa com 10 ampolas de 20 mL, registro 103870057. Não se referem a todos os lotes nem a outras marcas ou apresentações.
+RE 2.600, de 01/07/2026 (publicação em 02/07): lotes 25071640, 25071641, 24071684 e 24092132. A Anvisa informou recolhimento e suspensão de comercialização, distribuição e uso por desvio de qualidade.
+RE 3.547, de 09/09/2026 (publicação em 11/09, item 1, expediente 0906023/26-5): lotes 24092127, 24102310, 25102244, 25102243 e 25112308. Recolhimento e suspensão de comercialização, distribuição e uso por desvio de qualidade.
+Se houver correspondência exata, não use o lote e siga o fluxo de segregação e recolhimento da farmácia hospitalar. Não se confirmou estoque local. Renovação do registro não libera lote recolhido. Nenhuma dose, diluição ou regra de cálculo foi alterada.
+
+Anvisa: RE 2.600/2026 — quatro lotes: https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-suspende-medicamento-e-proibe-produtos-irregulares
+Anvisa: RE 3.547/2026, item 1 — cinco lotes distintos: https://anvisalegis-empresa.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9451&cod_modulo=134&link=S&numeroAto=00003547&orgao=RE%2FGGFIS%2FANVISA%2FMS&seqAto=000&tipo=RES&valorAno=2026
+
 REVISÃO DOCUMENTAL F167 — APRESENTAÇÃO, INFUSÃO E POPULAÇÃO
 A apresentação hospitalar brasileira identificada é cloridrato de dobutamina Hypofarma, apresentação 1.0387.0057.001-5, caixa com 10 ampolas de 20 mL. A RE Anvisa 1.967/2026 registra renovação até 05/2036; isso não confirma a revisão de bula vigente. VP e VPS disponibilizadas pelo titular em outubro de 2026 descrevem 12,5 mg de dobutamina por mL de solução da ampola, equivalentes a 250 mg de dobutamina por ampola. Os dois PDFs declaram 14,0 mg de cloridrato por mL; o par histórico do mesmo titular declara 14,1 mg, mantendo os mesmos 12,5 mg de dobutamina por mL. Não inferir alteração de formulação nem usar a massa do sal no lugar da dobutamina. O Anexo B de 30/09/2026 não preenche o expediente; não foi possível confirmar qual versão é vigente no Bulário.
 As bulas descrevem diluição obrigatória e administração exclusivamente por infusão intravenosa em ambiente hospitalar, não por injeção direta. A concentração da ampola não é a concentração da solução final: a bula exemplifica concentrações diferentes das padronizadas pelo CHEO e especifica um limite para a solução diluída. A lista de diluentes e a compatibilidade devem ser conferidas na documentação do produto e no protocolo institucional, não transferidas de outra apresentação ou do manual estrangeiro. O volume é o final após diluição, não apenas o do diluente. Não se adota receita de diluição ou regra automática de bomba nesta revisão.
