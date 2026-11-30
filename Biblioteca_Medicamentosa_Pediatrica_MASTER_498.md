@@ -8269,6 +8269,19 @@ FICHA 170 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 171. Doxiciclina
+REVISÃO DOCUMENTAL F171 — FEBRE MACULOSA, FAIXA ETÁRIA E VIA
+Para suspeita clínica e epidemiológica de febre maculosa, o Ministério da Saúde orienta início imediato de doxiciclina, sem esperar confirmação laboratorial, independentemente da faixa etária. Avaliar gravidade e capacidade de ingestão e absorção; nos quadros graves ou sem via oral viável, a nota orienta priorizar a via endovenosa em ambiente hospitalar. Não se trata de profilaxia de pessoa assintomática após picada. A nota específica sobre R. parkeri trata separadamente de apresentações típicas e estáveis e não converte todo quadro com escara em indicação ambulatorial.
+Vibramicina comprimido solúvel (Pfizer, registro-base 1.2110.0437) é exclusivamente oral e contém doxiciclina monoidratada equivalente a 100 mg de doxiciclina base por comprimido. A bula profissional lista contraindicação geral para menores de 8 anos e descreve separadamente a avaliação de benefício e risco em condições graves em crianças de até 8 anos, citando febre maculosa. A recomendação do Ministério para essa suspeita não deve ser extrapolada para acne, outras indicações nem cursos prolongados. Em estudo retrospectivo pediátrico com cursos curtos em suspeita de febre maculosa, não se observou manchamento típico entre os 58 expostos; isso não comprova ausência de risco em outros contextos.
+A orientação da bula para dissolver o comprimido inteiro em água para administração oral não valida retirada de alíquota ou concentração medida. Não usar o produto oral por via endovenosa. A NT 11/2024 documenta a apresentação injetável de 100 mg no fluxo do SUS; não confirma estoque nem torna apresentações injetáveis intercambiáveis. Preparo, concentração após reconstituição e taxa dependem do produto efetivamente dispensado e de instruções confirmadas. Referências estrangeiras abaixo permanecem históricas para as demais indicações. Nenhuma nova regra de cálculo, diluição ou conversão para mL foi liberada.
+
+Pfizer: bula profissional VBCCOS 23: https://www.pfizer.com.br/files/Vibramicina_Comprimidos_Soluveis_Profissional_de_Saude_VBCCOS_23.pdf
+Pfizer: bula do paciente VBCCOS 23: https://www.pfizer.com.br/files/Vibramicina_Comprimidos_Soluveis_Paciente_VBCCOS_23.pdf
+Ministério da Saúde: suspeita de febre maculosa e tratamento, NT 49/2026: https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-49-2026.pdf/view
+Ministério da Saúde: R. parkeri, NT 53/2026: https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-53-2026-cgzha-dedt-svsa-ms.pdf
+Ministério da Saúde: doxiciclina injetável no SUS, NT 11/2024: https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2024/nota-tecnica-no-11-2024-cgzv-dedt-svsa-ms/view
+Todd et al.: estudo pediátrico original sobre manchamento dentário: https://pubmed.ncbi.nlm.nih.gov/25794784/
+
+ESQUEMA HISTÓRICO PARA CONSULTA (ver ressalvas acima)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
