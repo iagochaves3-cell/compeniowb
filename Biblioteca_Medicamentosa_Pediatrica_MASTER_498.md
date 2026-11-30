@@ -7957,6 +7957,15 @@ FICHA 164 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 165. Dimenidrinato + Piridoxina
+REVISÃO DOCUMENTAL F165 — SITUAÇÃO REGULATÓRIA E FORMAS NÃO INTERCAMBIÁVEIS
+A RE 3.458/2026 da Anvisa renovou até 08/2036 os registros Cosmed 1.7817.0907 (Dramin B6 oral) e 1.7817.0900 (Dramin B6 DL injetável). São registros distintos. O oral inclui gotas de dimenidrinato 25 mg/mL + cloridrato de piridoxina 5 mg/mL e comprimidos revestidos de 50 mg + 10 mg. A rotulagem consultada do B6 DL identifica via endovenosa e concentração de 3 mg/mL de dimenidrinato + 5 mg/mL de cloridrato de piridoxina + 100 mg/mL de glicose + 100 mg/mL de frutose. Não transferir a dose, o gotejador ou o esquema da via oral. Esta informação não comprova estoque ou vigência de uma bula específica.
+As bulas de Dimenidrin Vitamedic ligadas à página hospitalar descrevem 20 gotas/mL para aquela solução oral: 1,25 mg de dimenidrinato e 0,25 mg de cloridrato de piridoxina por gota. O fator pertence à apresentação documentada; não é equivalência universal nem permite somar os dois princípios. A versão regulatória atual do par de bulas não foi confirmada. Nenhum cálculo novo foi habilitado.
+
+Anvisa — RE 3.458/2026, renovação dos registros Cosmed: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8499&cod_modulo=293&link=S&numeroAto=00003458&orgao=RE%2FGGMED%2FANVISA%2FMS&seqAto=000&tipo=RES&valorAno=2026
+Anvisa — rotulagem consultada do injetável Dramin B6 DL: https://consultas.anvisa.gov.br/api/consulta/medicamento/1/25351109986202166/rotulo/P/34339822?Authorization=Guest
+Vitamedic — Dimenidrin hospitalar, com links de VP e VPS: https://www.vitamedic.ind.br/_produto/dimenidrin-hospitalar/
+
+ESQUEMA HISTÓRICO PARA CONSULTA (ver ressalvas acima)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
