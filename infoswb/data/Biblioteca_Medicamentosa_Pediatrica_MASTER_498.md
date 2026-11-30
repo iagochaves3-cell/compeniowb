@@ -8777,33 +8777,25 @@ FICHA 183 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 195
 
 ```text
 184. Esmolol
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Taquiarritmias
-supraventriculares,
-taquicardia sinusal
-selecionada e
-hipertensão aguda
-Pediatria em UTI/centro
-cirúrgico
-Ataque EV 100-500 mcg/kg em 1 min; seguir 100-500 mcg/kg/min,
-titulado à FC/PA; teto excepcional descrito 1.000 mcg/kg/min.
-Solução final 10 mg/mL = 10.000 mcg/mL. mL/h = dose × peso × 60
-÷ 10.000. Duração: controle agudo e transição ao tratamento
-definitivo. [S1]
-Taquicardia sinusal compensatória por choque/hipovolemia exige
-correção da causa; não bloquear automaticamente.
-MONITORIZAÇÃO E PRECAUÇÕES ECG/PA contínuos. Evitar em bradicardia, bloqueio AV
-significativo e insuficiência cardíaca descompensada; risco de broncoespasmo. Incompatível com
-furosemida.
+APRESENTAÇÕES BRASILEIRAS DOCUMENTADAS • VIA INTRAVENOSA
+Brevibloc® (Cristália; registro 1.0298.0227): frasco-ampola de 10 mL a 10 mg/mL (100 mg de cloridrato de esmolol no total, solução pré-diluída) e ampola de 10 mL a 250 mg/mL (2.500 mg de cloridrato no total, concentrado). Não administrar o concentrado diretamente por via IV. As apresentações têm concentrações 25 vezes diferentes. A bula orienta diluir a apresentação concentrada até 10 mg/mL em solução compatível e ajustar o volume final; não somar a ampola a uma bolsa nominal e presumir que o volume final permaneceu o mesmo. A bula cita incompatibilidade com bicarbonato de sódio. [S1–S2]
+Brevibloc® Diluído (Cristália; registro 1.0298.0470): bolsa pronta para infusão de 250 mL a 10 mg/mL, total de 2.500 mg de cloridrato. Nessa apresentação, o rótulo distingue 10 mg do sal de 8,9 mg de esmolol base por mL; não intercambiar as duas unidades de quantidade. Confirmar produto, rótulo e disponibilidade local. [S3–S4]
+POPULAÇÃO, INDICAÇÃO E LIMITES • SEM CÁLCULO OU PRESCRIÇÃO
+As duas bulas brasileiras identificam uso adulto. Indicações adultas de bula: controle de curta duração da frequência ventricular em fibrilação/flutter atrial em contextos selecionados, taquicardia sinusal não compensatória e taquicardia/hipertensão perioperatória que exijam intervenção. Não tratar taquicardia compensatória de choque ou hipovolemia como a indicação de bula. [S1–S4]
+Em pediatria, o estudo randomizado de Tabbutt et al. avaliou controle pressórico imediato após correção de coarctação aórtica. É um contexto pós-operatório especializado, não um esquema para toda hipertensão ou taquiarritmia pediátrica. A monografia institucional canadense do CHEO (revisão de 2011) é contextual, não amplia o registro brasileiro nem valida teto pediátrico universal ou cálculo automático. O esquema anterior fica preservado no histórico de versões, não como orientação operacional. [S5–S6]
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir separadamente concentração de origem e final, volume final real, compatibilidade do acesso e da via. Monitorar ECG, frequência cardíaca, pressão arterial e local da infusão. Rever bradicardia importante, bloqueio AV, insuficiência cardíaca descompensada e choque cardiogênico; considerar risco de hipotensão, broncoespasmo e lesão por extravasamento. A incompatibilidade com furosemida no CHEO refere-se à sua tabela institucional, não a uma validação de todas as apresentações e condições brasileiras. [S1,S3,S6]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 27)
-Controle rápido de taquiarritmias supraventriculares, taquicardia sinusal e hipertensão aguda (uso adulto e
-pediátrico monitorizado).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Esmolol (outreach.cheo.on.ca)
-FICHA 184 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-196
+O catálogo anterior reunia controle de taquiarritmias e hipertensão aguda; esse agrupamento histórico não constitui aprovação pediátrica. A classificação e a escolha do tratamento dependem do diagnóstico e do ambiente de monitorização.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+[S1] Cristália • Brevibloc • bula profissional aprovada em 29/07/2026 — https://www.cristalia.com.br/produto/431/bula-profissional
+[S2] Cristália • Brevibloc • bula do paciente aprovada em 29/07/2026 — https://www.cristalia.com.br/produto/431/bula-paciente
+[S3] Cristália • Brevibloc Diluído • bula profissional aprovada em 15/04/2026 — https://cristalia.com.br/produto/57/bula-profissional
+[S4] Cristália • Brevibloc Diluído • bula do paciente — https://www.cristalia.com.br/produto/57/bula-paciente
+[S5] Tabbutt et al. • estudo pós-correção de coarctação • PMID 18692637 — https://pubmed.ncbi.nlm.nih.gov/18692637/
+[S6] CHEO • monografia institucional de esmolol • revisão de setembro de 2011 — https://outreach.cheo.on.ca/manual/1568
+FICHA 184 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 196
 ```
 
 
