@@ -8439,38 +8439,30 @@ FICHA 173 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 185
 
 ```text
 174. Eculizumabe
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-HPN e SHUa
-Peso 5 a < 40 kg
-EV: 5-< 10 kg: 300 mg semana 1 e 300 mg semana 2, depois a cada
-3 semanas. 10-< 20 kg: 600 mg semana 1; 300 mg semana 2 e a
-cada 2 semanas. 20-< 30 kg: 600 mg/semana por 2 semanas; 600
-mg semana 3 e a cada 2 semanas. 30-< 40 kg: 600 mg/semana por
-2 semanas; 900 mg semana 3 e a cada 2 semanas. Diluir para 5
-mg/mL; infusão pediátrica em 1-4 h. Tratamento contínuo com
-reavaliação hematológica/renal. [S1]
-A bula EMA extrapola HPN < 40 kg a partir da farmacocinética da
-SHUa; < 5 kg sem esquema estabelecido.
-HPN
-≥ 40 kg
-600 mg EV semanal por 4 semanas; 900 mg na semana 5; depois
-900 mg a cada 14 ±2 dias. Tratamento contínuo. [S1]
-SHUa
-≥ 40 kg
-900 mg EV semanal por 4 semanas; 1.200 mg na semana 5; depois
-1.200 mg a cada 14 ±2 dias. Tratamento contínuo. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Vacinação meningocócica e prevenção de infecção antes do
-início; risco de sepse meningocócica persiste. Monitorar hemólise, plaquetas e função renal. Troca
-plasmática/plasma requerem dose suplementar específica; não usar calendário padrão isoladamente
-nesses casos.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 26)
-Hemoglobinúria paroxística noturna (HPN) e síndrome hemolítico-urêmica atípica (SHUa).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] EMA - Soliris, informação profissional (ema.europa.eu)
-FICHA 174 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-186
+REVISÃO DOCUMENTAL F174 — SOLIRIS (ECULIZUMABE), ASTRAZENECA DO BRASIL
+Produto brasileiro registro-base 1.1618.0304. As bulas brasileira profissional e do paciente SOL_003 indicam aprovação em 22/10/2025. Esta ficha não comprova estoque nem se estende a outras marcas, biossimilares, rótulos estrangeiros ou ravulizumabe.
+INDICAÇÕES E POPULAÇÕES
+A bula brasileira trata HPN e SHUa em adultos e crianças. Em HPN, o benefício clínico foi demonstrado na presença de hemólise e sintomas compatíveis com alta atividade da doença. SHU associada à toxina Shiga de E. coli não é indicação de Soliris. Critérios de acesso ao SUS são separados do registro sanitário.
+ESQUEMAS DOCUMENTAIS POR INDICAÇÃO
+A seção 8 da VPS brasileira contém fases inicial e de manutenção separadas para HPN e SHUa aos 40 kg ou mais na população pediátrica, seguindo as doses por indicação dos adultos, não o tempo de infusão dos adultos. Para 5 a menos de 40 kg a VPS traz quatro faixas de peso e distingue doses/cronogramas iniciais e de manutenção. Em HPN abaixo de 40 kg, a evidência pediátrica é limitada; a VPS usa as faixas de SHUa com base nos dados farmacocinéticos/farmacodinâmicos. Abaixo de 5 kg não há faixa nesta tabela. Não converter as linhas em esquema contínuo por kg.
+Transcrição numérica conferida, para consulta da equipe assistencial (via IV; sem cálculo):
+5 a <10 kg, HPN/SHUa: 300 mg na semana 1, 300 mg na semana 2 e, depois, 300 mg a cada 3 semanas.
+10 a <20 kg, HPN/SHUa: 600 mg na semana 1, 300 mg na semana 2 e, depois, 300 mg a cada 2 semanas.
+20 a <30 kg, HPN/SHUa: 600 mg nas semanas 1 e 2, 600 mg na semana 3 e, depois, 600 mg a cada 2 semanas.
+30 a <40 kg, HPN/SHUa: 600 mg nas semanas 1 e 2, 900 mg na semana 3 e, depois, 900 mg a cada 2 semanas.
+A partir de 40 kg, HPN: 600 mg por semana nas primeiras quatro semanas, 900 mg na semana 5, depois 900 mg a cada 14 ± 2 dias.
+A partir de 40 kg, SHUa: 900 mg por semana nas primeiras quatro semanas, 1.200 mg na semana 5, depois 1.200 mg a cada 14 ± 2 dias.
+A reavaliação define a continuidade e eventual suspensão; a VPS orienta continuidade na SHUa salvo indicação clínica de descontinuação.
+ Plasmaférese, troca plasmática e infusão de plasma fresco congelado têm suplementação específica por intervenção e dose anterior, com cronogramas diferentes; usar a tabela oficial, não o calendário habitual isolado.
+APRESENTAÇÃO, PREPARO E VIA
+Frasco-ampola de 300 mg em 30 mL (10 mg/mL antes da diluição); 5 mg/mL é a concentração final de infusão indicada na VPS. Não é solução pronta nem dose universal. A bula descreve uso de cloreto de sódio 0,9%, cloreto de sódio 0,45% ou glicose 5% como diluente. Apenas por infusão IV; não administrar como IV rápida nem bolus. A VPS separa tempo de adultos (25–45 min) e de pacientes pediátricos (1–4 h), além dos limites específicos de idade quando se reduz a velocidade por reação. Observar por uma hora após a infusão. Consultar seção 8 para limite conforme idade e para infusão domiciliar por equipe qualificada; esta ficha não habilita preparo nem infusão automática.
+MONITORIZAÇÃO E PRECAUÇÕES
+A VPS determina vacinação meningocócica com pelo menos duas semanas de antecedência, salvo se o risco da espera exceder o risco de infecção. Quando iniciada a terapia antes de completar duas semanas pós-vacina, a bula prevê profilaxia antibacteriana apropriada até duas semanas após a vacinação; aplicar a diretriz vigente e protocolo local. Considerar ACWY e B conforme disponibilidade e diretrizes. A vacinação não elimina o risco; suspeita de infecção meningocócica exige avaliação imediata. Infecção meningocócica não resolvida é contraindicação. Conferir calendário pneumocócico e Hib para menores de 18 anos conforme diretrizes nacionais, além de hemólise/plaquetas/função renal conforme a doença e reações à infusão. Consultar as tabelas e precauções originais para decisões individuais.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+AstraZeneca: bula profissional Soliris SOL_003 — https://www.azmed.com.br/content/dam/multibrand/br/pt/azmed-2022/home/bulas-profissionais/bulas/Soliris_Bula_Profissional.pdf
+AstraZeneca: bula para paciente Soliris SOL_003 — https://www.astrazeneca.com.br/content/dam/az-br/Medicine/medicine-pdf/Soliris_Bula_Paciente.pdf
+FICHA 174 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 186
 ```
 
 
