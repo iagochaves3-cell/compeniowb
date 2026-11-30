@@ -8504,46 +8504,30 @@ FICHA 176 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 188
 
 ```text
 177. Enoxaparina Sódica
+APRESENTAÇÕES E REGISTRO DOCUMENTAL NO BRASIL
+Versa (Eurofarma, registro 1.0043.1016): ambas as bulas de 17/11/2025 descrevem seringas pré-preenchidas de 20 mg/0,2 mL, 40 mg/0,4 mL, 60 mg/0,6 mL e 80 mg/0,8 mL, todas a 100 mg/mL e com uso adulto. A atividade anti-Xa informada na bula é própria do produto; não usar UI de outra heparina como equivalentes, nem confundir as UI de atividade por seringa com o resultado laboratorial de anti-Xa.
+Clexane (Sanofi Medley, registro-base 1.8326.0336): a Anvisa documenta a extensão da indicação de TVP/EP em pacientes adultos com câncer ativo (10/02/2025). Não equivale a indicação pediátrica. O fabricante indexa bulas por dispositivo; confirmar a embalagem e a graduação exatas, sem presumir que toda seringa permita medir a pequena dose pediátrica. Em 24/09/2026, a Sanofi informou desabastecimento temporário especificamente da apresentação de 100 mg com 10 seringas. O comunicado não comprova disponibilidade atual nem descontinuação de outras embalagens.
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Tratamento de TEV e
-trombose de cateter
-< 2 meses; ≥ 2 meses
-a < 18 anos
-SC: < 2 meses: 1,75 mg/kg/dose a cada 12 h; ≥ 2 meses: 1
-mg/kg/dose a cada 12 h. Ajustar por anti-Xa 0,5-1 U/mL, colhido 4-6
-h pós-dose. CHEO 2026 admite tetos de titulação 3 e 2 mg/kg/dose,
-respectivamente, somente com anti-Xa. Duração TOTAL de
-anticoagulação: TEV provocado selecionado, 6 semanas; se embolia
-pulmonar, recorrência, trombo oclusivo persistente em 6 semanas,
-câncer, anticorpos antifosfolípides persistentes/trombofilia maior ou
-risco contínuo, em geral 3 meses ou individualizar. TEV não
-provocado: 6-12 meses. Recomendações condicionais ASH/ISTH
-2025. [S1, S2]
-Off-label pediátrico. Doses neonatais iniciais variam entre diretrizes;
-1,75 mg/kg/dose é a revisão CHEO de junho/2026.
-Profilaxia de TEV,
-incluindo risco
-relacionado a
-cateter
-< 2 meses; ≥ 2 meses
-SC: < 2 meses: 0,75 mg/kg/dose 12/12 h OU 1,5 mg/kg 24/24 h. ≥ 2
-meses: 0,5 mg/kg/dose 12/12 h (máx. 30 mg/dose) OU 1 mg/kg
-24/24 h (máx. 40 mg/dia). Alvo anti-Xa 0,2-0,4 U/mL. Enquanto
-persistir risco definido. [S1]
-Cateter isolado não torna profilaxia farmacológica obrigatória.
-MONITORIZAÇÃO E PRECAUÇÕES Hemograma/plaquetas, sangramento, creatinina e anti-Xa. Não
-administrar IM; evitar duplicação com heparina. Insuficiência renal pode exigir redução/intervalo
-maior guiado por anti-Xa.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 26)
-Profilaxia e tratamento do tromboembolismo venoso e trombose associada a cateter venoso central em
-pediatria (off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Enoxaparina - revisão junho/2026 (outreach.cheo.on.ca)
-[S2] ASH/ISTH - Tratamento de TEV pediátrico, atualização 2025 (hematology.org)
-FICHA 177 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-189
+Tratamento: a diretriz ASH/ISTH publicada em 2025 discute a duração total da anticoagulação, não a duração obrigatória com enoxaparina. No TEV provocado, seis semanas são uma alternativa condicional somente para casos selecionados de baixo risco. Embolia pulmonar, recorrência, trombo oclusivo persistente em seis semanas, câncer, anticorpos antifosfolípides persistentes, trombofilia maior ou fator de risco contínuo excluem esse regime abreviado. A diretriz sugere três meses nos demais casos provocados e permite considerar mais tempo se persistir o fator de risco. Na TVP/EP não provocada, sugere 6 a 12 meses em vez de tratamento indefinido; decisão individual e evidência de certeza muito baixa.
+Profilaxia primária: na diretriz ASH/ISTH 2026, a presença de cateter venoso central por si só não torna a anticoagulação de rotina indicada. Para cateter de até sete dias, a sugestão é não fazer profilaxia de rotina; para oito dias ou mais, a recomendação de não fazer profilaxia refere-se à ausência de câncer ou nutrição parenteral total. Recomendações condicionais, de certeza muito baixa, com exceções conforme risco trombótico e hemorrágico.
+Neonatologia: o manual parenteral CHEO de junho de 2026 remete o leitor ao manual neonatal separado. O quadro neonatal tem suas próprias faixas e regras de preparo e não importa automaticamente os tetos de titulação pediátricos. A abreviação de idade no ramo de mais de dois meses e a transição entre apresentações dos manuais não foram resolvidas para uso operacional. O uso pediátrico discutido é off-label para as bulas brasileiras verificadas, com protocolo do serviço e supervisão especializada. Não transpor soluções diluídas produzidas pela farmácia hospitalar estrangeira para a seringa comercial brasileira.
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir hemograma/plaquetas, função renal, sangramento, histórico de trombocitopenia induzida por heparina, medicamentos concomitantes e procedimentos. O alvo e a coleta de anti-Xa dependem de indicação e protocolo. A via SC usada nos manuais pediátricos não autoriza usar o ramo IV adulto na criança. Não administrar por via IM. Não combinar por rotina com outra heparina. Procedimentos neuraxiais exigem plano próprio.
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+Ficha documental, sem cálculo automático. O quadro posológico histórico foi preservado na versão anterior para auditoria. Confirmar produto, dispositivo, capacidade de medição, indicação, idade, função renal e monitorização antes de qualquer cálculo assistencial. Não há liberação de diluição, ajuste renal ou preparo neonatal neste catálogo.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+Anvisa — Clexane, indicação regulatória e população adulta (10/02/2025) — https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/novos-medicamentos-e-indicacoes/clexane-r-enoxaparina-sodica-nova-indicacao
+Anvisa — consulta Clexane, processo 25351.189671/2019-70 — https://consultas.anvisa.gov.br/#/medicamentos/25351189671201970/
+Eurofarma — Versa, bula profissional de 17/11/2025 — https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-versa.html
+Eurofarma — Versa, bula do paciente de 17/11/2025 — https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-versa.html
+Sanofi Brasil — índice de bulas por dispositivo — https://www.sanofi.com.br/pt/sua-saude/suporte-ao-profissional-de-saude/bulas
+Sanofi Brasil — comunicado de 24/09/2026, Clexane 100 mg, 10 seringas — https://www.sanofi.com.br/pt/noticias/informacoes-de-produtos/2026-09-24-comunicado-sobre-o-desabastecimento-temporario-de-clexane-enoxaparina-sodica-solucao-injetavel
+ASH/ISTH — tratamento do TEV pediátrico, publicado em 2025 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12235321/
+ASH/ISTH — profilaxia do TEV pediátrico, 2026 — https://doi.org/10.1182/bloodadvances.2025019415
+CHEO — manual parenteral pediátrico, junho de 2026 — https://outreach.cheo.on.ca/manual/1561
+CHEO e Ottawa Hospital — manual neonatal, página atualizada em 2022 — https://outreach.cheo.on.ca/manual/1335
+FICHA 177 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 189
 ```
 
 
