@@ -8456,27 +8456,17 @@ FICHA 172 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 173. Ebastina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Rinite alérgica e
-urticária
-≥ 2 anos
-2-5 anos: 2,5 mg VO 24/24 h. 6-11 anos: 5 mg VO 24/24 h. ≥ 12
-anos: 10 mg VO 24/24 h; casos selecionados podem precisar de 20
-mg/dia. Manter durante período sintomático/exposição; reavaliar
-necessidade contínua. [S1]
-Usar apresentação pediátrica; não extrapolar comprimidos a < 12
-anos.
-MONITORIZAÇÃO E PRECAUÇÕES Na hepatopatia grave, máximo 10 mg/dia, sem superar dose
-etária. Cautela no QT longo, hipocalemia, macrolídeos e azóis.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 26)
-Tratamento sintomático da rinite alérgica e urticária (xarope a partir de 2 anos; comprimidos acima de 12
-anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Ebastina (aeped.es)
-FICHA 173 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-185
+REVISÃO DOCUMENTAL F173 — EBASTINA: HEPATOPATIA GRAVE É CONTRAINDICAÇÃO
+Na bula brasileira de Ebastel (Eurofarma, registro-base 1.0043.0760, VP e VPS V09 aprovadas em 25/11/2025), insuficiência hepática grave é contraindicação. O limite de 10 mg da seção de populações especiais refere-se à insuficiência hepática leve a moderada, não à grave, e não substitui a faixa etária. A bula pede cautela em disfunção renal ou hepática leve a moderada. A recomendação estrangeira usada na ficha antiga não é regra para este produto brasileiro.
+Apresentações orais: comprimido revestido de 10 mg (10 ou 30 unidades) e xarope rotulado 1 mg/mL, frasco de 60 mL com seringa. Nas duas bulas, a seção de composição do xarope declara 1,020 mg por mL, enquanto a apresentação e as equivalências da posologia usam 1 mg/mL. Não presumir a causa dessa diferença, não recalcular a dose nem gerar conversão de volume com 1,020 mg/mL. Confirmar o rótulo e a documentação específica se a divergência for relevante para o uso.
+O cabeçalho usa “acima de 2 anos” para o xarope e “acima de 12 anos” para o comprimido; a seção de posologia do xarope descreve 2–5 e 6–11 anos e depois usa “acima de 12 anos”. Não inferir elegibilidade automática nos limites nem aplicar ao xarope ou à urticária idiopática a escalada que a VPS descreve para comprimidos em rinite mais intensa.
+MONITORIZAÇÃO E PRECAUÇÕES
+Atenção a QT longo, hipocalemia e associações que prolongam o QT ou inibem CYP3A4, incluindo azóis e macrolídeos; rifampicina pode reduzir a exposição. Não é medicamento de resgate na anafilaxia. Conservar ambos entre 15–30 °C, protegidos da luz, e proteger também os comprimidos da umidade, na embalagem original. O acesso direto à consulta de registros da Anvisa não respondeu nesta revisão; a bula do titular documenta o produto, sem inferir estoque. Nenhum cálculo novo foi habilitado.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+Eurofarma: bula do profissional Ebastel V09 — https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-ebastel.pdf
+Eurofarma: bula do paciente Ebastel V09 — https://eurofarma.com.br/produtos/bulas/patient/pt/bula-ebastel.pdf
+FICHA 173 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 185
 ```
 
 
