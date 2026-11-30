@@ -8717,35 +8717,27 @@ FICHA 181 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 193
 
 ```text
 182. Escitalopram
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Transtorno
-depressivo maior
-≥ 12 anos
-10 mg VO uma vez/dia; se necessário, aumentar para 20 mg/dia
-após pelo menos 3 semanas. Máximo 20 mg/dia. Tratamento por
-meses, com resposta, funcionalidade e necessidade de manutenção
-reavaliadas regularmente. [S1]
-Transtorno de
-ansiedade
-generalizada
-≥ 7 anos, conforme
-autorização FDA
-10 mg VO uma vez/dia; aumentar, se necessário, para 20 mg/dia
-após pelo menos 2 semanas. Máximo 20 mg/dia. Duração individual,
-usualmente prolongada; desmame gradual. [S1]
-Faixa etária regulatória pode diferir da bula brasileira.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar ideação suicida, ativação/manias, Na, QT e interações
-serotoninérgicas. Evitar IMAO; respeitar washout. Insuficiência hepática: dose recomendada 10
-mg/dia; renal grave exige cautela.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 27)
-Transtorno depressivo maior e transtorno de ansiedade generalizada (uso adulto na bula; uso pediátrico
-off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] FDA/DailyMed - Escitalopram, bula profissional (dailymed.nlm.nih.gov)
-FICHA 182 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-194
+BRASIL • APRESENTAÇÕES IDENTIFICADAS, POPULAÇÃO E LIMITES REGULATÓRIOS
+Escitalopram é um ISRS. A Lista A da Anvisa (IN 455, edição disponibilizada em julho de 2026) identifica Lexapro (Lundbeck, 1.0475.0044) como referência na solução oral 20 mg/mL e nos comprimidos revestidos 10, 15 e 20 mg. A lista não confirma indicação pediátrica nem estoque. A exclusão histórica da solução de 10 mg/mL de Lexapro em 11/06/2014 e Reconter em 09/04/2021 é específica para essa concentração: não aplicar aos produtos de 20 mg/mL ou aos comprimidos.
+ESC ODT • Eurofarma, 1.0043.1328: comprimidos orodispersíveis de 5, 10, 15 e 20 mg de escitalopram base. As bulas brasileiras consultadas identificam uso adulto; a profissional orienta não usar em menores de 18 anos. Não presumir que a forma orodispersível e o comprimido revestido sejam intercambiáveis.
+Reconter gotas • Libbs, 1.0033.0156: solução oral, não suspensão, frascos de 15 mL ou 30 mL. A composição da VP/VPS RECOGT_V08-24 distingue 25,54 mg do oxalato/mL de 20 mg de escitalopram base/mL. Apenas no dispositivo dessa apresentação, 20 gotas/mL correspondem a 1 mg de base/gota. Não aplicar a outra marca, concentração ou gotejador. A solução contém etanol. A bula profissional identifica uso adulto e orienta não usar abaixo de 18 anos. A edição consultada baseia-se na bula-padrão de 14/04/2023; a edição vigente no Bulário não foi confirmada diretamente neste ciclo.
+EVIDÊNCIA PEDIÁTRICA E OUTRA JURISDIÇÃO • SEM CÁLCULO OU PRESCRIÇÃO
+Lexapro nos EUA: rótulo do produto distingue transtorno depressivo maior a partir de 12 anos e transtorno de ansiedade generalizada a partir de 7 anos. São escopos do produto dos EUA, não indicação pediátrica da Anvisa nem autorização para usar apresentação brasileira. A solução descrita no rótulo dos EUA é de 1 mg/mL e não é uma alternativa equivalente em volume à solução brasileira de 20 mg/mL. Ensaio multicêntrico de oito semanas em TAG incluiu pacientes de 7 a 17 anos; não sustenta extrapolação para outras indicações, menores de 7 anos ou tratamento prolongado. Não importar esquemas, titulação ou elegibilidade automática.
+MONITORIZAÇÃO E PRECAUÇÕES
+Na eventual avaliação especializada, considerar risco de ideação/comportamento suicida, piora clínica e ativação/mania, sobretudo no início ou após mudanças de dose. Conferir história de bipolaridade, interações serotoninérgicas, função hepática, risco de hiponatremia e arritmia. As bulas de Reconter gotas e ESC ODT contraindicam o uso em pessoas com QT prolongado ou síndrome congênita do QT longo e com medicamentos que prolongam QT; verificar também as restrições específicas para IMAO e linezolida devido ao risco serotoninérgico. Não reutilizar ajustes de função renal/hepática do adulto na pediatria. Registro de referência, composição e informação estrangeira permanecem documentais.
+INDICAÇÕES DO PDF-BASE • REGISTRO DOCUMENTAL, P. 27
+O PDF-base citava depressão maior e TAG, com distinção de uso pediátrico fora da bula brasileira. O esquema estrangeiro anterior foi preservado no histórico e não integra as regras brasileiras de cálculo.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+Anvisa — Lista A de referências, IN 455, escitalopram e apresentações — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf/@@display-file/file
+Anvisa — Lista A de excluídos, somente as linhas de 10 mg/mL citadas — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-excluidos-05022025.pdf/@@download/file
+Eurofarma — ESC ODT, bula profissional, apresentações e seções 4, 5 e 8 — https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-esc-odt.html
+Eurofarma — ESC ODT, bula do paciente — https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-esc-odt.html
+Libbs — Reconter 20 mg/mL, RECOGT_V08-24, bula profissional — https://www.libbs.com.br/wp-content/uploads/2015/12/Reconter_solucao-oral_Bula_Profissional.pdf
+Libbs — Reconter 20 mg/mL, RECOGT_V08-24, bula do paciente — https://www.libbs.com.br/wp-content/uploads/2015/12/Reconter_solucao-oral_Bula_Paciente.pdf
+AbbVie EUA — Lexapro, rótulo do produto, seções 1, 3, 5, 8.4 e 14 — https://www.rxabbvie.com/pdf/lexapro_pi.pdf
+Strawn et al. — ensaio multicêntrico de TAG em pediatria, PMID 37074330 — https://pubmed.ncbi.nlm.nih.gov/37074330/
+FICHA 182 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 194
 ```
 
 
