@@ -8739,53 +8739,27 @@ FICHA 184 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 196
 
 ```text
 185. Esomeprazol
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-DRGE e esofagite
-erosiva
-1-11 anos; ≥ 12 anos
-1-11 anos ≥ 10 kg: 10 mg VO 24/24 h; esofagite e peso ≥ 20 kg:
-10-20 mg/dia. ≥ 12 anos: 20-40 mg/dia. Duração inicial 4-8
-semanas, reavaliando indicação. Administrar antes da primeira
-refeição. [S1]
-Esofagite erosiva do
-lactente
-1 a < 12 meses
-3-5 kg: 2,5 mg VO 24/24 h; > 5-7,5 kg: 5 mg/dia; > 7,5 kg: 10
-mg/dia, por até 6 semanas. [S1]
-Não tratar regurgitação fisiológica com IBP.
-Erradicação de H.
-pylori e doença
-ulcerosa associada
-≥ 15 kg, tratamento
-combinado
-15-< 25 kg: 20 mg VO 12/12 h; 25-34 kg: 30 mg 12/12 h; > 34 kg:
-40 mg 12/12 h, associado a antibióticos escolhidos pela
-susceptibilidade. Esquema erradicador usual por 14 dias;
-cicatrização da úlcera pode demandar IBP adicional. [S1, S2]
-Dose de esomeprazol conforme AEP; IBPs diferentes não são
-intercambiáveis mg por mg. Erradicação requer associação e
-confirmação posterior.
-Úlcera
-gástrica/duodenal
-sem H. pylori
-Crianças/adolescentes
-Usar esquema de supressão ácida da faixa etária descrito acima,
-com avaliação endoscópica e etiológica; cicatrização costuma exigir
-4-8 semanas. [S1]
-Uso pediátrico e duração devem ser compatíveis com diagnóstico
-documentado, não apenas dor abdominal.
-MONITORIZAÇÃO E PRECAUÇÕES Reavaliar tratamento crônico; monitorar Mg em uso prolongado.
-Hepatopatia grave: teto 10 mg/dia < 12 anos ou 20 mg/dia ≥ 12 anos; regimes para H. pylori exigem
-adaptação especializada.
+APRESENTAÇÕES BRASILEIRAS CONFERIDAS • NÃO INTERCAMBIAR VIAS
+Ésio (Eurofarma, 1.0043.1217): comprimidos orais de liberação retardada de 20 mg ou 40 mg de esomeprazol, equivalentes, na bula desse produto, a 20,70 mg ou 41,40 mg de esomeprazol magnésico por comprimido. Não usar a massa do sal como dose do princípio ativo. Não partir, triturar ou mastigar para obter doses infantis. As bulas descrevem uso acima de 12 anos na identificação, enquanto a posologia descreve 12–18 anos para DRGE. Para a fronteira exata de 12 anos, não arbitrar elegibilidade automaticamente nesta ficha. [S1–S2]
+Mezp (Cristália, 1.0298.0528): pó liofilizado para solução injetável IV, uso adulto em bula. Cada frasco-ampola contém 42,546 mg de esomeprazol sódico, equivalentes a 40 mg de esomeprazol. A quantidade por frasco não é uma concentração em mg/mL. Não transferir preparo, esquema, indicação ou idade de uma apresentação oral para a IV. [S3–S4]
+REFLUXO, ESOFAGITE E LACTENTES • SEM CÁLCULO OU PRESCRIÇÃO
+Regurgitação visível ou choro isolado em lactente saudável não justificam IBP. Esofagite erosiva por refluxo e sintomas típicos em crianças maiores são cenários diferentes e exigem avaliação e reavaliação da indicação. A bula dos EUA descreve granulado de liberação retardada para suspensão oral para esofagite erosiva por DRGE mediada por ácido, entre 1 mês e menos de 1 ano, com bandas de peso de 3 kg a 12 kg e tratamento curto. Não é indicação para toda regurgitação e não pode ser convertida em dose de comprimido brasileiro, nem estendida acima de 12 kg nessa faixa etária. [S5–S6]
+Segundo parecer da Anvisa, o antigo Nexium granulado de 10 mg para crianças de 1–11 anos teve o registro brasileiro cancelado em 2014. O parecer de 2021 examina um pedido de uso de comparador para estudos, não a aprovação de um novo sachê brasileiro. Registro e disponibilidade atuais de um sachê equivalente não confirmados nesta revisão. [S7]
+MONITORIZAÇÃO E PRECAUÇÕES
+Reavaliar a necessidade de uso prolongado. Considerar risco de hipomagnesemia e interações conforme a bula, inclusive com clopidogrel; insuficiência hepática grave requer conferência do produto, da via e da indicação, não um teto único por idade. Para úlcera sem H. pylori, investigar a causa e não reaproveitar automaticamente esquema de DRGE ou de erradicação. [S1,S3,S6,S8]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 27)
-Doença do refluxo gastroesofágico, esofagite erosiva, úlcera gástrica/duodenal e erradicação de *H. pylori*.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Esomeprazol (aeped.es)
-[S2] ESPGHAN/NASPGHAN - H.pylori 2024 (espghan.org)
-FICHA 185 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-197
+O catálogo anterior reunia DRGE, esofagite erosiva, úlcera e H. pylori; não constitui aprovação de todas as indicações em todas as faixas etárias. Na criança com úlcera/erosões e infecção por H. pylori confirmada, a diretriz ESPGHAN/NASPGHAN orienta selecionar terapia combinada pela suscetibilidade sempre que possível e evitar claritromicina sem teste de suscetibilidade. Confirmar erradicação 6–8 semanas após o tratamento por teste respiratório com ureia ¹³C ou teste monoclonal de antígeno fecal. Não adotar a tabela estrangeira anterior de dose por peso como prescrição automática nem converter diferentes IBPs mg por mg. Os esquemas anteriores permanecem no histórico de versões. [S8]
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+[S1] Eurofarma • Ésio comprimidos • bula profissional V06 — https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-esio-comprimido.html
+[S2] Eurofarma • Ésio comprimidos • bula do paciente V06 — https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-esio-comprimido.html
+[S3] Cristália • Mezp IV • bula profissional — https://www.cristalia.com.br/produto/379/bula-profissional
+[S4] Cristália • Mezp IV • bula do paciente — https://www.cristalia.com.br/produto/379/bula-paciente
+[S5] DailyMed • Nexium granulado • bula dos Estados Unidos — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96
+[S6] ESPGHAN/NASPGHAN • refluxo gastroesofágico pediátrico • diretriz 2018 — https://pmc.ncbi.nlm.nih.gov/articles/5958910/
+[S7] Anvisa • Voto 118/2021 • cancelamento do sachê histórico e pedido de comparador — https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos/cd-589-2021-voto.pdf
+[S8] ESPGHAN/NASPGHAN • H. pylori pediátrico • publicação de 2024 — https://doi.org/10.1002/jpn3.12314
+FICHA 185 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 197
 ```
 
 
