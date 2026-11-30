@@ -8374,6 +8374,20 @@ FICHA 171 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 172. Dropropizina
+REVISÃO DOCUMENTAL F172 — DROPROPIZINA: NÃO TROCAR XAROPE POR GOTAS
+A dropropizina é um antitussígeno sintomático para tosse seca e irritativa; não trata a causa. Não confundir com levodropropizina. O ensaio comparativo pediátrico de Banderali usou dois medicamentos ativos por três dias, sem placebo. Não justifica extrapolar o esquema do estudo, tratar tosse produtiva ou indicar o medicamento de rotina para toda tosse.
+Na bula BU 21 do Vibral (Abbott, registro-base 1.0553.0348), os xaropes orais são de 1,5 mg/mL e 3 mg/mL; a solução oral em gotas é de 30 mg/mL. O fator de 30 gotas/mL (1 mg/gota) é da solução Vibral com o gotejador correspondente. A solução é 20 vezes mais concentrada que o xarope de 1,5 mg/mL e 10 vezes mais que o de 3 mg/mL. Nunca trocar os volumes, copiar o número de gotas para outro produto ou usar o esquema de xarope para formular uma prescrição em gotas. A lista de referência consultada da Anvisa lista especificamente os dois xaropes; a bula das gotas documenta a apresentação, não comprova estoque ou vigência daquela embalagem no cadastro. O genérico Aché consultado documenta os dois xaropes e não deve herdar um gotejador.
+Separar as faixas da apresentação: as bulas indicam o xarope de 3 mg/mL para adultos e pediatria acima de 12 anos. Para 1,5 mg/mL e para gotas, o cabeçalho usa a expressão acima de 2 anos; a seção de doses descreve a faixa de 2 a 3 anos. Não inferir inclusão automática no limite de 2 anos; as bulas restringem o uso de antitussígenos na faixa de 2 a 6 anos. O esquema antigo abaixo refere-se aos xaropes, nunca às gotas; a conferência depende do produto e da faixa clínica.
+As bulas contra-indicam para menores de 2 anos e descrevem restrições por asma, insuficiência respiratória grave, hipotensão, hipersensibilidade e tosse necessária para eliminar secreções. Uso breve e reavaliação se houver persistência. Álcool e depressores do SNC podem aumentar a sonolência e a hipotensão. Não foi liberada nova regra de cálculo ou prescrição.
+
+Abbott: bula profissional Vibral BU 21, identificação e §§1, 4–6, 8: https://www.abbottbrasil.com.br/content/dam/corp/abbott/pt-br/documents/pdfs/nossas-bulas/v/BU-21-vibral-bula-profissional-final.pdf
+Abbott: bula do paciente Vibral gotas: https://www.abbottbrasil.com.br/nossas-bulas/vibral-gotas-dropropizina.html
+Abbott: bula do paciente Vibral xarope: https://www.abbottbrasil.com.br/nossas-bulas/vibral-xarope-dropropizina.html
+Aché: bula do paciente dropropizina genérica, xaropes: https://www.ache.com.br/produto/genericos-isentos-de-prescricao/dropropizina/
+Anvisa: lista A, Vibral xaropes 1,5 e 3 mg/mL: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
+Banderali et al.: estudo comparativo pediátrico: https://journals.sagepub.com/doi/10.1177/030006059502300304
+
+ESQUEMA HISTÓRICO PARA CONSULTA (ver ressalvas acima)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
