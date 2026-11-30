@@ -8107,6 +8107,21 @@ FICHA 166 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 167. Dobutamina
+REVISÃO DOCUMENTAL F167 — APRESENTAÇÃO, INFUSÃO E POPULAÇÃO
+A apresentação hospitalar brasileira identificada é cloridrato de dobutamina Hypofarma, apresentação 1.0387.0057.001-5, caixa com 10 ampolas de 20 mL. A RE Anvisa 1.967/2026 registra renovação até 05/2036; isso não confirma a revisão de bula vigente. VP e VPS disponibilizadas pelo titular em outubro de 2026 descrevem 12,5 mg de dobutamina por mL de solução da ampola, equivalentes a 250 mg de dobutamina por ampola. Os dois PDFs declaram 14,0 mg de cloridrato por mL; o par histórico do mesmo titular declara 14,1 mg, mantendo os mesmos 12,5 mg de dobutamina por mL. Não inferir alteração de formulação nem usar a massa do sal no lugar da dobutamina. O Anexo B de 30/09/2026 não preenche o expediente; não foi possível confirmar qual versão é vigente no Bulário.
+As bulas descrevem diluição obrigatória e administração exclusivamente por infusão intravenosa em ambiente hospitalar, não por injeção direta. A concentração da ampola não é a concentração da solução final: a bula exemplifica concentrações diferentes das padronizadas pelo CHEO e especifica um limite para a solução diluída. A lista de diluentes e a compatibilidade devem ser conferidas na documentação do produto e no protocolo institucional, não transferidas de outra apresentação ou do manual estrangeiro. O volume é o final após diluição, não apenas o do diluente. Não se adota receita de diluição ou regra automática de bomba nesta revisão.
+VP e VPS do produto identificam uso adulto e pediátrico, com seção própria para crianças; portanto o aviso histórico sobre uso fora da bula não vale genericamente para toda utilização pediátrica. Isso não confirma, por si, o esquema ou todas as indicações históricas. O Manual Parenteral CHEO separa a referência pediátrica/adulta do manual neonatal; suas faixas e limites não são intercambiáveis, e o relato excepcional da bula está na subseção de adultos. Não usar o esquema histórico para prescrever, preparar ou programar infusão. Nenhuma nova dose, faixa, preparo ou cálculo foi liberado.
+
+Anvisa: RE 1.967/2026, renovação do registro da apresentação: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8499&cod_modulo=293&link=S&numeroAto=00001967&orgao=RE%2FGGMED%2FANVISA%2FMS&seqAto=000&tipo=RES&valorAno=2026
+Hypofarma: apresentação e registro-base: https://hypofarma.com.br/portfolio-item/cloridrato-de-dobutamina/
+Hypofarma: VPS disponibilizada em outubro de 2026: https://hypofarma.com.br/wp-content/uploads/2026/10/2.-Dobutamina_bula_profissional.pdf
+Hypofarma: VP disponibilizada em outubro de 2026: https://hypofarma.com.br/wp-content/uploads/2026/10/1.-Dobutamina_bula_paciente.pdf
+Hypofarma: VPS histórica: https://hypofarma.com.br/wp-content/uploads/2022/07/1-0387-0057.pdf
+Hypofarma: VP histórica: https://hypofarma.com.br/wp-content/uploads/2022/07/1-0387-0057_paciente.pdf
+CHEO: Manual Parenteral, referência estrangeira pediátrica/adulta: https://outreach.cheo.on.ca/manual/1553
+CHEO e The Ottawa Hospital: referência estrangeira neonatal separada: https://outreach.cheo.on.ca/manual/1330
+
+ESQUEMA HISTÓRICO PARA CONSULTA (ver ressalvas acima)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
