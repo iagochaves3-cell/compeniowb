@@ -8039,6 +8039,18 @@ FICHA 165 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 166. Dipirona Sódica (Metamizol)
+REVISÃO DOCUMENTAL F166 — VIA ORAL, INJETÁVEL E ALERTA DE LOTE
+O esquema oral histórico abaixo é de uma harmonização europeia; não é a posologia de uma bula brasileira. A bula brasileira da Opella identifica Novalgina gotas como solução somente oral, 500 mg/mL, registro 1.8620.0018. O gotejador dessa apresentação fornece 20 gotas/mL, equivalentes a 25 mg de dipirona monoidratada por gota. Não aplicar essa conversão a outros produtos, nem à solução injetável.
+As bulas VP/VPS disponibilizadas pela Hypofarma descrevem solução injetável de 500 mg/mL, registro-base 1.0387.0076, distinta da solução oral. A bula profissional (advertências, populações especiais) e a bula do paciente vedam a via EV em menores de 1 ano ou com peso menor que 9 kg; o trecho de contraindicações do próprio documento profissional usa redação etária diferente. Não extrapolar para a fronteira etária nem transformar a tabela em regra automática. O Anexo B registra revisão datada de 16/09/2026, mas deixa o número do expediente em aberto; a versão vigente no Bulário não foi confirmada.
+A Anvisa determinou recolhimento e suspensão do uso, comercialização e distribuição do lote 24112378, Hypofarma 500 mg/mL, caixa de 100 ampolas de 2 mL, por material particulado. O alerta é específico do lote e não comprova presença em estoque. Nenhuma nova dose, conversão ou via foi liberada para cálculo.
+
+Hypofarma — bula profissional do injetável: https://hypofarma.com.br/wp-content/uploads/2026/09/2.-Dipirona_Bula_Profissional.pdf
+Hypofarma — bula do paciente do injetável: https://hypofarma.com.br/wp-content/uploads/2026/09/1.-Dipirona_Bula_Paciente.pdf
+Opella — bula brasileira de Novalgina gotas, aprovada em 20/03/2026: https://www.novalgina.com.br/produtos/infantil/gotas/bula
+Anvisa — recolhimento e suspensão do lote Hypofarma (RE 1.380/2026): https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-lote-de-dipirona-da-hypofarma
+EMA — harmonização posológica europeia (referência histórica): https://www.ema.europa.eu/en/medicines/human/referrals/metamizole-containing-medicinal-products
+
+ESQUEMA HISTÓRICO PARA CONSULTA (ver ressalvas acima)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
