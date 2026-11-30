@@ -7886,6 +7886,17 @@ FICHA 163 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ```text
 164. Dimenidrinato
+REVISÃO DOCUMENTAL F164 — CONFIRA A CÁPSULA E O TETO DIÁRIO
+Dramin Capsgel (Cosmed, 1.7817.0901) é dimenidrinato isolado. O PDF consultado distingue as cápsulas moles orais de 25 mg e 50 mg e orienta engolir inteiras, sem partir, abrir ou mastigar. Na ficha abaixo, a faixa 25–50 mg não deve ser aplicada indistintamente às duas apresentações: 25 mg não é meia cápsula de 50 mg. A cápsula de 25 mg tem seção própria para 6 a 12 anos. Na cápsula de 50 mg, a tabela e o cabeçalho usam redações distintas no limite de 6 anos; conferir a bula da apresentação. O par vigente de bulas da Anvisa não foi confirmado.
+Dose por administração e teto em 24 horas precisam ser considerados juntos. Na faixa de 6 a 12 anos, o teto documental de 150 mg equivale a três cápsulas de 50 mg; quatro cápsulas excedem esse teto, mesmo com intervalo compatível. Não transportar esse esquema para gotas, injetáveis ou produtos com piridoxina.
+Cinetose e gastroenterite não são intercambiáveis. Em dois ensaios pediátricos de uso oral, o dimenidrinato não reduziu significativamente os vômitos na gastroenterite comparado com placebo. A ficha não recomenda uso rotineiro na gastroenterite e não habilita cálculo.
+
+Cosmed — seções profissionais das cápsulas, PDF com histórico de 2021: https://www.mantecorpsaude.com.br/assets/bulas/dramin-bula-paciente.pdf
+Anvisa — Lista A de medicamentos de referência incluídos: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
+Gouin et al. — ensaio clínico oral em gastroenterite pediátrica: https://pubmed.ncbi.nlm.nih.gov/22585774/
+Ensaio clínico oral independente em gastroenterite pediátrica: https://pubmed.ncbi.nlm.nih.gov/26813018/
+
+ESQUEMA HISTÓRICO PARA CONSULTA (ver ressalvas acima)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
