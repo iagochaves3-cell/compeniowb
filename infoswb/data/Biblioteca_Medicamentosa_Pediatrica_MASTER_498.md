@@ -8632,40 +8632,25 @@ FICHA 178 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 190
 
 ```text
 179. Epinastina
+APRESENTAÇÕES E REGISTRO DOCUMENTAL NO BRASIL
+Relestat (Allergan, registro 1.0147.0163): solução exclusivamente oftálmica de cloridrato de epinastina a 0,5 mg/mL, indicada na bula brasileira para sinais e sintomas de conjuntivite alérgica sazonal. A bula do paciente descreve frascos conta-gotas de 5 e 10 mL; isso não comprova estoque. Os 0,44 mg/mL referem-se à epinastina base, não ao sal. 
+Talerc (Aché, registro histórico 1.0573.0364): os comprimidos de 10 mg e 20 mg tiveram produção e comercialização descontinuadas definitivamente, conforme comunicados próprios de dezembro/2022 e fevereiro/2025. O Anexo III da IN Anvisa 455/2026 excluiu ambos e o xarope de 2 mg/mL da Lista de Medicamentos de Referência. A exclusão da lista não comprova cancelamento do registro nem descontinuação comercial do xarope; sua disponibilidade e bula vigente não foram confirmadas. O antigo esquema oral permanece apenas no histórico.
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Tratamento e
-prevenção da
-conjuntivite alérgica
-sazonal
-≥ 3 anos
-Epinastina colírio 0,5 mg/mL: instilar 1 gota em cada olho afetado, 2
-vezes/dia. Manter durante exposição/sintomas; ensaios da bula
-acompanharam até 8 semanas. [S1]
-Não tocar ponta do frasco; retirar lentes e aguardar ≥ 15 min para
-recolocar.
-Rinite alérgica -
-epinastina oral
-> 12 anos
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-10-20 mg VO uma vez/dia, ajustada aos sintomas, enquanto
-exposição/atividade alérgica; reavaliar necessidade. [S2]
-Bula Talerc/Aché transcrita em repositório; página atual do
-fabricante não disponibilizou bula. Não confirmada indicação oral
-para ≤ 12 anos nem disponibilidade comercial atual. Colírio não
-pode ser ingerido.
-MONITORIZAÇÃO E PRECAUÇÕES Uso oftálmico; não injetar ou ingerir. Reavaliar dor ocular,
-fotofobia ou perda visual. Hipersensibilidade contraindica.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 26)
-Tratamento e prevenção da conjuntivite alérgica sazonal (colírio a partir de 3 anos); rinite alérgica (via
-oral).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AbbVie - Relestat, bula profissional (abbvie.com.br)
-[S2] Aché - Talerc comprimido, bula profissional transcrita (bulas.med.br)
-FICHA 179 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-191
+Conjuntivite alérgica sazonal: a bula do paciente de Relestat descreve uma gota no olho afetado, duas vezes ao dia, sem cálculo pelo peso. A capa diz “acima de 3 anos” e a contraindicação diz “menores de 3 anos”; a fronteira de 3 anos exatos não foi resolvida para uso automático. O texto não estende segurança ou eficácia para menores de 3 anos nem para outras causas de olho vermelho. A duração acompanha o período de sintomas/exposição segundo a bula; oito semanas são o limite da experiência de estudos relatada, não um prazo obrigatório de tratamento.
+MONITORIZAÇÃO E PRECAUÇÕES
+Não aplicar com lentes gelatinosas; seguir o intervalo da bula antes de recolocá-las. Afastar a ponta do frasco da superfície ocular e manter o intervalo descrito na bula quando houver outro colírio. Hipersensibilidade aos componentes contraindica uso. Dor ocular, fotofobia ou piora visual requerem reavaliação e não devem ser tratadas como alergia por padrão.
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+Ficha documental, sem cálculo automático ou conversão gotas/mg/mL. A bula do paciente imprime 27 gotas/mL e 0,017 mg/gota; a divisão direta da concentração por esse fator não reproduz exatamente o valor nominal, seja para sal ou base. Não presumir na reconciliação qual grandeza prevalece nem aplicar o fator a outros frascos. A unidade física fixa da posologia não é equivalência em mg. A bula profissional brasileira atual da apresentação exata não foi confirmada diretamente no Bulário nesta rodada. Não usar a referência oftálmica como substituto da via oral.
+
+FONTES DO ESQUEMA — REVISÃO DE 30/11/2026
+Anvisa — IN 455/2026, Anexo III, exclusões da lista de referência — https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9428&cod_modulo=310&link=S&numeroAto=00000455&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2026
+Anvisa — IN 353 consolidada, linha do Relestat oftálmico — https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000353&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2025
+AbbVie Brasil — Relestat, bula do paciente BU02 — https://www.abbvie.com.br/content/dam/abbvie-com2/br/documents/Relestat.pdf
+Anvisa — Bulário Eletrônico — https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+Aché — Talerc 10 mg, descontinuação definitiva em dezembro/2022 — https://www.ache.com.br/descontinuacao-definitiva/talerc-cloridrato-de-epinastina-10mg-comprimido-revestido/
+Aché — Talerc 20 mg, descontinuação definitiva em fevereiro/2025 — https://www.ache.com.br/descontinuacao-definitiva/talerc-cloridrato-de-epinastina-20-mg-comprimido-revestido/
+Aché — Talerc comprimidos, bula histórica do paciente — https://www.ache.com.br/wp-content/uploads/application/pdf/bula-paciente-talerc.pdf
+FICHA 179 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026 191
 ```
 
 
