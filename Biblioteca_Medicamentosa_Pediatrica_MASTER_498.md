@@ -8893,29 +8893,26 @@ FICHA 188 / 498 • REFERÊNCIAS CLICÁVEIS • 30/11/2026
 
 ```text
 189. Etomidato
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Indução anestésica
-para intubação e
-procedimento breve
-Crianças; evitar < 6
-meses salvo
-emergência
-0,15-0,3 mg/kg EV lentamente, dose única; até 0,4 mg/kg se
-resposta insuficiente e anestesista considerar necessário. Não usar
-em infusão contínua ou doses repetidas para sedação prolongada.
-[S1]
-Não é analgésico. Uso pediátrico pode ser off-label conforme
-apresentação/idade.
-MONITORIZAÇÃO E PRECAUÇÕES Disponibilizar ventilação/reanimação. Supressão adrenal; evitar
-escolha em choque séptico quando houver alternativa apropriada. Reduzir na cirrose; observar
-mioclonia, apneia e excipientes.
+APRESENTAÇÃO BRASILEIRA • CONCENTRAÇÃO NÃO É DOSE
+Etomidato genérico Cristália, registro 1.0298.0262 identificado nas bulas do fabricante, solução aquosa intravenosa pronta de 2 mg/mL; ampola de 10 mL contém 20 mg no total. Não confundir 20 mg por ampola com 20 mg/mL. As bulas do paciente e profissional declaram atualização conforme bula padrão aprovada pela Anvisa em 03/07/2026. A publicação das bulas não é confirmação de estoque ou de renovação do registro no cadastro eletrônico; não extrapolar para produtos, diluições ou excipientes diferentes. [S1–S2]
+
+INDICAÇÕES • INDUÇÃO ANESTÉSICA, NÃO ANALGESIA
+A bula brasileira sustenta a indução de anestesia geral com este hipnótico intravenoso de curta ação. Não fornece analgesia e não deve ser tratado como sedação de manutenção. Na subseção pediátrica de anestesia, a bula discute ajuste individual em crianças menores de 15 anos; isso não estabelece dose para sequência rápida em todos os cenários, dose de resgate, autorização neonatal ou exceção por emergência em lactentes. A antiga faixa e o antigo limite por idade permanecem no histórico e não são regras vigentes desta ficha. [S1–S2]
+Para intubação em criança com sepse ou choque séptico, a Surviving Sepsis Campaign pediátrica de 2026 sugere não usar etomidato (recomendação 38, condicional, evidência de baixa certeza; mantida da edição anterior). Essa orientação de diretriz não se confunde com contraindicação formal da bula nem deve ser extrapolada a toda indução. O ensaio de cetamina versus etomidato em intubação de adultos críticos é evidência de outra população e não invalida a recomendação pediátrica. Sem seleção, cálculo posológico ou prescrição automática nesta ficha. [S3–S5]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Uso restrito a estabelecimento de saúde, sob equipe habilitada, com monitorização e suporte imediato de ventilação e reanimação. Pode haver apneia ou depressão respiratória, hipotensão transitória, mioclonia e dor à injeção. Há supressão de cortisol e aldosterona; evitar infusão contínua ou administração repetida para sedação prolongada. Considerar disfunção suprarrenal, cirrose e potenciação por outros sedativos ou opioides conforme avaliação clínica e bula. A solução do fabricante não deve ser misturada com outros produtos. Hipersensibilidade ao princípio ativo ou excipientes é contraindicação da apresentação. [S1–S3]
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 27)
-Indução da anestesia geral para intubação traqueal de emergência e procedimentos de curta duração.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Etomidato (aeped.es)
-FICHA 189 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+O original menciona indução em intubação de emergência e procedimentos breves. Esse texto histórico não é autorização para converter um esquema de anestesia em regra automática para sepse, população neonatal ou sedação prolongada.
+
+FONTES DO ESQUEMA • CONSULTA EM 30/11/2026
+[S1] Cristália Etomidato 2 mg/mL, bula profissional, §§1, 4–9 https://www.cristalia.com.br/produto/294/bula-profissional
+[S2] Cristália Etomidato 2 mg/mL, bula do paciente https://www.cristalia.com.br/produto/294/bula-paciente
+[S3] SCCM/ESICM, Surviving Sepsis Campaign pediátrica 2026, recomendação 38 https://doi.org/10.1007/s00134-026-08360-2
+[S4] SCCM, recomendações pediátricas 2026 https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in
+[S5] Casey et al., ensaio em adultos críticos, NEJM 2026 https://pubmed.ncbi.nlm.nih.gov/41369227/
+FICHA 189 / 498 • REFERÊNCIAS CLICÁVEIS • 30/11/2026
 201
 ```
 
