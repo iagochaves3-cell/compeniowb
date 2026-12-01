@@ -9122,59 +9122,37 @@ FICHA 194 / 498 • REVISÃO DOCUMENTAL • 01/12/2026
 
 ```text
 195. Fenobarbital
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Estado de mal
-epiléptico
-Crianças, exceto RN
-CHEO: 10-20 mg/kg EV, máximo 1.000 mg na dose de ataque;
-suplementar 5-10 mg/kg a cada 15-30 min se necessário, máximo
-cumulativo 30 mg/kg. Alternativa AEP: ataque 10-20 mg/kg, teto
-inicial 300 mg; suplementação 5-10 mg/kg após 10-20 min, máximo
-cumulativo 40 mg/kg. Escolher um protocolo. Diluir para 5 mg/mL;
-infundir em ≥ 20 min, sem exceder 1 mg/kg/min nem 30 mg/min. [S1]
-[S2]
-Usar velocidade pediátrica conservadora CHEO; não adotar 60
-mg/min da AEP para crianças pequenas. Para dose D (mg) e peso W
-(kg), tempo mínimo (min) = maior valor entre 20, D/W e D/30. Não
-combinar o teto cumulativo CHEO com tetos ANMF/AEP.
-Crises neonatais
-RN
-ANMF: ataque 20 mg/kg EV em 20 min (máximo 1 mg/kg/min); se
-persistência, 10 mg/kg a cada 30 min, máximo cumulativo 40 mg/kg.
-Manutenção VO/EV 3-5 mg/kg uma vez/dia, usual 4 mg/kg, iniciada 24
-h após ataque. Duração guiada pela etiologia e pelo controle
-eletroclínico. [S3] [R1] [S2]
-Manutenção de
-crises pediátricas
-RN, lactentes e crianças
-VO: RN 2-5 mg/kg/dia; lactentes 5-8 mg/kg/dia; crianças 3-5
-mg/kg/dia, divididos em 1-2 tomadas. Faixa adulta de referência
-50-200 mg/dia; titular por resposta e nível 15-40 mcg/mL. Uso
-contínuo, com retirada gradual. Alternativa de manutenção EV CHEO:
-lactentes 5-6 mg/kg/dia; 1-5 anos 6-8; 5-12 anos 4-6; > 12 anos 1-3
-mg/kg/dia, em 1-2 doses, com níveis e resposta. [S1] [S2] [R1]
-MONITORIZAÇÃO E PRECAUÇÕES Depressão respiratória/hipotensão, sobretudo após
-benzodiazepínico; ECG/PA/SpO 2 no ataque. Contraindicado em porfiria e em hipersensibilidade a barbitúricos (a bula também contraindica em insuficiência respiratória, hepática ou renal graves). Ajustar em disfunção hepática/renal e avaliar interações
-indutoras. Conferir álcool benzílico/propilenoglicol da ampola no RN. A bula brasileira de fenobarbital
-sódico injetável consultada declara 100 mg/mL de sal = 91,35 mg/mL de base e contraindica esse
-produto específico em recém-nascidos, crianças do sexo feminino e mulheres com potencial para
-engravidar. Entretanto, sua seção de precauções admite uso em meninas até a menarca quando outros
-tratamentos são ineficazes ou não tolerados; não interpretar a ficha como proibição absoluta no estado
-de mal. Na gravidez, não suspender abruptamente; avaliar risco/benefício. O regime neonatal
-internacional não elimina a restrição da formulação no RN; não é contraindicação universal do princípio
-ativo nas crises neonatais. Identificar produto, excipientes e unidade prescrita; não converter sal/base
-sem correspondência definida na referência.
-INDICAÇÕES DO PDF-BASE CORRIGIDO (p. 28)
-Estado de mal epiléptico e controle de crises convulsivas neonatais e pediátricas (atentar para restrições
-neonatais de marcas específicas de apresentação injetável).
-FONTES DO ESQUEMA • REVISÃO FOCAL EM 14/09/2026
-[S1] AEP - Pediamécum: Fenobarbital (aeped.es)
-[S2] CHEO - Fenobarbital (outreach.cheo.on.ca)
-[S3] ANMF - Fenobarbital, consenso neonatal v3.1 (anmfonline.org)
-[R1] Cristália — bula profissional de fenobarbital sódico injetável (Fenocris) (cristalia.com.br)
-FICHA 195 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 14/09/2026
+FICHA DE REFERÊNCIA • FORMULAÇÕES E POPULAÇÕES SEPARADAS
+SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA.
+
+IDENTIFICAÇÃO DAS APRESENTAÇÕES
+Fenocris injetável (Cristália, registro informado 1.0298.0016): 100 mg/mL de fenobarbital sódico, equivalentes a 91,35 mg/mL de fenobarbital. Por ampola de 2 mL: 200 mg do sal equivalem a 182,70 mg de fenobarbital. Vias IM/EV na identificação; isso não autoriza todas as vias para toda indicação ou população. As bulas de 03/06/2026 descrevem propilenoglicol e edetato dissódico; não atribuir álcool benzílico a essa apresentação com base em outras formulações. [S1, S2]
+Fenocris gotas (Cristália): solução oral de fenobarbital 40 mg/mL, frasco de 20 mL. A equivalência de 40 gotas/mL e 1 mg/gota se refere a esse produto e ao gotejador original na posição indicada na bula; não inferir fator a partir da concentração. A solução é oral, não injetável. Os comprimidos Fenocris 100 mg são rotulados para uso adulto; não presumir intercâmbio ou fracionamento para pediatria. [S3–S6]
+
+CONTEXTO NEONATAL, PEDIÁTRICO E DE MANUTENÇÃO
+Neonatologia: a ILAE recomenda fenobarbital como primeira linha para a maioria das crises neonatais que requerem terapia; suspeita de canalopatia é uma exceção. Em crises agudas provocadas já cessadas, sem evidência de epilepsia de início neonatal, a diretriz orienta retirar o antiepiléptico antes da alta, por decisão da equipe. O ensaio NEOLEV2 avaliou eficácia em crises confirmadas por EEG; não comparou as apresentações brasileiras nem justifica trocar produtos. [S7, S8]
+A bula brasileira do Fenocris injetável contraindica essa apresentação em recém-nascidos. A recomendação da ILAE diz respeito ao princípio ativo e ao contexto, não elimina a restrição de uma formulação. Não gerar prescrição neonatal com essa apresentação; confirmar produto e protocolo da UTIN com neonatologia e farmácia. Não aplicar o protocolo de pronto-socorro pediátrico a neonatos. [S1, S2, S7]
+Crianças fora do período neonatal: protocolos de crise prolongada e manutenção são distintos. O RCH inclui fenobarbital no manejo hospitalar de crises agudas; esse protocolo não valida por si só formas, diluentes ou limites brasileiros. Não reunir tetos cumulativos, concentrações finais ou velocidades de protocolos diferentes. Em manutenção oral, conduta e titulação são especializadas; não extrapolar para profilaxia rotineira de crise febril ou para tratamento de ausências e crises mioclônicas. [S1, S3, S4, S9]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Administração EV exige monitorização de respiração, saturação, pressão arterial e função cardíaca, com suporte ventilatório e ressuscitação disponíveis. Há risco de apneia, hipotensão e lesão por extravasamento; verificar efeito aditivo de benzodiazepínicos, opioides e outros depressores. Conferir via, produto, forma química, faixa etária e protocolo antes de qualquer preparo. Não usar fórmula universal de infusão nem confundir concentração de ampola e concentração final. [S1, S2, S9]
+As bulas de solução oral e injetável trazem contraindicações e advertências próprias, incluindo hipersensibilidade a barbitúricos, porfiria, insuficiência respiratória importante e comprometimento renal/hepático grave. Verificar também a redação da bula para meninas, potencial reprodutivo, gravidez e lactação; a exceção pré-menarca citada nas advertências, quando alternativas são ineficazes ou não toleradas, é de decisão médica e não abre seleção automática. Interações por indução enzimática e sintomas de toxicidade requerem acompanhamento. Não interromper terapia crônica por conta própria; suspeita de reação grave requer avaliação imediata. [S1–S6]
+
+INDICAÇÕES DO PDF-BASE (registro documental, p. 28)
+Estado de mal epiléptico e controle de crises convulsivas neonatais e pediátricas. As antigas tabelas numéricas foram preservadas no backup e não são instruções clínicas desta edição.
+
+FONTES DO ESQUEMA • CONFERÊNCIA EM 01/12/2026
+[S1] Cristália — Fenocris injetável, bula profissional 03/06/2026, identificação e §§4–5, 8: https://www.cristalia.com.br/produto/215/bula-profissional
+[S2] Cristália — Fenocris injetável, bula do paciente 03/06/2026: https://www.cristalia.com.br/produto/215/bula-paciente
+[S3] Cristália — Fenocris gotas, bula profissional, bula padrão de 19/12/2025: https://www.cristalia.com.br/produto/96/bula-profissional
+[S4] Cristália — Fenocris gotas, bula do paciente, bula padrão de 19/12/2025: https://www.cristalia.com.br/produto/96/bula-paciente
+[S5] Cristália — Fenocris comprimido, bula profissional: https://www.cristalia.com.br/produto/214/bula-profissional
+[S6] Cristália — Fenocris comprimido, bula do paciente: https://www.cristalia.com.br/produto/214/bula-paciente
+[S7] ILAE — Treatment of seizures in the neonate (2023): https://pubmed.ncbi.nlm.nih.gov/37655702/
+[S8] Sharpe et al. — NEOLEV2 (2020), ensaio randomizado neonatal: https://pubmed.ncbi.nlm.nih.gov/32385134/
+[S9] Royal Children's Hospital — Seizures: acute management (pediatria): https://www.rch.org.au/clinicalguide/guideline_index/Seizures_-_acute_management/
+
+FICHA 195 / 498 • REVISÃO DOCUMENTAL • 01/12/2026
 207
 ```
 
