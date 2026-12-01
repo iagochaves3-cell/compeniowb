@@ -9694,52 +9694,35 @@ FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
 
 ```text
 208. Fluticasona (Furoato / Propionato)
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Controle da asma -
-PROPIONATO
-inalatório
-1-4 anos; > 4 anos; >
-16 anos
-1-4 anos: 100 mcg de 12/12 h com espaçador/máscara. > 4-16 anos:
-50-200 mcg de 12/12 h (usual 50-100). > 16 anos: 100-250 mcg de
-12/12 h na asma leve; 250-500 na moderada; 500-1.000 na grave
-sob especialista. Uso contínuo; reduzir ao mínimo eficaz. [S1]
-Rinite alérgica -
-FUROATO nasal
-≥ 2 anos
-2-11 anos: 27,5 mcg em CADA narina uma vez/dia (55 mcg/dia); se
-resposta insuficiente, 55 mcg/narina/dia (110 mcg/dia), reduzindo
-após controle. ≥ 12 anos: iniciar 55 mcg/narina/dia, manutenção
-27,5 mcg/narina/dia. Uso regular durante sintomas/exposição. [S2]
-Rinite alérgica -
-PROPIONATO nasal
-≥ 4 anos
-4-11 anos: 50 mcg em CADA narina uma vez/dia; máximo 50
-mcg/narina 2 vezes/dia (200 mcg/dia). > 12 anos: 100 mcg/narina
-uma vez/dia; máximo 100 mcg/narina 2 vezes/dia (400 mcg/dia).
-[S3]
-Dermatites -
-PROPIONATO creme
-≥ 1 ano
-Creme 0,05%: camada fina 1-2 vezes/dia, até melhora, pelo menor
-período; bula admite até 4 semanas, porém crianças geralmente
-necessitam curso mais curto. Reavaliar em 2-4 semanas se sem
-melhora. Prevenção de recidiva selecionada: 1 aplicação/dia, 2
-dias/semana, com emoliente. [S4]
-MONITORIZAÇÃO E PRECAUÇÕES Sais, vias e dispositivos não são intercambiáveis. Vigiar
-crescimento, candidíase oral/epistaxe, atrofia cutânea e supressão adrenal com doses altas/ritonavir.
-Enxaguar boca após inalação. Não usar corticoide inalatório isolado como resgate agudo.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 29)
-Tratamento de manutenção da asma persistente, rinite alérgica e dermatite atópica (creme a partir de 1
-ano).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] GSK - Flixotide Spray (br.gsk.com)
-[S2] GSK - Avamys (br.gsk.com)
-[S3] GSK - Flixonase (br.gsk.com)
-[S4] GSK - Flutivate creme (br.gsk.com)
-FICHA 208 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+REVISÃO DOCUMENTAL • SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+
+PROPIONATO INALATÓRIO • CONTROLE DA ASMA
+Flixotide Spray (GSK, 1.0107.0197) é aerossol dosimetrado para inalação pela boca, não para deglutição. A bula VP/VPS de 13/10/2025 descreve 50 mcg por acionamento (120 doses) e 250 mcg por acionamento (60 doses). Não é medicamento de resgate. A VPS descreve para crianças com sintomas frequentes e persistentes, de 1 a 4 anos, 100 mcg duas vezes ao dia com espaçador e máscara. Nessa apresentação, 100 mcg correspondem a dois acionamentos de 50 mcg; o frasco de 250 mcg não permite reproduzir essa dose por fracionamento de um acionamento. A capa diz “acima de 1 ano”, enquanto a posologia inclui 1 a 4 anos: o limite de exatamente 1 ano requer conferência do produto e avaliação individual. Não extrapolar a lactentes menores, à nebulização ou ao pó inalatório. Para crianças acima de 4 anos, a VPS descreve 50 a 200 mcg duas vezes ao dia com o dispositivo de 50 mcg, com controle frequentemente obtido com 50 a 100 mcg duas vezes ao dia. O intervalo da bula não é alvo universal e não substitui reavaliação de diagnóstico e adesão antes de escalonar. Adultos e adolescentes acima de 16 anos têm posologia própria na seção 8; não transportar as faixas por gravidade para crianças menores. A indicação de DPOC com broncodilatador de longa duração é adulta. Nas demais idades, escolher dispositivo e etapa do tratamento conforme o plano clínico. O PCDT brasileiro e a GINA não transformam classes de dose nem dados de estudos em tabela de conversão entre inaladores. Conferir técnica e espaçador; enxaguar a boca após o uso. Vigiar candidíase, disfonia, crescimento e efeitos sistêmicos com exposições elevadas.
+
+FUROATO INTRANASAL • RINITE ALÉRGICA
+Avamys (GSK, 1.0107.0271) é suspensão nasal de 27,5 mcg por jato, frasco com 120 doses na bula VP/VPS de 06/05/2025. Para 2 a 11 anos, a posologia do documento descreve um jato por narina uma vez ao dia (55 mcg/dia ao todo); se insuficiente e sob avaliação, dois jatos por narina uma vez ao dia (110 mcg/dia ao todo), com retorno à menor dose eficaz. Para 12 anos ou mais, a bula descreve dois jatos por narina uma vez ao dia inicialmente, com redução após controle. A identificação diz “acima de 2 anos”, o corpo inclui 2 a 11, e a VP contraindica abaixo de 2. Não automatizar o limite exato. Observar epistaxe, irritação local e crescimento em tratamento prolongado.
+
+PROPIONATO INTRANASAL • NÃO É FUROATO
+A Lista A da Anvisa identifica Flixonase PF Consumer, 1.9290.0012, suspensão nasal de 50 mcg por dose. O PDF GSK de 14/04/2021 refere-se ao registro anterior 1.0107.0167; manter como documento histórico, não como bula vigente do novo detentor. A bula histórica descreve rinite alérgica e não admite menores de 4 anos. Para 4 a 11 anos, sua seção 8 descreve inicialmente um jato por narina uma vez ao dia, com limite histórico de dois jatos por narina por dia; cabeçalho, indicação e corpo divergem na redação dos limites. Isso é referência histórica, não autorização para o produto do detentor atual. Confirmar a bula específica do produto atual, especialmente nas transições de 4 e 12 anos. Jato de propionato de 50 mcg não equivale a jato de furoato de 27,5 mcg, nem ao acionamento de 50 mcg do aerossol pulmonar. Não transferir apresentação, idade ou posologia entre essas vias e produtos.
+
+PROPIONATO DERMATOLÓGICO • DERMATOSES SELECIONADAS
+Flutivate creme (GSK, 1.0107.0246, VP/VPS de 02/09/2025) contém 0,5 mg/g (0,05% massa/massa), bisnagas de 15 g ou 30 g. Corticoide tópico potente; a VPS restringe a indicação em crianças às dermatoses responsivas a corticoide que não melhoraram com os menos potentes, sob supervisão. A capa diz “acima de 1 ano”; o corpo inclui a partir de 1 e contraindica abaixo de 1. Não automatizar o limite. A duração de até quatro semanas na posologia geral não é curso padrão pediátrico: preferir a menor exposição necessária e reavaliar piora ou falta de resposta. Não aplicar como orientação genérica de assadura, infecção cutânea não tratada ou sob oclusão. Fraldas podem agir como oclusão. Após controle, a bula descreve redução de frequência ou potência e manutenção com emoliente. O uso intermitente em locais recorrentes é distinto de manutenção indiscriminada e exige nova avaliação. Monitorar atrofia e efeitos sistêmicos; face, dobras e grandes áreas exigem cuidado.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Não intercambiar ésteres, vias ou dispositivos. Rever exposição concomitante a corticoides e inibidores potentes do CYP3A4, em especial ritonavir, de acordo com a bula de cada produto. Registro do documento não comprova disponibilidade comercial de todas as embalagens. Nenhum regime, cálculo, equivalência ou ordem terapêutica foi habilitado.
+
+INDICAÇÕES DO PDF-BASE (ficha histórica, p. 220)
+Asma, rinite alérgica e dermatite. Os esquemas originais permanecem no histórico.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Flixotide Spray, GSK VP/VPS, Anvisa 13/10/2025 — https://br.gsk.com/media/03okj0te/flixotide-spray.pdf
+[S2] Avamys, GSK VP/VPS, Anvisa 06/05/2025 — https://br.gsk.com/media/w3nhpkwi/avamys.pdf
+[S3] Flixonase, Anvisa Lista A, p. 20 — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf#page=20
+[S4] Flixonase GSK VP/VPS histórica, Anvisa 14/04/2021 — https://br.gsk.com/media/r5higype/flixonase-spray-nasal-aquoso.pdf
+[S5] Flutivate creme, GSK VP/VPS, Anvisa 02/09/2025 — https://br.gsk.com/media/4zvfpmmo/flutivate-creme.pdf
+[S6] Conitec PCDT Asma, Portaria 43/2026, anexo atualizado em 04/09/2026 — https://www.gov.br/conitec/pt-br/midias/protocolos/2026/asma-portaria-conjunta-saes-sctie-no-43.pdf/@@display-file/file
+[S7] GINA 2026, Boxes 4-2 e 11-3 — https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
+FICHA 208 / 498 • REVISÃO DOCUMENTAL • 01/12/2026
 220
 ```
 
