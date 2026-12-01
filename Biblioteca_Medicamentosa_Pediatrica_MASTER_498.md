@@ -9319,44 +9319,36 @@ FICHA 198 / 498 • PÁGINA 210 DO ACERVO
 ## Ficha 199: Ferro Polimaltosado — página 211
 
 ```text
-199. Ferro Polimaltosado
+199. Ferro Polimaltosado (ferripolimaltose)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Tratamento da
-deficiência de
-ferro/anemia
-ferropriva
-Lactentes, crianças e
-adolescentes
-3-6 mg/kg/dia de FERRO ELEMENTAR VO, uma vez/dia ou dividido
-conforme tolerância, por 3-6 meses, até normalizar hemoglobina e
-estoques. Reavaliar Hb em 30-45 dias; esperado aumento ≥ 1 g/dL.
-[S1]
-Profilaxia em
-lactentes a termo
-saudáveis
-6-24 meses
-10-12,5 mg/dia de ferro elementar VO, em dois ciclos de 3 meses,
-preferencialmente iniciados aos 6 e 12 meses (SBP 2026). [S1]
-Profilaxia em
-prematuros ou baixo
-peso ao nascer
-A partir de 30 dias até
-24 meses
-Primeiro ano: peso ao nascer 1.500-2.500 g, 2 mg/kg/dia; 1.000-<
-1.500 g, 3 mg/kg/dia; < 1.000 g, 4 mg/kg/dia. Calcular com peso
-ATUAL. Depois, 1 mg/kg/dia dos 12 aos 24 meses, continuamente.
-[S1]
-Considerar transfusões e aporte de fórmula/alimentos.
-MONITORIZAÇÃO E PRECAUÇÕES Dose refere-se ao elemento ferro, não à massa do quelato ou
-complexo polimaltosado. Conferir concentração elementar da bula; não somar suplementos
-inadvertidamente. Não administrar em sobrecarga de ferro; guardar fora do alcance de crianças.
+
+TRATAMENTO DA DEFICIÊNCIA DE FERRO E ANEMIA FERROPRIVA
+A SBP 2026 recomenda ferro elementar oral em dose terapêutica de 3–6 mg/kg/dia após confirmação diagnóstica em lactentes, com reavaliação da resposta em 30–45 dias e manutenção até normalizar a hemoglobina e repor os estoques. Essa é uma referência clínica geral, não é a posologia de cada marca. Não aplicar automaticamente a adolescentes, a prematuros ou às apresentações do produto sem conferir a população, a indicação e a bula. [S1]
+
+PROFILAXIA • NÃO INTERCAMBIAR COM TRATAMENTO
+Lactentes nascidos a termo, sem fatores de risco: a SBP 2026 descreve 10–12,5 mg/dia de ferro elementar em dois ciclos de três meses, preferencialmente iniciados aos 6 e 12 meses. O PNSF do Ministério da Saúde descreve sulfato ferroso para crianças de 6 a 23 meses, com três meses de pausa entre ciclos. Não usar o esquema do PNSF para selecionar ferripolimaltose nem sobrepor NutriSUS e PNSF. [S1, S2]
+Prematuros e/ou baixo peso: a SBP usa o peso ao nascer no Quadro 10 para escolher a faixa de 2–4 mg/kg/dia a partir do 30º dia, no primeiro ano. Dos 12 aos 24 meses, a diretriz descreve 1 mg/kg/dia continuamente, pelo peso atual. Os intervalos publicados se sobrepõem em exatamente 1.500 g; não atribuir 2 ou 3 mg/kg/dia automaticamente nesse ponto. Confirmar com a equipe ou protocolo neonatal e considerar transfusões e aporte de ferro da dieta ou fórmula. [S1]
+
+APRESENTAÇÃO CONFERIDA POR PRODUTO • DEXFER® (EUROFARMA)
+Solução oral em gotas: 100 mg de ferro elementar/mL em frasco de 10 ou 30 mL. O gotejador original fornece 20 gotas/mL, ou 5 mg de ferro elementar/gota. Comprimido revestido: 100 mg de ferro elementar por comprimido; não partir ou mastigar. VP e VPS disponibilizadas pelo detentor indicam aprovação em 21/07/2026 e identificam o registro 1.0043.1206. Esta é uma conferência documental; a vigência por apresentação não foi confirmada diretamente no Sistema de Consultas da Anvisa. [S3, S4, S5]
+A seção 8 da VPS distingue deficiência manifesta de latente e organiza a posologia por idade e peso. Não fundir sua faixa com a dose da SBP, extrapolar o limite de 60 mg/dia dessa seção para todas as idades ou usar 5 mg/gota para outras marcas. Ferro elementar é a unidade de conferência, não a massa do complexo. Não somar suplementos automaticamente. Conferir rótulo, gotejador e via antes de interpretar qualquer equivalência. [S1, S3, S4]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Confirmar causa da anemia e resposta ao tratamento antes de escalonar. A bula contraindica uso em sobrecarga de ferro, anemias sem deficiência de ferro e hipersensibilidade aos sais de ferro ou componentes. Guardar fora do alcance de crianças. [S1, S3, S4]
+
+SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+Ficha de consulta. Os dados de uma apresentação não validam outras doses, marcas, vias ou conversões para aquele paciente.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 28)
 Profilaxia e tratamento da anemia ferropriva em pediatria e adultos.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] SBP 2026 - Deficiência de ferro e anemia ferropriva (sbp.com.br)
-FICHA 199 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+
+FONTES DO ESQUEMA • CONFERÊNCIA EM 01/12/2026
+[S1] SBP 2026 · Diretriz nº 32, tratamento e Quadros 9–10: https://www.sbp.com.br/wp-content/uploads/2026/03/25239c-Diretrizes-Recom-p-tratam-e-prevencao-da-deficiencia-de-Fe-e-anemia-ferropriva.pdf
+[S2] Ministério da Saúde · PNSF, Caderno de Micronutrientes, 2026: https://bvsms.saude.gov.br/bvs/publicacoes/caderno_programas_nacionais_2edrev_1reimpr.pdf
+[S3] Eurofarma · Dexfer, bula profissional (VPS V10): https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-dexfer.html
+[S4] Eurofarma · Dexfer, bula do paciente (gotas VP V09): https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-dexfer.html
+[S5] Anvisa · Bulário Eletrônico (acesso direto indisponível nesta conferência): https://consultas.anvisa.gov.br/#/bulario/
+FICHA 199 / 498 • REFERÊNCIAS CLICÁVEIS
 211
 ```
 
