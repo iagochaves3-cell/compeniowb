@@ -9531,64 +9531,43 @@ FICHA 203 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 
 ```text
 204. Fluconazol
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Candidíase
-orofaríngea
-Crianças
-Fluconazol VO/EV: 6 mg/kg no dia 1; depois 3 mg/kg uma vez/dia,
-por ≥ 14 dias. Ajustar gravidade/resposta; máximo habitual
-correspondente 200 mg/dia. [S1]
-Candidíase esofágica
-Crianças
-6 mg/kg no dia 1; depois 3-6 mg/kg VO/EV uma vez/dia; casos
-graves até 12 mg/kg/dia, máximo 400 mg/dia. Manter ≥ 21 dias e ≥
-14 dias após resolução de sintomas. [S1]
-Candidemia/candidía
-se invasiva
-suscetível
-Crianças e neonatos,
-seleção por espécie e
-exposição prévia
-12 mg/kg/dia VO/EV uma vez/dia na população pediátrica; máximo
-800 mg/dia. Candidemia sem foco metastático: tratar ≥ 14 dias após
-primeira cultura negativa e resolução dos sinais; focos profundos
-prolongam tratamento. [S2]
-Neonatos, dois esquemas distintos que não se misturam: (1) IDSA para
-doença invasiva: 12 mg/kg a cada 24 h (alternativa à anfotericina B, se
-sem profilaxia prévia com fluconazol); (2) bula ANVISA/AEP: mesma dose em
-mg/kg a cada 72 h (0-14 dias) e a cada 48 h (15-28 dias). Não aplicar os
-intervalos da bula ao esquema IDSA (reduziria a dose diária a um terço);
-escolha do esquema e ajuste por idade pós-natal e função renal exigem
-validação neonatal especializada.
-Criptococose -
-consolidação após
-indução
-Pediatria,
-especialmente HIV
-12 mg/kg no primeiro dia; depois 10-12 mg/kg VO/EV uma vez/dia,
-máximo 800 mg/dia, por ≥ 8 semanas; iniciar após controle clínico e
-cultura liquórica negativa. Depois avaliar profilaxia secundária. [S3]
-Profilaxia em
-prematuros de
-extremo baixo peso
-< 1.000 g em UTI com
-candidíase invasiva >
-10%
-3-6 mg/kg VO/EV, 2 vezes/semana, por 6 semanas. [S2]
-Estratégia por risco da unidade; não profilaxia universal.
-MONITORIZAÇÃO E PRECAUÇÕES Ajuste renal em doses repetidas, monitorização hepática e QT.
-Interações CYP relevantes; verificar espécie/resistência. Não somar dose de ataque e manutenção no
-mesmo dia sem plano explícito.
+FICHA DOCUMENTAL • REVISÃO EM 01/12/2026 • SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+
+BRASIL: APRESENTAÇÃO, VIA E POPULAÇÃO
+Zoltec (Pfizer Brasil, registro informado 1.2110.0424). As bulas do paciente e do profissional de cada uma das três apresentações trazem aprovação Anvisa em 30/09/2026; a data interna do texto não é a data de aprovação. O cadastro aberto de 01/12/2026 contém linhas ativas e inativas para esse número, sem evidência por apresentação, lote ou estoque. Registro comum não torna as apresentações intercambiáveis.
+Cápsula dura oral de 100 mg (ZTCCAP_28): uso adulto e pediátrico conforme as respectivas bulas. Cápsula de 150 mg (ZTC150_26): uso adulto nessa formulação. Não abrir, partir ou mastigar essas cápsulas. Não calcular frações de cápsula, não substituir 100 por 150 mg e não inferir concentração líquida de uma cápsula.
+Zoltec IV (ZTCSOI_26): solução já pronta para infusão intravenosa, 2 mg/mL, 100 mL por bolsa Viaflex (200 mg por bolsa), adulto e pediátrico conforme bula. Não é frasco de pó, nem suspensão oral, nem bolus. O limite de velocidade da bula não constitui meta de infusão pediátrica. Verificar duração, acesso, volume hídrico, compatibilidade e preparo com a farmácia para a apresentação real.
+Rename 2024 e Nota Técnica MS nº 2/2026 documentam suspensão oral de 10 mg/mL, além das cápsulas de 100 e 150 mg. Não equivalem a identificação de produto disponível na unidade, instrução de reconstituição ou bula de Zoltec suspensão. A rotulagem de Diflucan dos EUA não demonstra registro brasileiro; não transpor concentrações, volume de água ou estabilidade.
+
+INDICAÇÕES PEDIÁTRICAS: NÃO MISTURAR CONTEXTOS
+Candidíase orofaríngea e esofágica: a bula de Zoltec 100 mg/IV distingue candidíase de mucosa de doença invasiva. No NIH pediátrico associado ao HIV, formas orofaríngeas leves podem ter terapia tópica, fluconazol sistêmico é opção para doença moderada/grave, e doença esofágica requer terapia sistêmica. A duração depende do foco, resposta e diretriz adotada; não converter os esquemas de candidemia ou de criptococose em tratamento de mucosa. A bula Pfizer dos EUA de Diflucan distingue candidíase orofaríngea e esofágica a partir de 6 meses, com durações diferentes; a jurisdição e a referência não são intercambiáveis.
+Candidemia e candidíase invasiva: não é escolha empírica universal. Definir espécie/suscetibilidade, estabilidade, foco, exposições a azóis e possibilidade de desescalonamento. No NIH pediátrico associado ao HIV, o ramo invasivo selecionado tem teto de 600 mg/dia; o teto de 800 mg/dia da consolidação criptocócica não é teto genérico para candidemia. A duração de candidemia não complicada depende de clareamento comprovado da hemocultura e resolução clínica; focos profundos exigem estratégia própria.
+Neonatos e lactentes pequenos: o item 8 das bulas brasileiras de Zoltec 100 mg e IV descreve intervalos neonatais específicos por semanas de vida. O NIH e a rotulagem FDA atualizada para Candida sistêmica descrevem ramos diários especializados por idade pós-natal e idade gestacional; não misturar intervalo de um produto/diretriz com ataque, manutenção ou teto de outro. O NIH distingue manutenção nos menores de 30 semanas gestacionais, até 3 meses, no ramo específico. Profilaxia neonatal não é tratamento: a IDSA reserva estratégia própria a recém-nascidos com peso ao nascer <1.000 g em UTIN com incidência de candidíase invasiva >10%; não extrapolar para profilaxia universal. Em qualquer ramo neonatal, conferir espécie, função renal e maturidade com neonatologia/infectologia.
+Criptococose pediátrica associada ao HIV: distinguir indução, consolidação e profilaxia secundária após avaliação clínica e microbiológica. O NIH pediátrico embasa a consolidação após indução com resposta e cultura do LCR negativa; os tetos e durações são do ramo, não da molécula. O item 8 das bulas profissionais ZTCCAP_28 e ZTCSOI_26 contém a expressão “meningite meningocócica” na frase de supressão de recidiva. Esse termo não descreve indicação de fluconazol para doença bacteriana por meningococo: as indicações da mesma bula e o NIH se referem a meningite criptocócica. A redação discrepante permanece registrada como achado documental; não copiar para prescrição ou calculadora.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Na terapia repetida, conferir função renal e esquema de diálise conforme a população, sem aplicar tabelas adultas a neonatos automaticamente. Monitorar tolerância, função hepática, risco de QT/torsades, potássio/magnésio e medicamentos concomitantes (por exemplo, outros prolongadores de QT, varfarina ou tacrolimo). Conferir contraindicações e interações específicas na bula do produto real; não usar uma lista abreviada como checagem completa.
+Aleitamento/doação de leite humano: nas bulas consultadas há contraindicação formal no item correspondente e há orientação mais matizada em advertências sobre amamentação. Não converter essa divergência em autorização automática; confirmar a versão vigente e discutir com equipe assistente. A restrição em quem amamenta não equivale a contraindicação universal para o lactente tratado pela própria indicação.
+Conferir apresentação, via, dose por tomada/dia, início da manutenção após ataque, duração, limite por indicação e reavaliação. Um volume matemático não comprova elegibilidade, estabilidade, via ou preparo.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 29)
-Candidíase orofaringe, esofágica, candidemia, meningite criptocócica (consolidação) e profilaxia antifúngica
-em prematuros de extremo baixo peso.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Fluconazol (aeped.es)
-[S2] IDSA - Candidiasis guideline (idsociety.org)
-[S3] NIH - Cryptococcosis pediatric OIs (clinicalinfo.hiv.gov)
-FICHA 204 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Candidíase orofaríngea, esofágica e invasiva; consolidação de meningite criptocócica e profilaxia neonatal em contexto específico. A ficha histórica permanece em backup; a redação atual distingue as fontes e não usa o teto antigo de 800 mg/dia para candidemia.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Zoltec 100 mg, bula do paciente: https://www.pfizer.com.br/files/Zoltec_100mg_Capsulas_Paciente_ZTCCAP_28.pdf
+[S2] Zoltec 100 mg, bula profissional (§§4, 5 e 8): https://www.pfizer.com.br/files/Zoltec_100mg_Capsulas_Profissional_de_Saude_ZTCCAP_28.pdf
+[S3] Zoltec 150 mg, bula do paciente: https://www.pfizer.com.br/files/Zoltec_150mg_Capsulas_Paciente_ZTC150_26.pdf
+[S4] Zoltec 150 mg, bula profissional (identificação e §8): https://www.pfizer.com.br/files/Zoltec_150mg_Capsulas_Profissional_de_Saude_ZTC150_26.pdf
+[S5] Zoltec IV, bula do paciente: https://www.pfizer.com.br/files/Zoltec_Solucao_Infusao_Paciente_ZTCSOI_26.pdf
+[S6] Zoltec IV, bula profissional (identificação e §8): https://www.pfizer.com.br/files/Zoltec_Solucao_Infusao_Profissional_de_Saude_ZTCSOI_26.pdf
+[S7] Rename 2024 p. 135: https://bvsms.saude.gov.br/bvs/publicacoes/relacao_nacional_medicamentos_2024.pdf#page=136
+[S8] Ministério da Saúde, Nota Técnica nº 2/2026: https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-2-2026-daet-saes-ms/@@download/file#page=3
+[S9] NIH, Candidíase em crianças com HIV: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-pediatric-opportunistic-infections/candida-infections
+[S10] NIH, Criptococose em crianças com HIV: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-pediatric-opportunistic-infections/cryptococcosis?view=full
+[S11] IDSA, Candidíase, seção neonatal: https://www.idsociety.org/practice-guideline/candidiasis/
+[S12] FDA/DailyMed, Diflucan, EUA: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f694c617-3383-416c-91b6-b94fda371204
+[S13] Anvisa, base cadastral: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+FICHA 204 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 216
 ```
 
