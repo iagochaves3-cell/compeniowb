@@ -9018,45 +9018,34 @@ FICHA 193 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 
 ```text
 194. Fenitoína Sódica
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Estado de mal
-epiléptico após
-benzodiazepínico
-Neonatos, crianças e
-adolescentes,
-monitorização contínua
-Fenitoína 15-20 mg/kg EV de ataque, velocidade ≤ 1 mg/kg/min e
-nunca > 50 mg/min. Reavaliar crises e nível antes de suplementar;
-não repetir automaticamente uma carga completa. Diluir
-exclusivamente em SF 0,9%; não usar SG 5%. [S1]
-Carga usual 20 mg/kg; máximo absoluto depende do protocolo
-institucional. Não usar IM.
-Crises focais e
-tônico-clônicas
-generalizadas -
-manutenção
-Crianças/adolescentes
-Iniciar 5 mg/kg/dia VO em 2-3 tomadas; ajustar gradualmente por
-resposta e nível. Faixa de 8-10 mg/kg/dia pode ser necessária; a
-monografia limita a 300 mg/dia no esquema pediátrico. Tratamento
-contínuo. [S1]
-Manutenção
-anticonvulsivante
-Neonatos
-4-8 mg/kg/dia VO/EV divididos em 2 doses; individualizar por idade,
-albumina e níveis. Tratamento e duração conforme etiologia
-neonatal. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES ECG, PA e acesso durante EV; risco de arritmia, hipotensão e
-lesão local. Nível total usual 10-20 mg/L deve ser interpretado com albumina; preferir fração livre em
-hipoalbuminemia/uremia. Cinética não linear: pequenos aumentos podem causar toxicidade. Muitas
-interações.
+FICHA DE REFERÊNCIA • PEDIATRIA E NEONATOLOGIA SEPARADAS
+SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA.
+
+IDENTIFICAÇÃO DA APRESENTAÇÃO
+Fenital (Cristália), registro informado nas bulas 1.0298.0015: solução injetável, caixa com 10 ampolas de 5 mL. Cada mL contém 50 mg de fenitoína sódica, correspondentes a 46 mg de fenitoína base pela bula. Uma ampola de 5 mL contém 250 mg do sal, correspondentes a 230 mg da base. Excipientes incluem etanol e propilenoglicol. Não intercambiar números expressos em sal, base ou equivalentes de fosfenitoína. A apresentação é injetável, não oral. [S1, S2]
+Rename 2024 lista fenitoína em comprimido 100 mg, suspensão oral 20 mg/mL e solução injetável 50 mg/mL. A listagem não comprova comercialização, estoque, disponibilidade ou registro atual de produto oral específico. Não assumir a base de expressão oral, fator de gotas, fracionamento ou intercâmbio de forma farmacêutica sem bula do produto. [S6]
+
+INDICAÇÃO E POPULAÇÃO
+Crianças e adolescentes: estado de mal epiléptico convulsivo requer protocolo hospitalar de emergência e monitorização. A bula profissional de Fenital e o protocolo pediátrico RCH não apresentam o mesmo esquema de ataque; o parêntese de limite pediátrico no §8 da bula está expresso em mg/kg/dia e não pode ser interpretado como taxa em mg/kg/min. Não harmonizar os dois esquemas, transportar teto adulto ou gerar dose, repetição, concentração de preparo ou velocidade automáticas. Embora a apresentação tenha vias EV e IM no cabeçalho, a bula não recomenda IM em crianças. [S1, S3]
+Neonatos: a ILAE recomenda fenobarbital como primeira linha na maioria das crises que exigem tratamento; suspeita de canalopatia muda a escolha especializada. Fenitoína é uma opção de segunda linha em cenários selecionados. A diretriz recomenda considerar levetiracetam como opção preferencial de segunda linha em neonatos com cardiopatia. Não transportar esquema do pronto-socorro pediátrico, teto de adulto ou dose neonatal histórica para esta ficha. [S4]
+Fosfenitoína é outro produto; mg PE designa equivalentes de fenitoína sódica na rotulagem norte-americana. Nem a unidade nem o preparo autorizam intercâmbio automático, inferência sobre registro brasileiro ou aplicação do protocolo de fosfenitoína ao Fenital. [S5]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Na administração EV, conferir ECG, pressão arterial e sítio de infusão, com atenção a hipotensão, arritmias e lesão tecidual, inclusive síndrome da luva roxa. A bula contraindica o injetável em bradicardia sinusal, bloqueio sinoatrial, bloqueios AV de segundo ou terceiro grau e síndrome de Adams–Stokes, além de hipersensibilidade às hidantoínas. A bula alerta para precipitação e não recomenda adição rotineira a soluções de infusão; caso a diluição seja indicada no contexto institucional, descreve SF 0,9%, desaconselha soluções glicosadas e descreve filtro de 0,22 µm para infusão. O filtro não torna uma mistura incompatível apropriada. Não extrapolar estabilidade, concentração final ou via intraóssea de protocolos estrangeiros. [S1, S3]
+A farmacocinética é não linear. Monitorização terapêutica e revisão de interações orientam ajustes; albumina baixa ou disfunção renal/hepática podem alterar a interpretação da concentração total. Considerar dosagem da fração livre conforme contexto e protocolo. Reações cutâneas graves com febre, bolhas ou lesão mucosa e sinais de lesão do acesso exigem avaliação imediata. Não usar a ficha para orientar suspensão ou troca domiciliar. [S1, S2]
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 28)
-Estado de mal epiléptico (após benzodiazepínico) e manutenção de crises focais e tônico-clônicas.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Fenitoína (aeped.es)
-FICHA 194 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Estado de mal epiléptico e manutenção de crises focais/tônico-clônicas constavam do catálogo anterior. O texto e os números históricos ficam preservados no backup, não são instruções clínicas desta edição.
+
+FONTES DO ESQUEMA • CONFERÊNCIA EM 01/12/2026
+[S1] Cristália — Fenital, bula profissional aprovada em 17/04/2026. Identificação, §§4–5, §8 e dizeres legais: https://www.cristalia.com.br/produto/191/bula-profissional
+[S2] Cristália — Fenital, bula do paciente disponibilizada pelo fabricante. Identificação, composição e advertências: https://www.cristalia.com.br/produto/191/bula-paciente
+[S3] Royal Children's Hospital Melbourne — Seizures: acute management, contexto pediátrico e tabela hospitalar: https://www.rch.org.au/clinicalguide/guideline_index/Seizures_-_acute_management/
+[S4] ILAE — Treatment of seizures in the neonate, 2023, recomendações 1–2: https://pubmed.ncbi.nlm.nih.gov/37655702/
+[S5] DailyMed — Cerebyx (EUA), §2.1, convenção mg PE: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de5a6711-4abb-4c3d-a18b-266b094ace11
+[S6] Ministério da Saúde — Rename 2024, 2ª edição, p. 106 do PDF: https://bvsms.saude.gov.br/bvs/publicacoes/relacao_nacional_medicamentos_2024_2ed.pdf#page=106
+
+FICHA 194 / 498 • REVISÃO DOCUMENTAL • 01/12/2026
 206
 ```
 
