@@ -8953,29 +8953,29 @@ FICHA 190 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 
 ```text
 191. Famotidina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-DRGE/esofagite
-Nascimento à
-adolescência
-< 3 meses: 0,5 mg/kg VO 24/24 h; 3-12 meses: 0,5 mg/kg/dose
-12/12 h; 1-12 anos: 0,5 mg/kg/dose 12/12 h, máximo 40 mg/dose;
-adolescentes: 20 mg 12/12 h. Cursos de até 6-8 semanas; reavaliar.
-Alternativa EV ≥ 1 ano: 0,25 mg/kg/dose 12/12 h, máximo 20
-mg/dose. [S1]
-Úlcera péptica
-≥ 1 ano
-0,5 mg/kg/dia VO ao deitar ou em 2 tomadas, máximo 40 mg/dia. >
-40 kg: duodenal 40 mg ao deitar OU 20 mg 12/12 h por 4-8
-semanas; gástrica 40 mg ao deitar por 8 semanas. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Reduzir dose ou ampliar intervalo na disfunção renal; risco de
-acúmulo/confusão. Não usar para refluxo fisiológico sem doença.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 28)
-DRGE (suspensão aprovada desde o nascimento) e úlcera péptica (a partir de 1 ano).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Famotidina (aeped.es)
-FICHA 191 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+APRESENTAÇÃO BRASILEIRA • CONCENTRAÇÃO NÃO É DOSE
+Famox (Aché), pó para suspensão oral. Após reconstituição: 40 mg/5 mL (8 mg/mL) e volume final de 50 mL. O registro informado na bula é 1.0573.0052, distinto do registro 1.0573.0144 dos comprimidos de 20 mg e 40 mg, cuja bula indica uso adulto. A lista Anvisa registra a inclusão da suspensão na Lista A de referência em 14/06/2024; isso não demonstra estoque nem vigência em tempo real. [S1–S5]
+
+RECONSTITUIÇÃO • NÃO CONFUNDIR CAPACIDADE E VOLUME FINAL
+A bula orienta medir a água filtrada pela marca do copo dosador fornecido. Os 50 mL são o volume final, não o volume de água a adicionar. A descrição de 53 mL no cadastro CMED refere-se à apresentação da embalagem, não ao preparo. Após reconstituir, manter entre 15 e 30 °C, não congelar, agitar antes de usar e descartar a sobra após 30 dias, conforme a bula dessa apresentação. [S1, S2, S5]
+
+INDICAÇÃO • REFLUXO FISIOLÓGICO NÃO É DRGE
+A bula da suspensão distingue tratamento da DRGE desde o nascimento até menos de 1 ano; a partir de 1 ano, contempla DRGE com ou sem esofagite e ulcerações e também úlcera péptica. A autorização documental por faixa etária não é indicação para regurgitação visível ou choro isolado em lactentes saudáveis, para os quais NASPGHAN/ESPGHAN recomenda não usar bloqueadores H2 ou IBP. Não extrapolar para prematuros ou outros contextos neonatais. [S1, S2, S6]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+A suspensão é contraindicada em caso de reação grave prévia à famotidina ou a outro antagonista H2. A bula não estabelece dose segura e eficaz em crianças com insuficiência renal; não aplicar a tabela renal de adultos a essa população. Considerar reações no sistema nervoso central e risco de prolongamento do intervalo QT conforme a avaliação profissional, especialmente quando a função renal está comprometida. Não extrapolar os comprimidos adultos nem a antiga alternativa EV estrangeira para esta apresentação. Sem seleção, cálculo posológico ou prescrição automática nesta ficha. [S1–S3]
+
+INDICAÇÕES DO PDF-BASE (documental, p. 28)
+O histórico cita DRGE e úlcera péptica. Os esquemas VO e EV antigos foram preservados em backup, não como posologia da apresentação brasileira.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Aché, Famox suspensão oral, portal e acesso a VP/VPS, edição exibida de 03/07/2023 https://www.ache.com.br/produto/sob-prescricao/famox-suspensao-oral/
+[S2] Aché, Famox suspensão oral, BU03 VP aprovada em 27/03/2024 https://www.ache.com.br/wp-content/uploads/application/pdf/FAMOX-SUS-40MG-5ML-2.pdf
+[S3] Aché, Famox comprimidos, portal e acesso a VP/VPS https://www.ache.com.br/produto/sob-prescricao/famox/
+[S4] Anvisa, Lista A de Medicamentos de Referência, p. 18 https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf#page=18
+[S5] Anvisa/CMED, descrição de embalagem da suspensão, p. 1113 https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/pdf_conformidade_site_20250707_104547402.pdf#page=1113
+[S6] NASPGHAN/ESPGHAN, diretriz de DRGE pediátrica, itens 5.2–5.5 https://pmc.ncbi.nlm.nih.gov/articles/PMC5958910/
+FICHA 191 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 203
 ```
 
