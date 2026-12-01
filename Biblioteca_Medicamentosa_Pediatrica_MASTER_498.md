@@ -9202,38 +9202,77 @@ FICHA 196 / 498 • REVISÃO DOCUMENTAL • 01/12/2026
 ```text
 197. Fentanila
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Dor intensa,
-analgesia para
-intubação e
-procedimentos
-Crianças/adolescentes
-0,5-1 mcg/kg/dose EV lenta; para procedimentos podem ser
-necessários 1-2 mcg/kg. Administrar em 3-5 min; reavaliar e repetir
-pequenas doses após 2-5 min. Doses 2-4 mcg/kg são descritas para
-analgesia mais intensa com suporte ventilatório; não aplicar
-rapidamente. Duração: durante dor/procedimento. [S1] Bula BR do injetável (Fentanest): uso adulto e pediátrico a partir de 2 anos, no período anestésico/pós-operatório imediato; segurança não estabelecida em <2 anos. Uso em <2 anos, analgesia para intubação/procedimentos fora do período anestésico e infusão contínua em UTI = off label. Neonatos: seguir protocolo neonatal próprio.
-Para anestesia cirúrgica profunda, esquema individual do
-anestesiologista; fentanila não garante hipnose.
-Analgesia/sedação
-em UTI pediátrica
-Crianças ventiladas,
-monitorização contínua
-Ataque 1-2 mcg/kg EV lento; iniciar BIC 0,5-1 mcg/kg/h; aumentar
-em 0,5 mcg/kg/h. Faixa descrita para necessidade elevada 2-10
-mcg/kg/h. Concentração final 10 ou 50 mcg/mL em SF 0,9%/SG 5%.
-mL/h = dose (mcg/kg/h) × peso ÷ concentração final. Reavaliar
-diariamente e desmamar após uso prolongado. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar ventilação, capnografia, sedação, PA e FC. Risco de
-rigidez torácica/apneia com injeção rápida; disponibilidade de ventilação e naloxona. Reduzir/titular
-na disfunção hepática ou renal e com outros depressores.
+INDICAÇÃO / POPULAÇÃO                         DOSE, INTERVALO E DURAÇÃO
+Analgesia anestésica e recuperação             Fentanest injetável (Cristália) e citrato de
+pós-operatória imediata. As bulas indicam       fentanila (Fresenius), nas bulas examinadas:
+uso pediátrico a partir de 2 anos. [S1–S2,     78,5 mcg de citrato/mL correspondem a
+S5–S7]                                        50 mcg de fentanila base/mL. A escolha da via
+                                              depende da apresentação e da indicação.
+                                              Não usar 78,5 mcg/mL como concentração de base.
+Infusão IV contínua, produto específico.       Fentanest Bolsa: solução sem conservante de
+Bula da bolsa: pediatria acima de 2 anos.      31,42 mcg de citrato/mL, equivalente a 20 mcg
+[S3–S4]                                       de fentanila base/mL, bolsa de 250 mL. Não
+                                              confundir com as ampolas de 50 mcg/mL.
+                                              Via exclusiva da bolsa: infusão IV contínua.
+Analgesia aguda, procedimentos, UTIP e         Contextos distintos: bolus IV, analgesia de
+neonatologia. [S8–S10]                        procedimento e BIC não compartilham dose,
+                                              velocidade ou concentração final. O CHEO é
+                                              protocolo canadense para pediatria; a ANMF
+                                              aborda neonatos em contexto próprio. A via
+                                              intranasal em crianças no RCH não consta nas
+                                              bulas brasileiras injetáveis aqui examinadas.
+Dor crônica selecionada. [S11]                Adesivo de liberação em mcg/h, separado do
+                                              injetável; não é resgate para dor aguda ou
+                                              substituto do bolus/PCA/BIC. Fonte brasileira
+                                              histórica, não basta para conferir registro
+                                              vigente ou iniciar terapia em criança.
+
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA. Fentanest ampola de 2 ou
+5 mL sem conservante: as bulas listam IV, IM e epidural. Fentanest
+frasco-ampola de 10 mL com conservantes (parabenos): IV e IM; proibido no
+neuroeixo, inclusive epidural e intratecal. O frasco de 10 mL não identifica
+por si só presença de conservante: a apresentação Fresenius examinada
+também traz 10 mL, sem esses conservantes. Não extrapolar permissão epidural
+para uso intratecal. Confirmar apresentação, veículo e bula no serviço.
+A Lista A da Anvisa distingue referências com e sem conservante. Não
+extrapolar idade da bolsa à ampola, nem o inverso. No limite exato de 2
+anos, conferir a bula específica: o cabeçalho da bolsa diz acima de 2,
+e a nota de segurança trata de menores de 2. Para paciente neonatal
+ou via intranasal, revisão institucional e farmacêutica específica são
+indispensáveis; não converter uma referência internacional em indicação
+de bula brasileira. As faixas antigas permanecem no backup, não em
+posologia operacional. Nenhum preparo ou taxa é liberado por esta ficha.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Medicamento de alta vigilância. Conferir independentemente via, peso,
+unidade (mcg, não mg), concentração de base, concentração final e bomba.
+Monitorar ventilação e oxigenação, sedação, frequência cardíaca e pressão.
+A administração IV rápida aumenta risco de rigidez e comprometimento
+ventilatório; em neonatos, rigidez pode ocorrer mesmo sem injeção rápida.
+Risco de apneia, depressão respiratória
+recorrente, bradicardia e hipotensão; manter recursos de suporte ventilatório
+e reversão conforme protocolo. Rever associação a depressores do SNC,
+interações por CYP3A4, disfunção hepática/renal e exposição prévia.
+Fentanila é analgésico opioide e não garante hipnose para intubação.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 28)
-Analgesia opioide potente para dor intensa, intubação orotraqueal, sedação em UTI pediátrica e
-procedimentos cirúrgicos.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Fentanila (outreach.cheo.on.ca)
-FICHA 197 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Analgesia em dor intensa, procedimentos, intubação e em terapia intensiva;
+o esquema depende da indicação, da fase e do protocolo assistencial.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Cristália — Fentanest, bula profissional, ampolas e frasco-ampola, seções distintas: https://www.cristalia.com.br/produto/98/bula-profissional
+[S2] Cristália — Fentanest, bula do paciente: https://www.cristalia.com.br/produto/98/bula-paciente
+[S3] Cristália — Fentanest Bolsa, bula profissional: https://www.cristalia.com.br/produto/430/bula-profissional
+[S4] Cristália — Fentanest Bolsa, bula do paciente: https://www.cristalia.com.br/produto/430/bula-paciente
+[S5] Anvisa — Lista A, referências injetáveis com e sem conservante: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf#page=19
+[S6] Fresenius — citrato de fentanila, bula profissional: https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Citrato%20de%20Fentanila%20-%20Bula%20Profissional%20de%20Sa%C3%BAde%20%28218%20KB%29.pdf.coredownload.inline.pdf#page=2
+[S7] Fresenius — citrato de fentanila, bula do paciente: https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Citrato%20de%20Fentanila%20-%20Bula%20Paciente%20%28147%20KB%29.pdf.coredownload.inline.pdf
+[S8] CHEO — manual parenteral pediátrico, referência estrangeira: https://outreach.cheo.on.ca/manual/1575
+[S9] RCH — fentanila intranasal pediátrica, referência estrangeira: https://www.rch.org.au/clinicalguide/guideline_index/intranasal_fentanyl/
+[S10] ANMF — monografia de fentanila intravenosa neonatal, referência estrangeira: https://www.anmfonline.org/wp-content/uploads/2023/10/Fentanyl-Intravenous_ANMFv4.0_20231012-2.pdf
+[S11] Conitec — opioides fortes para dor crônica, relatório 644/2021: https://www.gov.br/conitec/pt-br/midias/relatorios/2021/20210722_relatorio_opioidesfortes_dorcronica_644_2021_final.pdf/%40%40download/file#page=24
+FICHA 197 / 498 • REVISÃO DOCUMENTAL • 01/12/2026
 209
 ```
 
