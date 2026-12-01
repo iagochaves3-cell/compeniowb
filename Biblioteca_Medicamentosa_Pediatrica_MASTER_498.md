@@ -9098,53 +9098,70 @@ FICHA 195 / 498 • REVISÃO DOCUMENTAL • 01/12/2026
 ```text
 196. Fenoterol
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Broncoespasmo por
-asma ou sibilância
-responsiva
-Pediatria, aerossol 100
-mcg/dose, sob
-supervisão
-Fenoterol inalatório 100 mcg (1 jato) para alívio; se necessário,
-repetir 100 mcg após cerca de 5 min. Sem alívio após 2 jatos,
-avaliação urgente. Teto da bula: 800 mcg/dia. Duração conforme
-episódio; necessidade repetida exige rever controle da asma. [S1]
-Broncoespasmo -
-nebulização
-< 6 anos/≤ 22 kg; 6-12
-anos; > 12 anos
-< 6 anos/≤ 22 kg: 0,05 mg/kg/dose, máximo 1 mg, até 3 vezes/dia;
-máximo 0,15 mg/kg/dia. 6-12 anos: 0,25-0,5 mg/dose; grave 1 mg,
-excepcional 1,5 mg até 3 vezes/dia sob hospitalização. > 12 anos:
-0,5 mg/dose; grave até 1,25 mg, máximo 2 mg/dia. Intervalo mínimo
-4 h. Diluir dose em SF até 3-4 mL e nebulizar; usar menor dose
-eficaz. [S2]
-Bula da solução 5 mg/mL; 1 gota=0,25 mg. Regimes hospitalares
-intensivos exigem protocolo distinto. Disponibilidade da marca não
-confirmada.
-Broncoespasmo - via
-oral excepcional
-Posologias históricas de
-bula, somente se
-inalação inviável
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-VO: < 1 ano 0,75-1,75 mg 2-3 vezes/dia; 1-6 anos 1,25-2,5 mg 3
-vezes/dia; 6-12 anos 2,5 mg 3 vezes/dia; > 12 anos 2,5-5 mg 3
-vezes/dia. [S2]
-Via inalatória é preferível; maior exposição sistêmica. Não constitui
-recomendação rotineira em lactentes ou bronquiolite. Curso limitado
-ao episódio, reavaliando imediatamente resposta.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar FC, tremor, K e resposta respiratória; doses
-excessivas podem causar arritmia, hipocalemia e acidose láctica. Usar espaçador adequado. Não
-substitui corticoide quando indicado nem tratamento de bronquiolite sem resposta demonstrada.
+INDICAÇÃO / POPULAÇÃO                         DOSE, INTERVALO E DURAÇÃO
+Broncoespasmo reversível em asma;              Berotec HFA, por inalação pela boca:
+aerossol pressurizado, sob critério            a composição da bula identifica 100 mcg de
+médico e supervisão do adulto. [S1–S2]         bromidrato por acionamento, equivalentes a
+                                              78,94 mcg de fenoterol base. Referência de
+                                              composição, não dose universal ou indicação
+                                              em lactentes. Confirmar produto e dispositivo.
+Nebulização com solução em gotas. [S3–S6]      Hipolabor, registro indicado pelo fabricante
+                                              1.1343.0164: 5 mg/mL de bromidrato. A
+                                              versão profissional histórica documenta
+                                              20 gotas/mL e 0,25 mg de bromidrato/gota,
+                                              específicos do produto e gotejador. Não
+                                              confundir volume do fármaco com volume final
+                                              nebulizado. Não transportar fator de gotas,
+                                              preparação ou limites a outros fabricantes.
+Via oral da solução em gotas. [S4]            Via de bula histórica; não equivale à via
+                                              inalatória e não é recomendação padrão para
+                                              crise asmática, lactentes ou bronquiolite.
+                                              Não reaplicar as antigas faixas desta ficha.
+
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA. A composição explica as
+unidades do produto, não define regime pediátrico. A Boehringer comunica a
+descontinuação definitiva de Berotec solução gotas, sem estendê-la ao
+aerossol ou aos genéricos. O relatório do HC-UFTM/Ebserh registra inativação no
+CatMed da solução 5 mg/mL de 20 mL; não demonstra cancelamento de todos os
+registros ou desabastecimento universal. As versões vigentes de bula e o
+estado atual de registro e estoque por apresentação não foram confirmados
+diretamente no Bulário. Confirmar na farmácia e no registro antes de uso.
+O protocolo de suporte avançado do SAMU apresenta fenoterol nebulizado como
+alternativa assistencial ao salbutamol aerossol na asma aguda pediátrica.
+Esse regime, a bula da solução e o regime de aerossol são contextos distintos;
+não combinar limites ou converter jatos em gotas. Consultar o PCDT atual de
+asma para o plano de alívio e controle. Bronquiolite viral aguda típica em
+menores de 2 anos: o guia do Ministério da Saúde orienta suporte e não
+recomenda prova rotineira com broncodilatador quando o diagnóstico é claro.
+Não inferir indicação apenas da presença de sibilância. [S7–S9]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Nas bulas examinadas, são contraindicações taquiarritmia, cardiomiopatia
+hipertrófica obstrutiva e hipersensibilidade ao produto. Observar resposta
+respiratória, frequência cardíaca, tremor e sinais de broncoespasmo paradoxal.
+Na exposição repetida ou intensa em contexto assistencial, avaliar risco de
+hipocalemia, arritmia e acidose metabólica. Piora rápida ou resposta
+insuficiente demanda reavaliação imediata, não escalada por conta própria.
+O broncodilatador não substitui tratamento anti-inflamatório quando indicado.
+Não transferir doses ou dados de associações com ipratrópio ao produto isolado.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 28)
-Alívio do broncoespasmo agudo em crises asmáticas e sibilância responsiva.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Boehringer Ingelheim - Berotec HFA, bula profissional (uploads.consultaremedios.com.br)
-[S2] Hipolabor - Bromidrato de fenoterol 5 mg/mL, bula profissional (cópia pública) (uploads.consultaremedios.com.br)
-FICHA 196 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Alívio de broncoespasmo agudo em crises asmáticas e sibilância responsiva.
+O texto histórico foi preservado no backup; não é um esquema vigente.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Boehringer Ingelheim — bula profissional Berotec HFA (cópia documental, composição e segurança): https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Berotec-Profissional-Consulta-Remedios.pdf#page=2
+[S2] Boehringer Ingelheim — bula do paciente (cópia documental, aerossol e solução em seções distintas): https://img.drogasil.com.br/raiadrogasil_bula/Berotec.pdf
+[S3] Hipolabor — catálogo do fabricante, solução 5 mg/mL, registro indicado: https://produtoshipolabor.com.br/liquidos/bromidrato-de-fenoterol-solucao-oral-e-inalatoria
+[S4] Hipolabor — bula profissional Rev.05 (cópia histórica, composição, dispositivo e vias): https://bula.gratis/hipolabor_farmaceutica_ltda/1/bromidrato_de_fenoterol/profissional
+[S5] Boehringer Ingelheim — índice do fabricante, comunicado de descontinuação definitiva da solução gotas: https://www.boehringer-ingelheim.com/br/search?keys=Doen%C3%A7a+Pulmonar+Obstrutiva+Cr%C3%B4nica
+[S6] HC-UFTM/Ebserh — relatório CFT de 2025, seção 6.3: https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/hc-uftm/governanca/comissoes-comites-nucleos-e-gts/comissoes/RELATRIODEGESTO2025CFT.pdf#page=11
+[S7] Ministério da Saúde — PCDT de asma: https://www.gov.br/saude/pt-br/assuntos/pcdt/a/asma/view
+[S8] Ministério da Saúde — manejo de bronquiolite viral aguda, seção sobre broncodilatadores: https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2026/guia-de-manejo-clinico-bronquiolite-viral-aguda.pdf/view
+[S9] Ministério da Saúde — SAMU 192, protocolo APed20: https://www.gov.br/saude/pt-br/composicao/saes/samu-192/publicacoes/protocolo-de-suporte-avancado-de-vida-1.pdf/@@download/file#page=462
+[S10] Anvisa — entrada oficial do Bulário Eletrônico: https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+FICHA 196 / 498 • REVISÃO DOCUMENTAL • 01/12/2026
 208
 ```
 
