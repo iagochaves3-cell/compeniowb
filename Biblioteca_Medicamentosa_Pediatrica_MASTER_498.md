@@ -9545,6 +9545,10 @@ Candidemia e candidíase invasiva: não é escolha empírica universal. Definir 
 Neonatos e lactentes pequenos: o item 8 das bulas brasileiras de Zoltec 100 mg e IV descreve intervalos neonatais específicos por semanas de vida. O NIH e a rotulagem FDA atualizada para Candida sistêmica descrevem ramos diários especializados por idade pós-natal e idade gestacional; não misturar intervalo de um produto/diretriz com ataque, manutenção ou teto de outro. O NIH distingue manutenção nos menores de 30 semanas gestacionais, até 3 meses, no ramo específico. Profilaxia neonatal não é tratamento: a IDSA reserva estratégia própria a recém-nascidos com peso ao nascer <1.000 g em UTIN com incidência de candidíase invasiva >10%; não extrapolar para profilaxia universal. Em qualquer ramo neonatal, conferir espécie, função renal e maturidade com neonatologia/infectologia.
 Criptococose pediátrica associada ao HIV: distinguir indução, consolidação e profilaxia secundária após avaliação clínica e microbiológica. O NIH pediátrico embasa a consolidação após indução com resposta e cultura do LCR negativa; os tetos e durações são do ramo, não da molécula. O item 8 das bulas profissionais ZTCCAP_28 e ZTCSOI_26 contém a expressão “meningite meningocócica” na frase de supressão de recidiva. Esse termo não descreve indicação de fluconazol para doença bacteriana por meningococo: as indicações da mesma bula e o NIH se referem a meningite criptocócica. A redação discrepante permanece registrada como achado documental; não copiar para prescrição ou calculadora.
 
+GENÉRICOS IV — CONFERÊNCIA DOCUMENTAL FARMACE E BEKER
+As bulas de ambos os fabricantes descrevem solução para infusão IV de 2 mg/mL em recipiente de 100 mL. A Farmace descreve frasco-ampola plástico com envoltório fotoprotetor; a Beker, bolsa de polipropileno. Na ficha comercial da Beker, a unidade “2 mL” atribuída ao princípio ativo não deve ser usada: o dado da bula é 2 mg de fluconazol por mL de solução. Confirmar apresentação e rótulo físico; esta conferência não comprova estoque, intercambialidade, preparo ou velocidade.
+As bulas profissionais de ambos os genéricos também usam “meningite meningocócica” no resumo do ensaio de 194 participantes e na frase sobre supressão de recidiva pediátrica com HIV. O ensaio original de Saag e colaboradores estudou meningite criptocócica associada à aids; o item Indicações e as respectivas bulas do paciente mantêm a referência correta. Não interpretar a discrepância como indicação para meningite bacteriana por meningococo ou para meningite sem etiologia estabelecida.
+
 MONITORIZAÇÃO E PRECAUÇÕES
 Na terapia repetida, conferir função renal e esquema de diálise conforme a população, sem aplicar tabelas adultas a neonatos automaticamente. Monitorar tolerância, função hepática, risco de QT/torsades, potássio/magnésio e medicamentos concomitantes (por exemplo, outros prolongadores de QT, varfarina ou tacrolimo). Conferir contraindicações e interações específicas na bula do produto real; não usar uma lista abreviada como checagem completa.
 Aleitamento/doação de leite humano: nas bulas consultadas há contraindicação formal no item correspondente e há orientação mais matizada em advertências sobre amamentação. Não converter essa divergência em autorização automática; confirmar a versão vigente e discutir com equipe assistente. A restrição em quem amamenta não equivale a contraindicação universal para o lactente tratado pela própria indicação.
@@ -9567,6 +9571,11 @@ FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
 [S11] IDSA, Candidíase, seção neonatal: https://www.idsociety.org/practice-guideline/candidiasis/
 [S12] FDA/DailyMed, Diflucan, EUA: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f694c617-3383-416c-91b6-b94fda371204
 [S13] Anvisa, base cadastral: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S14] Farmace IV, VP: https://farmace.com.br/wp-content/uploads/2024/03/fluconazol_paciente.pdf
+[S15] Farmace IV, VPS: https://farmace.com.br/wp-content/uploads/2024/03/fluconazol_profissional.pdf
+[S16] Beker IV, VP: https://www.beker.com.br/wp-content/uploads/2026/08/Fluconazol-Medicamento_Bula_Paciente.pdf
+[S17] Beker IV, VPS: https://www.beker.com.br/wp-content/uploads/2026/08/Fluconazol-Medicamento_Bula_Profissional.pdf
+[S18] Saag et al., ensaio original: https://pubmed.ncbi.nlm.nih.gov/1727236/
 FICHA 204 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 216
 ```
