@@ -8986,46 +8986,28 @@ FICHA 191 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 
 ```text
 192. Fator VIIa Recombinante
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hemofilia A/B com
-inibidores:
-sangramento
-Crianças/adolescentes
-90 mcg/kg EV em 2-5 min; repetir inicialmente de 2-3 h até
-hemostasia, depois ampliar para 4-12 h conforme resposta.
-Sangramento leve/moderado: 2-3 doses de 90 mcg/kg a cada 3 h,
-eventual 4ª dose, OU dose única 270 mcg/kg. Sangramento grave
-pode exigir 2-3 semanas. [S1]
-Hemofilia A/B com
-inibidores: procedim
-ento/cirurgia
-Crianças/adolescentes
-90 mcg/kg EV imediatamente antes; repetir após 2 h e de 2-3 h nas
-primeiras 24-48 h. Cirurgia maior: continuar de 2-4 h por 6-7 dias,
-depois de 6-8 h por até outras 2 semanas. [S1]
-Deficiência de fator
-VII
-Pediatria
-15-30 mcg/kg EV de 4-6 h até hemostasia, também para cobertura
-de procedimento. [S1]
-Trombastenia de
-Glanzmann
-Pediatria com
-refratariedade a plaque
-tas/indisponibilidade
-80-120 mcg/kg EV (usual 90) de 1,5-2,5 h; administrar pelo menos 3
-doses e reavaliar hemostasia. [S1]
-Não fazer infusão contínua para Glanzmann.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar hemostasia clínica e trombose/CIVD; TP corrigido não
-garante resposta. Evitar associação simultânea com complexo protrombínico. Dose é mcg, não mg.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 28)
-Tratamento e prevenção de sangramentos na hemofilia A ou B com inibidores, deficiência de fator VII e
-trombastenia de Glanzmann.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] EMA - NovoSeven (ema.europa.eu)
-FICHA 192 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+APRESENTAÇÃO BRASILEIRA • CONCENTRAÇÃO NÃO É DOSE
+NovoSeven (alfaeptacogue ativado), Novo Nordisk, registro informado na bula 1.1766.0012. A bula brasileira da seringa preenchida, aprovada em 17/04/2026, descreve frascos-ampola de pó com 1 mg (50.000 UI), 2 mg (100.000 UI) ou 5 mg (250.000 UI). A seringa preenchida contém apenas o diluente do kit, respectivamente 1, 2 ou 5 mL. A concentração declarada após reconstituição é 1 mg/mL; não é solução comercial pronta.
+A documentação de outra embalagem, com frasco de diluente, lista 1,1, 2,1 e 5,2 mL de diluente para os mesmos teores de pó. A concentração após reconstituição também é declarada pelo fabricante; não se obtém dividindo o teor pelo volume nominal do frasco de diluente. Não intercambiar instruções entre kits. A equivalência em UI acima pertence a este produto, não a outros concentrados. Estoque, apresentação fornecida e vigência de cada código de embalagem não confirmados nesta revisão.
+INDICAÇÕES • NÃO INTERCAMBIAR ESQUEMAS
+A bula brasileira distingue hemofilia congênita A/B com inibidores relevantes ou resposta anamnéstica alta esperada, hemofilia adquirida, deficiência congênita de fator VII e trombastenia de Glanzmann com refratariedade a plaquetas ou indisponibilidade imediata. Em Glanzmann sem refratariedade, a bula mantém plaquetas como primeira linha. O esquema depende da indicação, gravidade e contexto perioperatório; hemorragia pós-parto grave com falha de uterotônicos é indicação obstétrica separada, não um protocolo geral de hemorragia pediátrica ou neonatal.
+Na hemofilia congênita com inibidores, a bula distingue sangramento leve/moderado, grave e cobertura de procedimentos. No leve/moderado, o texto brasileiro descreve de uma a três injeções no esquema fracionado, não somente duas a três como na ficha anterior. O uso domiciliar requer plano do centro de hemofilia; a bula limita esse tratamento inicial a 24 horas sem novo contato. A Hemominas distingue a escolha do agente em pacientes que usam emicizumabe e em hemofilia B com inibidor; discutir com o hemocentro responsável.
+SEGURANÇA • AVALIAÇÃO ESPECIALIZADA
+A bula descreve uso intravenoso em bolus. Não misturar com soluções de infusão nem administrar por gotejamento. Evitar uso simultâneo com complexos protrombínicos ativados ou não. Considerar trombose e coagulação intravascular disseminada, com cautela explícita em recém-nascidos. Contraindicado em hipersensibilidade ao princípio ativo, excipientes ou proteínas de camundongo, hamster ou bovino. TP e TTPa isolados não demonstram eficácia clínica; na deficiência de fator VII, a bula prevê acompanhamento específico de TP e atividade do fator VII. Sangramento grave ou não controlado exige avaliação hospitalar e articulação com hematologia/hemocentro.
+CONSULTA DOCUMENTAL • SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+MONITORIZAÇÃO E PRECAUÇÕES
+Preservar avaliação especializada e o plano vigente do hemocentro.
+INDICAÇÕES DO PDF-BASE
+O histórico da EMA foi preservado no backup, não como referência operacional brasileira.
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+Fontes: bulas brasileiras do paciente e do profissional da Novo Nordisk; Anvisa; Hemominas; protocolo do Ministério da Saúde para emicizumabe. Conferência: 01/12/2026. Não usar a ficha anterior baseada na EMA como substituto das orientações brasileiras ou como algoritmo.
+VPS NovoSeven seringa, 17/04/2026 https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/NOVOSEVEN_Bula_Profissional.pdf
+VP NovoSeven seringa, 17/04/2026 https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/NOVOSEVEN_Bula_Paciente.pdf
+VPS frasco com frasco de diluente — documentação separada https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/NovoSeven_Frasco_Bula_Profissional.pdf
+Anvisa — nova indicação obstétrica, publicada em 03/01/2023 https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/novos-medicamentos-e-indicacoes/novoseven-alfaeptacogue-ativado
+Hemominas — urgências em coagulopatias https://portal.hemominas.mg.gov.br/index.php/noticias/urgencias-em-coagulopatias
+Ministério da Saúde — protocolo de uso do emicizumabe https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hemofilia-a-2013-uso-do-emicizumabe-protocolo-de-uso/view
+FICHA 192 / 498 • REFERÊNCIAS CLICÁVEIS
 204
 ```
 
