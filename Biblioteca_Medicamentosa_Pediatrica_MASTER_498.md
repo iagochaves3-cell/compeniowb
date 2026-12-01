@@ -9437,55 +9437,39 @@ FICHA 201 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026 213
 ```text
 202. Fitomenadiona (Vitamina K1)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Profilaxia da doença
-hemorrágica por
-deficiência de
-vitamina K
-Recém-nascidos
-Fitomenadiona IM, dose única nas primeiras 6 h: ≤ 1.500 g, 0,5 mg;
-> 1.500 g, 1 mg. Via IM preferida. Alternativa oral quando IM
-recusada: 2 mg no nascimento, repetir 2 mg em 2-4 semanas e 6-8
-semanas; confirmar protocolo local. [S1, S3]
-Oral oferece proteção menos confiável; não aplicar em má
-absorção/colestase.
-Sangramento por
-deficiência de
-vitamina K
-Recém-nascidos
-1 mg EV lenta, uma dose, com reavaliação de INR e necessidade de
-hemoderivados. Diluir apresentação sem conservante para 1 mg/mL;
-administrar lentamente conforme produto. [S1]
-Sangramento grave exige reposição imediata de fatores: vitamina K
-isolada não atua de imediato.
-Reversão de
-antagonista da
-vitamina K
-Crianças; conforme
-INR, sangramento e
-necessidade de
-anticoagular
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Sem sangramento e necessidade futura de anticoagular: 0,5-2 mg
-EV lenta conforme protocolo. Sangramento sem risco imediato:
-CHEO descreve 2-5 mg; hemorragia ameaçadora à vida: 5 mg EV,
-com complexo protrombínico/plasma e INR seriado. Repetição
-orientada por INR, não automática. [S2]
-CHEO cita SC/EV; via SC tem absorção menos previsível. Não usar
-dose adulta máxima de rotina.
-MONITORIZAÇÃO E PRECAUÇÕES Risco de reação anafilactoide EV; monitorizar e evitar infusão
-rápida. Usar produto apropriado ao RN, sem álcool benzílico. INR, função hepática e causa da
-deficiência devem orientar seguimento.
+FICHA DOCUMENTAL — SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA.
+
+IDENTIDADE E APRESENTAÇÕES BRASILEIRAS
+Kavit (Cristália, 1.0298.0115): solução 10 mg/mL, ampola de 1 mL, caixas de 25 ou 50, uso hospitalar. A via indicada na apresentação e no item de posologia é IM. A bula desaconselha/contraindica a via EV pelo risco de anafilaxia e menciona uma exceção se inevitável sob monitorização; isso não é uma autorização genérica para EV. O veículo lista propilenoglicol, polissorbato 80 e fenol, entre outros excipientes. Não inferir ausência de conservantes.
+Hyvit K (Hypofarma, 1.0387.0075): solução 10 mg/mL, ampola de 1 mL, caixas de 50 ou 100. As vias declaradas na identificação são IM e SC; os excipientes incluem álcool benzílico. A bula também discute riscos parenterais; não utilizar essa discussão para liberar EV. Confirmar a apresentação, o produto, a bula e a adequação do veículo antes de qualquer uso específico em neonatos.
+As soluções não são intercambiáveis só porque a concentração é igual. A ficha anterior reunia preparo estrangeiro para produto de 2 mg/mL e sugestões de via EV sem produto brasileiro vinculado. Esse preparo não se aplica automaticamente a Kavit, Hyvit K ou formulações históricas de micelas mistas. Não confundir quantidade da ampola, concentração e volume final. Status regulatório atual e disponibilidade comercial de outras apresentações, inclusive Kanakion MM, não foram confirmados nesta revisão.
+
+PROFILAXIA DO SANGRAMENTO POR DEFICIÊNCIA DE VITAMINA K
+Ministério da Saúde, Linha de Cuidado Hospitalar: 1 mg IM depois do nascimento. Não é esquema de tratamento de sangramento ativo.
+AAP, 2022: recém-nascido com peso ao nascer >1.500 g, dose única de 1 mg IM nas primeiras 6 horas. Para prematuros com peso ao nascer ≤1.500 g, 0,3 a 0,5 mg/kg IM em dose única; não recomenda profilaxia EV de dose única nesse grupo. Essa estratificação é da AAP e não substitui a bula ou o protocolo neonatal local.
+CPS, diretriz canadense reafirmada em 2024: esquema próprio de profilaxia IM. A proposta oral em três momentos é menos confiável, restrita à recusa da via IM e exige produto apropriado e adesão; não autoriza ingerir qualquer ampola brasileira. Na suspeita de colestase ou má absorção, não presumir eficácia da via oral.
+
+SANGRAMENTO E REVERSÃO DE ANTAGONISTA DA VITAMINA K
+Possível deficiência sintomática no neonato requer avaliação hospitalar e confirmação da etiologia. A vitamina K não corrige a coagulação de imediato; hemorragia grave exige avaliação imediata de reposição de fatores e suporte. A bula Kavit traz posologia neonatal de tratamento por IM em seção própria, distinta da profilaxia. O protocolo neonatal do CHEO inclui referência IM/EV e preparo de uma formulação estrangeira; não aplicar a diluição ou via em produtos nacionais sem validação do produto.
+Reversão de antagonistas da vitamina K em crianças é outro contexto clínico: avaliar sangramento, INR, exposição e necessidade posterior de anticoagulação; o manual CHEO pediátrico descreve condutas estrangeiras estratificadas e não constitui validação de via/posologia brasileira. Não aplicar esquema adulto ou de profilaxia neonatal a este cenário. Fitomenadiona não reverte heparina.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir hipersensibilidade e excipientes, produto, via, indicação, peso ao nascer quando pertinente e protocolo local. Avaliar TP/INR e evolução clínica conforme indicação; em sangramento grave, não aguardar o efeito isolado da vitamina K. Considerar hemólise, icterícia e hiperbilirrubinemia neonatal, sobretudo em prematuros e doses elevadas, conforme bulas. Proteger da luz conforme produto. Não inferir compatibilidade, estabilidade após diluição ou teto universal a partir da classe. Registro informado na bula do fabricante não atesta estoque ou situação cadastral de todas as apresentações.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 29)
-Profilaxia e tratamento da doença hemorrágica do recém-nascido; reversão de coagulopatia por
-antagonistas da vitamina K.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Vitamina K1 neonatal (outreach.cheo.on.ca)
-[S2] CHEO - Fitomenadiona (outreach.cheo.on.ca)
-[S3] CPS - Profilaxia neonatal com vitaminaK (cps.ca)
-FICHA 202 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Profilaxia e tratamento da doença hemorrágica do recém-nascido; reversão de coagulopatia por antagonistas da vitamina K.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Cristália · Kavit, bula profissional (§§ 4, 5, 7, 8 e 9): https://www.cristalia.com.br/produto/111/bula-profissional
+[S2] Cristália · Kavit, bula do paciente (itens 3, 4 e 6): https://www.cristalia.com.br/produto/111/bula-paciente
+[S3] Hypofarma · Hyvit K, bula profissional (identificação e §§ 4, 5 e 8): https://hypofarma.com.br/wp-content/uploads/2022/07/1-0387-0075.pdf
+[S4] Hypofarma · Hyvit K, bula do paciente (identificação, composição e modo de uso): https://hypofarma.com.br/wp-content/uploads/2022/07/1-0387-0075_paciente.pdf
+[S5] Ministério da Saúde · Puericultura, assistência neonatal hospitalar: https://linhasdecuidado.saude.gov.br/portal/puericultura/unidade-hospitalar/planejamento-terapeutico/
+[S6] AAP · Vitamin K and the Newborn Infant, 2022: https://doi.org/10.1542/peds.2021-056036
+[S7] Canadian Paediatric Society · Profilaxia neonatal, reafirmação de 2024: https://cps.ca/en/documents/position/vitamin-k-prophylaxis-in-newborns
+[S8] CHEO · Manual neonatal vitamina K1: https://outreach.cheo.on.ca/manual/1424
+[S9] CHEO · Monografia pediátrica fitomenadiona: https://outreach.cheo.on.ca/manual/1680
+FICHA 202 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 214
 ```
 
