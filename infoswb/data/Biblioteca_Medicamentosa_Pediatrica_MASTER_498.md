@@ -9624,32 +9624,32 @@ FICHA 204 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 
 ```text
 205. Fludrocortisona
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hiperplasia adrenal
-congênita perdedora
-de sal; insuficiência
-adrenal primária
-com deficiência
-mineralocorticoide
-Recém-nascidos/lacten
-tes e crianças
-VO: RN/lactentes, 0,1-0,2 mg/dia; > 2 anos, 0,05-0,1 mg/dia, em 1-2
-tomadas. HAC pode exigir até 0,3 mg/dia conforme renina,
-eletrólitos e PA. Tratamento contínuo; ajustar com crescimento e
-ingestão de sal. [S1]
-Associar glicocorticoide quando indicado; lactentes com HAC
-frequentemente precisam suplementação de NaCl.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar PA, Na/K, renina, edema e crescimento. Excesso
-causa hipertensão/hipocalemia. Não substitui hidrocortisona na crise adrenal; doses de estresse de
-hidrocortisona fornecem atividade mineralocorticoide temporária.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 29)
-Reposição mineralocorticoide na hiperplasia adrenal congênita perdedora de sal e insuficiência adrenal
-primária.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Fludrocortisona (aeped.es)
-FICHA 205 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+REVISÃO DOCUMENTAL • 01/12/2026 • SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+
+APRESENTAÇÃO BRASILEIRA E ESCOPO
+Florinefe (Aspen Pharma, produto 1.3764.0160): acetato de fludrocortisona, comprimido oral com 0,1 mg (100 microgramas) por unidade, em frasco com 100 comprimidos [S1–S3, S8]. A bula do paciente consultada identifica essa apresentação como de uso adulto. O registro de produto constava ativo no recorte cadastral consultado; isso não comprova estoque, fracionamento ou autorização pediátrica. A bula profissional do expediente mais recente não pôde ser autenticada nesta rodada; não inferir autorização pediátrica, sulco funcional, estabilidade de dispersão ou concentração de uma formulação líquida. O PCDT pediátrico é uma referência clínica distinta da bula do produto. Não converter a dose em volume ou orientar partir, triturar ou preparar suspensão sem validação farmacêutica da apresentação real.
+
+INDICAÇÕES PEDIÁTRICAS: REFERÊNCIAS SEPARADAS
+Insuficiência adrenal primária com deficiência mineralocorticoide: o PCDT do Ministério da Saúde inclui reposição mineralocorticoide associada ao glicocorticoide; a Endocrine Society especifica deficiência de aldosterona confirmada e monitorização especializada [S4, S6]. A insuficiência adrenal central não é indicação rotineira de reposição mineralocorticoide segundo o PCDT. A redação da bula do paciente sobre insuficiência adrenocortical não deve substituir essa distinção clínica.
+Hiperplasia adrenal congênita (HAC): o PCDT brasileiro trata especificamente a forma perdedora de sal, e a Endocrine Society orienta manejo especializado da forma clássica por deficiência de 21-hidroxilase, com fludrocortisona e suplementação de cloreto de sódio no recém-nascido e lactente jovem no contexto descrito [S5, S7]. Não extrapolar automaticamente para HAC não clássica, para outro mecanismo de perda de sal ou para toda idade.
+Nos dois PCDTs, o texto pediátrico descreve referência oral fixa de 0,1 mg/dia, em dose diária única, com variação individual documentada de 0,05 a 0,3 mg/dia; não é regra por kg, meta universal, esquema de início para todo recém-nascido ou autorização de fracionar comprimidos. O PCDT de HAC descreve necessidade variável no início da vida e redução orientada pela equipe no seguimento. Esta ficha não reproduz como regra a divisão por idade da edição anterior nem converte a extremidade da faixa em teto universal [S4, S5]. Conferir indicação, apresentação utilizável, faixa e seguimento com endocrinologia pediátrica.
+
+MONITORIZAÇÃO E CRISE ADRENAL
+Ajustar sob seguimento especializado conforme pressão arterial, volemia, sódio, potássio, renina e, em crianças, evolução ponderal e crescimento. Hipertensão, edema, hipocalemia ou renina suprimida podem indicar excesso; confirmar contexto e demais tratamentos [S4–S7]. Não trocar fludrocortisona por hidrocortisona nem usar como resgate. Suspeita de crise adrenal requer assistência imediata e protocolo de urgência com hidrocortisona e suporte apropriado; no PCDT, a fludrocortisona não é mantida concomitantemente à hidrocortisona parenteral em dose de crise, e a reposição é reavaliada na transição após melhora clínica [S4].
+
+INDICAÇÕES DO PDF-BASE (registro histórico, p. 29)
+Reposição mineralocorticoide em HAC perdedora de sal e insuficiência adrenal primária. O texto original e sua segmentação de dose por idade ficam no histórico; a presente revisão não os trata como regra de cálculo.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Florinefe, bula do paciente, Aspen: https://bula-anvisa.s3.sa-east-1.amazonaws.com/137640160_paciente.pdf
+[S2] Aspen, lista do fabricante: https://www.aspenpharma.com.br/produtos/
+[S3] Anvisa, base aberta do cadastro de medicamentos: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S4] Ministério da Saúde, PCDT de insuficiência adrenal, §§ 6–7: https://www.gov.br/saude/pt-br/assuntos/pcdt/i/insuficiencia-adrenal
+[S5] Ministério da Saúde, PCDT de hiperplasia adrenal congênita, §§ 9–10: https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hiperplasia-adrenal-congenita
+[S6] Endocrine Society, insuficiência adrenal primária: https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency
+[S7] Endocrine Society, hiperplasia adrenal congênita por deficiência de 21-hidroxilase: https://www.endocrine.org/clinical-practice-guidelines/congenital-adrenal-hyperplasia-guideline-resources
+[S8] SES-GO, ata documental da apresentação, 2025: https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2025/115701-B.pdf#page=1
+FICHA 205 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 217
 ```
 
