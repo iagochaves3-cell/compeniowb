@@ -9517,40 +9517,47 @@ FICHA 202 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 
 ```text
 203. Flucitosina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Meningite
-criptocócica, sempre
-em combinação
-Crianças/adolescentes
-Flucitosina 25 mg/kg/dose VO a cada 6 h (100 mg/kg/dia), associada
-à anfotericina B, por pelo menos 2 semanas de indução; prolongar
-conforme cultura do LCR e evolução. [S1]
-Se anfotericina inviável, NIH descreve combinação com fluconazol;
-infectologia define alternativa.
-Candidíase invasiva
-grave,
-especialmente
-SNC/resgate
-Crianças; neonatos
-com monitorização
-farmacológica
-25 mg/kg/dose VO a cada 6 h, associada à anfotericina B. Na
-candidíase do SNC, manter até resolução clínica, microbiológica e
-radiológica; cursos podem alcançar 6 semanas. [S2, S3]
-Não é monoterapia nem adjuvante universal para toda candidemia.
-Neonatos exigem individualização e níveis.
-MONITORIZAÇÃO E PRECAUÇÕES Ajustar intervalo pela função renal e diálise; monitorar
-hemograma, transaminases, creatinina e concentração. Evitar pico > 100 mg/L; NIH orienta nível 2 h
-pós-dose 40-60 mg/L. Toxicidade medular/hepática e resistência rápida em monoterapia.
+FICHA DOCUMENTAL • REVISÃO EM 01/12/2026 • SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+
+REGISTRO, SUS E APRESENTAÇÕES
+Antifúngico sistêmico (5-fluorocitosina). A Portaria SCTIE/MS nº 21/2021 incorporou flucitosina ao SUS para meningite criptocócica e demais formas de neurocriptococose. A Nota Informativa MS nº 9/2022 descreve comprimidos de 500 mg e o fluxo de solicitação. A Rename 2024 (p. 65) lista cápsulas de 250 mg e 500 mg no componente estratégico. A forma descrita na relação de financiamento e a formulação de um produto importado são dados distintos; confirmar a embalagem recebida e a logística local. Incorporação, autorização excepcional e pré-qualificação não comprovam registro sanitário nacional, estoque ou marca disponível.
+Anvisa: o CD 741/2024 autorizou um lote de comprimidos de 500 mg da Mylan. O Voto 103/2025, processo 25351.910676/2025-11, registra parecer favorável para importação excepcional de comprimidos Macleods 500 mg (HA769) e informa que a GGMED não identificou registro válido para flucitosina à época. A busca pelo princípio ativo e nomes alternativos no cadastro aberto Anvisa de 01/12/2026 não encontrou correspondência; não foi confirmado par de bulas brasileiras. Dado de registro não informa saldo, prazo, acesso individual ou apresentação efetivamente dispensada.
+Macleods HA769: comprimido oral não revestido de 500 mg. Os documentos OMS-PQ de paciente (Parte 3) e profissional (Parte 4, §§2–4) são do mesmo produto. A Parte 4 documenta sulco com divisão em metades iguais (250 mg por metade) para esse comprimido específico. Não estender a outros comprimidos, cápsulas de 250/500 mg ou produtos de outros fabricantes. Não inferir suspensão, mg/mL, trituração, administração por sonda ou arredondamento ponderal. O SmPC informa que esse produto não é adequado a crianças pequenas que não consigam engolir o comprimido e que a segurança e a eficácia pediátricas não foram estudadas sistematicamente. Confirmar produto e capacidade de administração com a equipe.
+Ancobon (EUA): cápsulas orais de 250 mg e 500 mg conforme rotulagem FDA divulgada no DailyMed; não equivale a HA769, não comprova apresentação registrada no Brasil nem fundamenta fracionamento de cápsulas.
+
+CONTEXTOS PEDIÁTRICOS ESPECÍFICOS
+Meningite criptocócica associada ao HIV: flucitosina é componente de indução combinada, não monoterapia. A diretriz OMS 2022 inclui crianças e adolescentes, com menor certeza da evidência pediátrica; descreve esquema preferencial com anfotericina B lipossomal em dose única e flucitosina + fluconazol por 14 dias. O NIH pediátrico descreve esquema distinto, com anfotericina B diária associada a flucitosina, indução de pelo menos 2 semanas e reavaliação clínica e microbiológica do LCR. O SmPC HA769, embora datado de 2024, ainda denomina preferencial o esquema de anfotericina B desoxicolato por uma semana, que a diretriz OMS 2022 situa como alternativa quando a formulação lipossomal não está disponível. Para a hierarquia clínica, consultar a diretriz, não a descrição histórica do produto. Não combinar componentes entre protocolos; não extrapolar o regime OMS para neonatos, candidíase ou automaticamente para neurocriptococose sem HIV. A Nota MS separa os esquemas pelo contexto imunológico.
+Como referência documental, OMS/NIH descrevem 100 mg/kg/dia de flucitosina divididos em quatro administrações na indução de meningite criptocócica associada ao HIV (25 mg/kg por administração). Não é cálculo de dispensação, nem regra para função renal alterada ou qualquer formulação. Antes do uso, validar protocolo, tolerância oral, função renal, formulação e nível sérico com infectologia e farmácia hospitalar.
+Candidíase do SNC neonatal: IDSA e NIH descrevem flucitosina como possível resgate após ausência de resposta à anfotericina B inicial, não como adjuvante neonatal de rotina. O NIH separa crianças além do período neonatal/de lactente e admite, em candidíase do SNC, anfotericina B lipossomal com ou sem flucitosina. Não extrapolar para toda candidemia, para profilaxia ou para duração fixa. Duração orientada pelo foco, evolução, culturas e resolução das alterações do LCR e das imagens quando pertinentes.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Ajuste por função renal e, quando aplicável, diálise conforme protocolo específico. Não aplicar tabelas de depuração de adultos automaticamente a lactentes ou neonatos. O NIH pediátrico recomenda evitar o uso em disfunção renal grave. Conferir hemograma, função hepática e renal antes e durante o tratamento; monitorar exposição quando indicado, especialmente com nefrotóxicos e em crianças pequenas. No contexto pediátrico de HIV/criptococose, o NIH descreve alvo de nível sérico de 40–60 µg/mL (equivalente a 40–60 mg/L) duas horas após a dose, após 3–5 dias; não confundir com vale, dose ou concentração comercial. O SmPC HA769 alerta para interferência em alguns métodos enzimáticos de creatinina; confirmar com o laboratório se houver resultado discrepante.
+Considerar supressão medular, toxicidade hepática e gastrointestinal, acúmulo renal e resistência em monoterapia. O SmPC HA769 contraindica hipersensibilidade, deficiência conhecida de DPD e associação com brivudina, sorivudina, análogos ou uracil. A bula americana de Ancobon especifica deficiência completa conhecida de DPD; não igualar a redação das duas fontes. Verificar contraindicações, interações e a janela aplicável na informação do produto real. Não tratar a ausência de informação neonatal ou de formulação adequada como autorização de uso.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 29)
-Terapia combinada em meningite criptocócica e candidíase invasiva grave.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] NIH - Cryptococcosis, pediatric OIs (clinicalinfo.hiv.gov)
-[S2] IDSA - Candidiasis guideline (idsociety.org)
-[S3] AEP - Flucitosina (aeped.es)
-FICHA 203 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Terapia combinada em meningite criptocócica e candidíase invasiva grave. Os contextos e limites acima substituem a redação ampla como orientação atual.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[MS1] Portaria SCTIE/MS nº 21/2021; [MS2] Nota Informativa 9/2022, §§1–4 e fluxo; [MS3] Rename 2024, p. 65.
+[ANV] Cadastro de medicamentos, Voto 103/2025 §2.1 e CD 741/2024.
+[OMS] HA769: Parte 3 (paciente) e Parte 4 (profissional); diretriz de criptococose associada ao HIV, 2022, §3.
+[NIH] OIs pediátricas: Cryptococcosis (tratamento e monitorização) e Candida Infections (SNC).
+[IDSA] Candidíase, recomendações 46–50 (neonatos); [FDA] DailyMed Ancobon, descrição e advertências.
+
+REFERÊNCIAS CLICÁVEIS
+[S1] Portaria SCTIE/MS nº 21/2021: https://bvsms.saude.gov.br/bvs/saudelegis/sctie/2021/prt0021_02_06_2021.html
+[S2] Ministério da Saúde, Nota Informativa nº 9/2022: https://www.gov.br/aids/pt-br/central-de-conteudo/notas-informativas/2022/sei_ms-0030218535-nota-informativa.pdf
+[S3] Ministério da Saúde, Rename 2024, p. 65: https://bvsms.saude.gov.br/bvs/publicacoes/relacao_nacional_medicamentos_2024.pdf#page=66
+[S4] Anvisa, Voto nº 103/2025, §2.1: https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos-1/2025/cd-0412-2025-voto.pdf
+[S5] Anvisa, CD 741/2024: https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/extratos-dos-circuitos-deliberativos-1/2024/extrato-cd-741-2024-2013-importacao-em-carater-excepcional-25351-8072572024-11.pdf
+[S6] OMS-PQ, HA769, informações para o paciente: https://extranet.who.int/prequal/sites/default/files/whopar_files/HA769part3v1.pdf
+[S7] OMS-PQ, HA769, informações para o profissional: https://extranet.who.int/prequal/sites/default/files/whopar_files/HA769part4v1.pdf
+[S8] OMS, diretriz de criptococose em pessoas com HIV, 2022: https://www.who.int/publications-detail-redirect/9789240052178
+[S9] NIH, criptococose pediátrica associada ao HIV: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-pediatric-opportunistic-infections/cryptococcosis?view=full
+[S10] IDSA, candidíase, seção neonatal: https://www.idsociety.org/practice-guideline/candidiasis/
+[S11] NIH, candidíase pediátrica associada ao HIV: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-pediatric-opportunistic-infections/candida-infections
+[S12] FDA/DailyMed, Ancobon (EUA): https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aea0df00-a88c-4a16-abcf-750f3ff2004e
+[S13] Anvisa, cadastro aberto de medicamentos: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+FICHA 203 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 215
 ```
 
