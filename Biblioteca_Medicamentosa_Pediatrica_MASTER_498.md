@@ -9733,32 +9733,32 @@ FICHA 208 / 498 • REVISÃO DOCUMENTAL • 01/12/2026
 
 ```text
 209. Fomepizol
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Intoxicação por
-metanol ou
-etilenoglicol
-Crianças/adolescentes,
-uso especializado
-15 mg/kg EV em 30 min; após 12 h, 10 mg/kg a cada 12 h por 4
-doses; depois 15 mg/kg 12/12 h. Diluir em SF 0,9%/SG 5%; infusão
-nunca em bolus. Suspender quando tóxico < 20 mg/dL, paciente
-assintomático e pH normal. Na hemodiálise: doses a cada 4 h OU BIC
-1-1,5 mg/kg/h; concentração final 10 mg/mL, mL/h = dose × peso ÷
-10. [S1]
-Off-label pediátrico respaldado por relatos e protocolo hospitalar.
-Volume de 100 mL descrito no CHEO deve ser adaptado com
-farmácia para criança com restrição hídrica; não confundir metanol
-mg/dL com mmol/L.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar gasometria, ânion/osmol gap, função renal, eletrólitos
-e concentração do tóxico. Na diálise ajustar também a dose ao início/fim; correção da acidose e
-diálise podem ser urgentes.
+CONSULTA DOCUMENTAL • ANTÍDOTO HOSPITALAR • SEM CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+
+METANOL — SUS
+A NT 127/2025 do Ministério da Saúde orienta o uso hospitalar por intoxicação por metanol. Descreve concentrado de 1.000 mg/mL, recipiente de 1,5 mL e 1.500 mg totais. Não é solução pronta e não se administra puro nem em bólus. A Anvisa documentou aquisição excepcional em 2025 (American Regent, via Daiichi Sankyo Brasil/OPAS); isso não é registro sanitário brasileiro vigente nem comprovação de estoque atual. Não foram confirmadas bulas brasileiras profissional e paciente vigentes. Conferir o lote e a apresentação disponíveis com a farmácia. Fomebest/Divine, objeto de outra importação excepcional, é produto distinto. [S1, S2, S6, S7]
+
+DILUIÇÃO — NÃO TRATAR VOLUME NOMINAL COMO VOLUME FINAL
+A NT cita 15 mg/mL para a ampola inteira e usa a expressão “em 100 mL”; essa cifra pressupõe volume final de 100 mL. Se 1,5 mL fossem adicionados a 100 mL sem ajuste e sem sobre-enchimento, seriam 101,5 mL nominais e aproximadamente 14,78 mg/mL. São cenários matemáticos, não instrução de preparo. A bula americana American Regent orienta retirar a dose prescrita e adicioná-la a pelo menos 100 mL de diluente compatível e não usar seringas ou agulhas contendo policarbonato. Não pressupor que a dose pediátrica seja uma ampola inteira ou que sua concentração final seja fixa. Volume e compatibilidade dependem do produto, da dose, da bolsa e da validação da farmácia. [S1, S3]
+
+ETILENOGLICOL E TERAPIAS EXTRACORPÓREAS — CONTEXTOS DISTINTOS
+A indicação na bula americana abrange também etilenoglicol. O documento SUS citado é específico para metanol. Dados pediátricos limitados na NT; segurança e eficácia pediátricas não estabelecidas na bula americana. Não extrapolar automaticamente a neonatos. Hemodiálise intermitente e terapias contínuas são modalidades distintas: não reutilizar automaticamente o intervalo ou um esquema contínuo entre elas. A ficha histórica não habilita fórmula de BIC. [S1, S3, S4, S5]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Suspeita de intoxicação grave: atendimento hospitalar imediato e contato com CIATox; não aguardar calculadora. Considerar evolução clínica e laboratorial, equilíbrio ácido-base, função renal, eletrólitos, intervalo desde a exposição e concentração do tóxico quando disponível. A NT §2.5 usa <20 mg/L em um critério de suspensão; a bula americana usa <20 mg/dL em seu contexto. Não são equivalentes (20 mg/dL = 200 mg/L). O EXTRIP cita 200 mg/L com melhora clínica para término da terapia extracorpórea no metanol, não como critério universal de suspensão do antídoto. Não escolher um limiar automaticamente: seguir protocolo assistencial validado e discutir com a toxicologia. [S1, S3, S4, S5]
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 30)
-Antídoto específico para intoxicação aguda grave por metanol ou etilenoglicol.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Fomepizol (outreach.cheo.on.ca)
-FICHA 209 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Intoxicações agudas por metanol ou etilenoglicol; manter separação de toxicante, jurisdição e modalidade de tratamento. A fonte histórica permanece preservada, sem cálculo no catálogo.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] MS NT 127/2025 §§2.3–2.8 — https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-no-127-2025-cgurg-dahu-saes-ms.pdf/view
+[S2] Anvisa Voto 282/2025 — https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos/2025/rop-16.2025/2-6.pdf
+[S3] American Regent DailyMed NDC 0517-0710-01 — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82dc2920-af7f-4e43-9f6d-8877a71884cd
+[S4] EXTRIP metanol — https://www.extrip-workgroup.org/methanol
+[S5] EXTRIP etilenoglicol — https://pubmed.ncbi.nlm.nih.gov/36765419/
+[S6] Anvisa Voto 188/2025 — https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos-1/2025/cd-1148-2025-voto.pdf
+[S7] Anvisa consulta de registro — https://www.gov.br/anvisa/pt-br/sistemas/consulta-a-registro-de-medicamentos/
+FICHA 209 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 221
 ```
 
