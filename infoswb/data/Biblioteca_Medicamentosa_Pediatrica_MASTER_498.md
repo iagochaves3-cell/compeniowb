@@ -9396,29 +9396,34 @@ FICHA 199 / 498 • REFERÊNCIAS CLICÁVEIS
 
 ```text
 200. Fexofenadina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Rinite alérgica
-≥ 2 anos
-2-11 anos: 30 mg VO 12/12 h; ≥ 12 anos: 120 mg 24/24 h. Durante
-sintomas/exposição, com reavaliação. [S1]
-Urticária crônica
-≥ 6 meses
-6-23 meses: 15 mg VO 12/12 h; 2-11 anos: 30 mg 12/12 h; ≥ 12
-anos: 180 mg 24/24 h. Uso contínuo enquanto ativa, reavaliando
-controle. [S1]
-Não aplicar a dose de rinite a < 2 anos; autorização depende da
-apresentação brasileira.
-MONITORIZAÇÃO E PRECAUÇÕES Separar de antiácidos Al/Mg e evitar sucos de frutas na
-administração. Verificar ajuste da bula específica em disfunção renal, pois recomendações
-regulatórias diferem.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 29)
-Tratamento da rinite alérgica (suspensão a partir de 2 anos) e urticária crônica (a partir de 6 meses);
-comprimidos acima de 12 anos.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Fexofenadina (aeped.es)
-FICHA 200 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+REVISÃO DOCUMENTAL • 01/12/2026 • SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+
+IDENTIFICAÇÃO E APRESENTAÇÕES
+Anti-histamínico H1 de segunda geração. Opella, Allegra/Allegra Pediátrico 1.8620.0010. A Lista A da Anvisa identifica a suspensão oral de 6 mg/mL e os comprimidos revestidos de 60, 120 e 180 mg. Esses teores são de cloridrato. Na suspensão, 6 mg de cloridrato/mL correspondem a 5,6 mg de base/mL; não trocar a base de expressão no cálculo. A bula descreve frascos de 60 ou 150 mL com seringa ou copo dosador. Suspensão pronta para uso oral: agitar e usar o dosador da embalagem; não converter em gotas. Os comprimidos não devem ser partidos ou mastigados. Não extrapolar para genéricos, outras associações ou apresentações. [S1–S3]
+
+INDICAÇÃO E POPULAÇÃO • SUSPENSÃO PEDIÁTRICA Opella
+Rinite alérgica sazonal: contraindicação abaixo de 2 anos. Urticária idiopática crônica: contraindicação abaixo de 6 meses. A indicação não se estende a outras erupções pelo peso. Na tabela das bulas brasileira profissional e do paciente, a linha de urticária com 15 mg (2,5 mL) a cada 12 h cita 6 meses a 2 anos ou até 10,5 kg; a linha de 30 mg (5 mL) a cada 12 h, para rinite ou urticária, cita 2 a 11 anos ou acima de 10,5 kg. A transcrição dessas linhas não resolve o cruzamento entre idade e peso. 2 anos exatos, 10,5 kg com idade discordante e outros cruzamentos não recebem decisão automática; o peso nunca elimina a contraindicação etária por indicação. [S1–S2]
+
+COMPRIMIDOS • FAIXA ETÁRIA E DISTINÇÃO DE INDICAÇÕES
+O cabeçalho brasileiro descreve uso acima de 12 anos e a seção de contraindicações cita menores de 12 anos. Não converter essa redação em regra para 12 anos completos. Na faixa coberta pela apresentação, a bula profissional inclui alternativas diferentes por indicação: para rinite, 60 mg a cada 12 h, 120 mg a cada 24 h ou 180 mg a cada 24 h; para urticária, 60 mg a cada 12 h ou 180 mg a cada 24 h. O esquema de 120 mg não deve ser transportado da rinite à urticária. Não são opções cumulativas. [S1–S2]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Hipersensibilidade aos componentes contraindica o uso. A suspensão contém sacarose (200 mg/mL); conferir advertências para diabetes e má absorção de glicose-galactose. Separar por 2 h de antiácido à base de hidróxido de alumínio e magnésio. Evitar administrar com suco de frutas ou refeição rica em gordura, conforme a bula. Cefaleia, sonolência, vertigem e náusea são reações descritas. Falta de ar, angioedema de mucosas ou perda de consciência exigem emergência; fexofenadina não substitui a abordagem da anafilaxia. Suspensão Opella: 15–30 °C, na embalagem original; bula informa até 12 meses após abertura, respeitado o vencimento do lote. Não transferir prazo a outro produto. [S1–S2]
+
+DISFUNÇÃO RENAL • NÃO MISTURAR JURISDIÇÕES
+A bula brasileira Opella consultada informa que não requer ajuste na insuficiência renal/hepática. A rotulagem FDA de 2019 para a suspensão dos EUA recomenda frequência inicial reduzida com disfunção renal. Não importar automaticamente a regra dos EUA nem generalizar a redação brasileira a outro produto, estágio renal ou diálise. Confirme a bula vigente da apresentação e o protocolo local. Nenhuma rotina de ajuste renal fica liberada nesta ficha. [S1–S2, S4]
+
+EVIDÊNCIA E LIMITES
+Ensaio multicêntrico de rinite sazonal em 935 crianças de 6 a 11 anos por 14 dias encontrou melhora dos sintomas em comparação com placebo; o ensaio não autoriza automaticamente uso em lactentes nem troca de apresentação. Diretriz internacional de urticária inclui anti-H1 de segunda geração entre as opções pediátricas e alerta para licenças e experiência pediátrica específicas. Nenhuma escalada off-label, dose por kg, combinação ou duração fixa é ativada. O Bulário/Sistema de Consultas direto não forneceu confirmação de versão vigente neste acesso; foram lidas cópias Opella com aprovação impressa de 30/06/2025 e a Lista A da Anvisa. [S1–S6]
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Opella. Allegra/Allegra Pediátrico, bula profissional IB010724A, comprimidos §§4, 6–8 e suspensão §§4–9. https://www.farmabook.com.br/api/bulas?filename=bula-profissional-186200010.pdf&path=bulas%2F186200010_profissional_34654644_20260309.pdf
+[S2] Opella. Bula do paciente IB010724A, apresentações, contraindicações, interações, armazenamento e modo de uso. https://www.farmabook.com.br/api/bulas?filename=bula-paciente-186200010.pdf&path=bulas%2F186200010_paciente_34654643_20260309.pdf
+[S3] Anvisa. Lista A de medicamentos de referência, p. 19, Allegra 186200010. https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf#page=19
+[S4] FDA. Allegra suspensão oral, EUA, rotulagem 2019, §§2.1 e 12.3; comparação documental. https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021963s007lbl.pdf
+[S5] Wahn et al. Rinite alérgica sazonal, 6–11 anos, estudo randomizado; PMID 12704355. https://pubmed.ncbi.nlm.nih.gov/12704355/
+[S6] Diretriz internacional de urticária, seção pediátrica, PMID 41649409. https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/
+FICHA 200 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026 212
 212
 ```
 
