@@ -9319,45 +9319,34 @@ FICHA 197 / 498 • REVISÃO DOCUMENTAL • 01/12/2026
 ## Ficha 198: Ferro Aminoácido Quelato (Glicinato — página 210
 
 ```text
-198. Ferro Aminoácido Quelato (Glicinato
-Férrico)
+198. Ferro Aminoácido Quelato (Glicinato Férrico)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Tratamento da
-deficiência de
-ferro/anemia
-ferropriva
-Lactentes, crianças e
-adolescentes
-3-6 mg/kg/dia de FERRO ELEMENTAR VO, uma vez/dia ou dividido
-conforme tolerância, por 3-6 meses, até normalizar hemoglobina e
-estoques. Reavaliar Hb em 30-45 dias; esperado aumento ≥ 1 g/dL.
-[S1]
-Profilaxia em
-lactentes a termo
-saudáveis
-6-24 meses
-10-12,5 mg/dia de ferro elementar VO, em dois ciclos de 3 meses,
-preferencialmente iniciados aos 6 e 12 meses (SBP 2026). [S1]
-Profilaxia em
-prematuros ou baixo
-peso ao nascer
-A partir de 30 dias até
-24 meses
-Primeiro ano: peso ao nascer 1.500-2.500 g, 2 mg/kg/dia; 1.000-<
-1.500 g, 3 mg/kg/dia; < 1.000 g, 4 mg/kg/dia. Calcular com peso
-ATUAL. Depois, 1 mg/kg/dia dos 12 aos 24 meses, continuamente.
-[S1]
-Considerar transfusões e aporte de fórmula/alimentos.
-MONITORIZAÇÃO E PRECAUÇÕES Dose refere-se ao elemento ferro, não à massa do quelato ou
-complexo polimaltosado. Conferir concentração elementar da bula; não somar suplementos
-inadvertidamente. Não administrar em sobrecarga de ferro; guardar fora do alcance de crianças.
+
+ANEMIA FERROPRIVA CONFIRMADA, NÃO PROFILAXIA. A diretriz SBP nº 32/2026, voltada aos lactentes, descreve ferro elementar oral 3–6 mg/kg/dia, em uma ou mais tomadas, por 3–6 meses ou até normalizar a hemoglobina e repor os estoques. Hemograma em 30–45 dias; aumento esperado de Hb ≥1 g/dL. Se a resposta for insuficiente, revisar diagnóstico, adesão, dose, inflamação e persistência da causa. Não atribuir à bula de um produto a faixa terapêutica de uma diretriz. [S1]
+
+PROFILAXIA EM LACTENTE A TERMO COM PESO ADEQUADO. A SBP descreve dois ciclos a partir dos seis meses. O PNSF do Ministério da Saúde, na edição revisada de 2026, operacionaliza a profilaxia com sulfato ferroso para 6–23 meses: 10–12,5 mg/dia de ferro elementar, dois ciclos de três meses separados por três meses sem o suplemento, preferencialmente a partir dos 6 e 12 meses. A descrição do PNSF não equivale à aprovação de troca por quelato, nem ao tratamento de anemia. Não duplicar com NutriSUS. [S1–S2]
+
+PREMATURIDADE OU BAIXO PESO AO NASCER. A SBP separa o início aos 30 dias, as faixas de peso ao nascer no primeiro ano e a manutenção de 1 mg/kg/dia do peso atual, dos 12 aos 24 meses. O Quadro 10 apresenta as faixas 1.000–1.500 g e 1.500–2.500 g com a mesma fronteira de 1.500 g, vinculadas a referências diferentes (3 e 2 mg/kg/dia, respectivamente); abaixo de 1.000 g, a referência é 4 mg/kg/dia. Não definir automaticamente a faixa em exatamente 1.500 g. Avaliar aporte de fórmula, transfusões e protocolo neonatal antes de individualizar. [S1,S3]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir FERRO ELEMENTAR, apresentação, rótulo e dispositivo. Não inferir concentração pelo nome do quelato; glicinato férrico, bisglicinato ferroso, sulfato ferroso, complexos polimaltosados, suplementos e associações com ácido fólico não são equivalentes pelo nome.
+
+Na bula do paciente de Neutrofer simples (EMS Sigma Pharma), a suspensão gotas de 250 mg de glicinato férrico/mL contém 50 mg de ferro elementar/mL; o gotejador dessa apresentação fornece 20 gotas/mL, equivalentes a 2,5 mg de ferro elementar/gota. O flaconete oral de 250 mg de glicinato férrico em 5 mL contém 50 mg de ferro elementar por flaconete, ou 10 mg/mL. A concentração elementar das gotas é cinco vezes a do flaconete. Não transportar fatores de gotas entre produtos. A página comercial EMS da suspensão de 250 mg/mL associa um botão de bula que direciona a Neutrofer Fólico; não usar esse destino para confirmar a bula do produto simples. A ficha usa a VP espelhada para a composição; vigência do registro e versão profissional do líquido não foram confirmadas diretamente no Bulário nesta revisão. [S3–S5]
+
+Não usar em sobrecarga de ferro nem tratar anemias não ferroprivas com base nesta ficha. Conferir precauções da apresentação; armazenar fora do alcance de crianças. Não presumir risco/benefício em neonatos apenas pela inscrição “uso pediátrico”. [S1,S3]
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 28)
-Prevenção e tratamento da deficiência de ferro e anemia ferropriva.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] SBP 2026 - Deficiência de ferro e anemia ferropriva (sbp.com.br)
-FICHA 198 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Prevenção e tratamento da deficiência de ferro e anemia ferropriva. Registro histórico do acervo; conferir a indicação específica de cada produto. Na VP de Neutrofer simples, a seção de indicação descreve tratamento da anemia por deficiência de ferro. [S3]
+
+FONTES DO ESQUEMA • REVISÃO DOCUMENTAL EM 01/12/2026
+[S1] SBP nº 32/2026, tratamento, prevenção e Quadro 10: https://www.sbp.com.br/wp-content/uploads/2026/03/25239c-Diretrizes-Recom-p-tratam-e-prevencao-da-deficiencia-de-Fe-e-anemia-ferropriva.pdf
+[S2] Ministério da Saúde, Caderno PNSF 2026, Quadro 2 e Figura 6: https://bvsms.saude.gov.br/bvs/publicacoes/caderno_programas_nacionais_2edrev_1reimpr.pdf
+[S3] Bula EMS Sigma Pharma para paciente, cópia espelhada, identificação e §6: https://devstatic.visaogrupo.com.br/bulas/7894916500296.pdf
+[S4] EMS, identificação comercial da suspensão de 250 mg/mL, código informado 1058301910151: https://www.ems.com.br/medicamentos/neutrofer-4/
+[S5] Bulário oficial da Anvisa para conferência do produto exato: https://consultas.anvisa.gov.br/#/bulario/
+
+SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA.
+FICHA 198 / 498 • PÁGINA 210 DO ACERVO
 210
 ```
 
