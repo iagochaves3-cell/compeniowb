@@ -9660,32 +9660,31 @@ FICHA 205 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 
 ```text
 206. Flumazenil
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Reversão da sedação
-e depressão
-respiratória
-induzidas por
-benzodiazepínicos
-≥ 1 ano, exposição
-iatrogênica selecionada
-0,01 mg/kg EV em 15-30 s (máx. 0,2 mg); repetir a cada 1 min até 5
-doses, teto total 0,05 mg/kg OU 1 mg, o menor. CHEO descreve
-0,01-0,02 mg/kg/dose; usar menor dose inicial. Se ressedação
-recorrente selecionada: infusão 5-10 mcg/kg/h, concentração 0,1
-mg/mL; mL/h = dose × peso ÷ 100. [S1]
-Infusão é off-label. Não substitui suporte ventilatório; pode não
-reverter totalmente depressão respiratória.
-MONITORIZAÇÃO E PRECAUÇÕES Evitar em uso crônico de benzodiazepínicos, epilepsia tratada
-com benzodiazepínicos ou intoxicação por tricíclicos/mista pró-convulsivante. Monitorar ressedação,
-convulsões e arritmia; prolongar observação na disfunção hepática.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 29)
-Reversão específica da sedação e depressão respiratória induzidas por benzodiazepínicos (a partir de 1
-ano).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Flumazenil (outreach.cheo.on.ca)
-FICHA 206 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+REVISÃO DOCUMENTAL • SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+
+APRESENTAÇÃO BRASILEIRA
+Flumazil (Cristália, registro de produto 1.0298.0287): solução injetável intravenosa com 0,1 mg/mL, ampolas de 5 mL (0,5 mg por ampola); caixas com 5 ou 10 ampolas nas bulas consultadas. As bulas VP/VPS remetem à bula padrão aprovada em 23/05/2024; isso não é confirmação de disponibilidade, lote ou expediente da apresentação. Não confundir 0,1 mg/mL com 0,5 mg por ampola. Uso restrito a estabelecimento de saúde e equipe habilitada.
+
+REVERSÃO DE SEDAÇÃO CONSCIENTE IATROGÊNICA
+A identificação em VP e VPS diz a partir de 1 ano; o parágrafo da posologia pediátrica usa “maior de 1 ano”. Não automatizar o limite exato de 1 ano, extrapolar a menores de 1 ano ou usar o mesmo esquema para anestesia geral em pediatria. O ramo da VPS da reversão inicial da sedação consciente em criança maior de 1 ano descreve uma dose IV ao longo de 15 segundos; verificar resposta 45 segundos depois da primeira administração e manter a cadência rotulada nas repetições. Preservar distinção entre o ciclo inicial e um novo episódio de ressedação. A VPS não estabelece segurança/eficácia para repetir flumazenil na ressedação pediátrica. A pauta CHEO de infusão contínua é hospitalar e estrangeira, não valida o uso rotineiro nem uma fórmula de preparo ou de velocidade para a apresentação brasileira. Não transferir para este ramo o esquema geral adulto de infusão da bula.
+
+INTOXICAÇÃO E CONTRAINDICAÇÕES
+As indicações gerais da VPS incluem investigação de inconsciência de origem desconhecida, mas isso não fundamenta teste empírico rotineiro na criança com coma indiferenciado. Priorizar suporte de via aérea e ventilação. A AHA admite uso condicionado em crianças selecionadas com depressão respiratória ou parada respiratória por intoxicação pura por benzodiazepínico, sem contraindicações. Isso não constitui indicação na parada cardíaca; a AHA descreve ausência de benefício nesse cenário. Se houver suspeita de opioide associado, seguir o protocolo de suporte e avaliação de naloxona com a equipe; não assumir intoxicação pura. Evitar se risco aumentado de convulsão ou arritmia, dependência/retirada de benzodiazepínico, intoxicante pró-convulsivante ou mistura suspeita. A bula contraindica quando o benzodiazepínico foi necessário para controlar condição potencialmente fatal, como estado de mal epiléptico ou hipertensão intracraniana, além de hipersensibilidade. O RCH contraindica o uso em overdose intencional e orienta toxicologia nos casos selecionados.
+
+MONITORIZAÇÃO
+Monitorar nível de consciência, ventilação, oxigenação e hemodinâmica e manter recursos para ressedação, convulsão e arritmia. A recuperação do alerta não confirma recuperação ventilatória. Individualizar observação pela substância, evolução e função hepática; não extrapolar critério de alta de ingestão assintomática para criança que recebeu antagonista. Confirmar o protocolo institucional/CIATox e a versão vigente da bula.
+
+INDICAÇÕES DO PDF-BASE (ficha histórica 206, p. 218; referência interna ao PDF-base, p. 29)
+Reversão da sedação causada por benzodiazepínicos. A pauta anterior que descrevia infusão permanece preservada no histórico e não deve ser usada como regra de preparo ou resgate pediátrico a partir desta ficha.
+
+FONTES DO ESQUEMA • CONSULTA DOCUMENTAL EM 01/12/2026
+[S1] Cristália VP — https://www.cristalia.com.br/produto/102/bula-paciente
+[S2] Cristália VPS — https://www.cristalia.com.br/produto/102/bula-profissional
+[S3] Anvisa dados abertos — https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S4] AHA 2025 — https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation
+[S5] RCH intoxicação — https://www.rch.org.au/clinicalguide/guideline_index/Benzodiazepine_poisoning/
+[S6] CHEO monografia estrangeira — https://outreach.cheo.on.ca/manual/1579
+[S7] Anvisa CIATox — https://www.gov.br/anvisa/pt-br/assuntos/agrotoxicos/disque-intoxicacao
 218
 ```
 
