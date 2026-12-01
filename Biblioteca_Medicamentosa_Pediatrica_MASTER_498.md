@@ -8923,25 +8923,26 @@ FICHA 189 / 498 • REFERÊNCIAS CLICÁVEIS • 30/11/2026
 
 ```text
 190. Etossuximida
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Crises de ausência
-típicas
-≥ 3 anos
-3-< 6 anos: iniciar 15 mg/kg/dia VO em 2 tomadas (máximo inicial
-250 mg/dose); titular a cada 4-7 dias para 15-40 mg/kg/dia. ≥ 6
-anos: iniciar 500 mg/dia em 2 tomadas; aumentar 250 mg/dia a cada
-4-7 dias até 20-40 mg/kg/dia. Máximo 1.500 mg/dia. Uso contínuo;
-retirada gradual conforme controle clínico/EEG. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Nível usual 40-100 mg/L. Monitorar hemograma, função
-hepática e rash. Pode não controlar e eventualmente agravar crises tônico-clônicas em epilepsia
-mista. Não suspender abruptamente.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 27)
-Tratamento de crises epilépticas de ausência típicas (aprovado acima de 3 anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Etossuximida (aeped.es)
-FICHA 190 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+APRESENTAÇÃO BRASILEIRA • CONCENTRAÇÃO NÃO É DOSE
+Etoxin (Apsen), xarope oral 50 mg/mL, frasco de 120 mL, registro informado pelo fabricante 1.0118.0141. A ata de Minas Gerais de 2026 identifica a apresentação 1011801410011. Não equivale a estoque, dispensação local ou verificação em tempo real de vigência no cadastro Anvisa, cujo acesso não foi confirmado nesta revisão. As versões profissional e paciente da Apsen são de 11/12/2025 (expediente 1588172/25-2). Não extrapolar para cápsula, formulação estrangeira ou outro produto. [S1, S4]
+
+INDICAÇÃO • CRISES DE AUSÊNCIA
+A bula brasileira identifica tratamento das crises de ausência. O PCDT vigente discute monoterapia nas ausências típicas e uso adjuvante em contextos específicos, sem que isso estenda a indicação brasileira. O ensaio de Glauser et al. avaliou crianças com epilepsia de ausência recém-diagnosticada e excluiu histórico de outros tipos de crises não febris; não extrapolar a epilepsias mistas. A própria bula alerta que monoterapia em epilepsia mista pode aumentar crises tônico-clônicas generalizadas. A escolha para síndrome com crises coexistentes requer avaliação especializada. [S1–S3]
+
+IDADE, TITULAÇÃO E PRECAUÇÕES
+Na bula, menores de 3 anos têm contraindicação; a identificação traz uso pediátrico acima de 3 anos, embora a seção posológica comece a primeira faixa em 3 anos. Não converter a diferença textual em regra aplicável ao terceiro aniversário. A bula brasileira distingue faixas de início e ajuste individual; a antiga faixa por peso, a frequência, a faixa sérica e o limite geral do histórico não foram incorporados como posologia local. Não transferir o limite descrito para adultos ao esquema pediátrico. Sem seleção, cálculo posológico ou prescrição automática nesta ficha. [S1]
+MONITORIZAÇÃO E PRECAUÇÕES
+Rever hipersensibilidade a succinimidas, síndrome de má absorção de glicose-galactose e insuficiência de sacarase-isomaltase. A apresentação contém sacarose e etanol e requer cautela em disfunção renal ou hepática; monitorizar hemograma e funções hepática e renal conforme a bula e a equipe. Considerar sintomas gastrointestinais, sonolência, discrasias sanguíneas, alterações de humor e erupções graves, incluindo síndrome de Stevens-Johnson. Avaliar erupção prontamente; retirada programada deve ser gradual quando não houver motivo de segurança para interrupção imediata. Rever medicamentos concomitantes, em especial outros anticonvulsivantes ou depressores do SNC. [S1]
+
+INDICAÇÕES DO PDF-BASE (documental, p. 27)
+O texto histórico cita crises de ausência típicas. O esquema anterior baseado em fonte estrangeira foi preservado no histórico, não como dose brasileira.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Apsen, Etoxin, VP e VPS de 11/12/2025 https://produtos.apsen.com.br/etoxin
+[S2] Ministério da Saúde, PCDT Epilepsia, anexo alterado em 05/05/2026 https://www.gov.br/saude/pt-br/assuntos/pcdt/e/epilepsia/view
+[S3] Glauser et al., NEJM 2010 (PMID 20200383) https://pubmed.ncbi.nlm.nih.gov/20200383/
+[S4] SEPLAG/MG, Registro de Preços, Planejamento nº 90/2026, p. 117 https://www.mg.gov.br/system/files/media/planejamento/documento_detalhado/2026/sei_1500010129091_2026_75-2.pdf#page=117
+FICHA 190 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 202
 ```
 
