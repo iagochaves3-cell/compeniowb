@@ -9434,34 +9434,35 @@ FICHA 200 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026 212
 
 ```text
 201. Filgrastim (G-CSF)
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Neutropenia
-associada à
-quimioterapia
-Pediatria, oncologia
-Filgrastim 5 mcg/kg/dia SC ou EV, uma vez/dia, começando ≥ 24 h
-após quimioterapia e nunca nas 24 h anteriores. Manter até
-recuperação pós-nadir; bula descreve até 2 semanas ou neutrófilos
-≥ 10.000/mm³ após nadir. Em ciclos seguintes, ajuste por resposta.
-[S1]
-Neutropenia
-congênita grave
-Crianças
-Iniciar 6 mcg/kg/DOSE SC, 2 vezes/dia (12 mcg/kg/dia). Titular à
-menor dose que mantenha resposta clínica e neutrófilos adequados;
-tratamento contínuo. [S1]
-Não confundir com 5 mcg/kg/dia usado após quimioterapia.
-MONITORIZAÇÃO E PRECAUÇÕES Hemograma diferencial/plaquetas, dor óssea,
-esplenomegalia/ruptura esplênica, sintomas pulmonares e reações alérgicas. Diagnóstico
-hematológico e seguimento de alterações clonais em neutropenia congênita. Não usar próximo à
-quimioterapia.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 29)
-Tratamento da neutropenia associada à quimioterapia oncológica e neutropenia congênita grave.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] FDA/DailyMed - Neupogen, revisão julho 2026 (dailymed.nlm.nih.gov)
-FICHA 201 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+REVISÃO DOCUMENTAL • 01/12/2026 • SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+
+ALERTA ANVISA • APRESENTAÇÃO E LOTES EXATOS
+A RE 1.213/2025, publicada em 28/03/2025, determinou recolhimento voluntário e suspensão de comercialização, distribuição e uso de Granulokine Amgen 30 MU/mL em caixa com 4 frascos-ampola de 1 mL, lotes a partir de 18/02/2022. O fabricante identifica a apresentação 1.0100.0541.001-3 e informa que outras apresentações não foram afetadas pela sua ação. Não usar lotes abrangidos; confirme o rótulo e a situação vigente com a farmácia do serviço. Não se trata de recolhimento de todo filgrastim, de outra marca ou da seringa por extrapolação. [S3–S4]
+
+APRESENTAÇÕES • MESMA QUANTIDADE TOTAL, CONCENTRAÇÕES DIFERENTES
+Fiprima Eurofarma 1.0043.1165: a bula descreve 30 MU (300 mcg) no frasco-ampola de 1 mL (= 300 mcg/mL) e 30 MU (300 mcg) na seringa de 0,5 mL (= 600 mcg/mL). As bulas Amgen também documentam essas duas concentrações para suas apresentações; a descrição em bula não afasta a ação sanitária acima. MU significa milhões de unidades na rotulagem desse produto. Não reutilizar a equivalência entre massa e atividade em outro biológico. Selecionar sempre pelo produto, concentração, volume e dispositivo reais, nunca apenas por “300 mcg”. Filgrastim não é pegfilgrastim. [S1–S6]
+
+QUIMIOTERAPIA CITOTÓXICA • CENÁRIO ONCO-HEMATOLÓGICO
+O item de quimioterapia estabelecida de Fiprima descreve 5 mcg/kg/dia, início não antes de 24 h após quimioterapia e seguimento até recuperação após o nadir. A bula distingue injeção SC e, quando indicada nesse cenário, infusão EV em glicose a 5%; não diluir em solução salina. A concentração final, a adsorção, a necessidade de albumina e a estabilidade dependem da bula do produto e do preparo institucional. Não usar o critério de 10.000/mm³ da rotulagem americana como ponto universal de parada, nem aplicar a duração da quimioterapia a transplante ou mobilização. As bulas brasileiras consultadas não usam a mesma redação para o intervalo após infusão de medula óssea; esse intervalo exige produto e protocolo de transplante confirmados. [S1, S5, S7]
+
+NEUTROPENIA CRÔNICA GRAVE • DIFERENÇAS ENTRE FONTES
+Nas bulas brasileiras consultadas, o exemplo inicial para neutropenia congênita grave é 12 mcg/kg/dia SC, em tomada única ou fracionada; a rotulagem americana de Neupogen §2.4 descreve 6 mcg/kg por administração SC, duas vezes ao dia, o mesmo total diário com intervalo específico. A EHA/EuNet-INNOCHRON 2025 (Box 6 e Tabela 1) sugere início de 5 mcg/kg/dia para a forma congênita grave, com titulação especializada. Não confundir com o esquema de quimioterapia só por repetir o número 5, nem aplicar à forma cíclica ou idiopática. O consenso não altera a bula brasileira. A rotulagem americana também não valida a apresentação brasileira; o texto original não vira regra. Fil (Accord) é apresentado separadamente no ato de registro Anvisa de 2021. [S1, S5, S7–S8, S10]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Uso sob supervisão de hematologia/oncologia. Acompanhar contagem absoluta de neutrófilos, hemograma diferencial e plaquetas; na neutropenia congênita grave, a investigação basal e a vigilância de evolução clonal pertencem ao especialista. Não usar em caso de hipersensibilidade ao produto; observar dor óssea, dor no hipocôndrio esquerdo ou ombro, dispneia e reações graves. Não usar G-CSF como substituto da avaliação urgente e da antibioticoterapia empírica quando indicada na neutropenia febril pediátrica. Não há autorização de diluição, preparo, titulação ou escolha individual automatizados nesta ficha. [S1–S2, S5–S9]
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Eurofarma, Fiprima, bula profissional, apresentações e §§4–8; histórico de 24/06/2026. https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-fiprima.html
+[S2] Eurofarma, Fiprima, bula do paciente, apresentações, precauções e uso. https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-fiprima.html
+[S3] Anvisa, RE 1.213 de 27/03/2025, anexo, expediente 0387146/25-1. https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&codTipo=&cod_menu=8499&cod_modulo=293&desItem=&desItemFim=&link=S&numeroAto=00001213&orgao=RE%2FGGFIS%2FANVISA%2FMS&seqAto=000&tipo=RES&valorAno=2025
+[S4] Amgen Brasil, comunicado da apresentação 1.0100.0541.001-3. https://www.amgen.com.br/about/our-medicine
+[S5] Amgen, Granulokine, bula profissional brasileira; apresentações, §8 e incompatibilidades. https://www.amgen.com.br/about/-/media/Themes/CorporateAffairs/Redesign/amgen-brazil/Amgen-com-br/Documents/Bula_Profissional_Granulokine.pdf
+[S6] Amgen, Granulokine, bula do paciente, apresentações e composição. https://www.amgen.com.br/about/-/media/Themes/CorporateAffairs/Redesign/amgen-brazil/Amgen-com-br/Documents/Bula_Paciente_Granulokine.pdf
+[S7] Amgen, Neupogen, rotulagem dos EUA, DailyMed §§2.1, 2.4 e 5. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97cc73cc-b5b7-458a-a933-77b00523e193
+[S8] EHA/EuNet-INNOCHRON, 2025, neutropenias crônicas, Box 6/Tabela 1. https://pmc.ncbi.nlm.nih.gov/articles/PMC12001981/
+[S9] Lehrnbecher et al., neutropenia febril pediátrica, atualização 2023, JCO. https://pmc.ncbi.nlm.nih.gov/articles/PMC10022858/
+[S10] Anvisa, FIL (Accord), decisão de registro 2021; sem transposição de apresentação. https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/novos-medicamentos-e-indicacoes/fil-filgrastim-novo-medicamento
+FICHA 201 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026 213
 213
 ```
 
