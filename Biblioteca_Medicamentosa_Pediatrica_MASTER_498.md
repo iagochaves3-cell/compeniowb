@@ -9629,34 +9629,32 @@ FONTES DO ESQUEMA • CONSULTA DOCUMENTAL EM 01/12/2026
 
 ```text
 207. Fluoxetina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Transtorno
-depressivo maior
-≥ 8 anos
-VO 10 mg 24/24 h; elevar para 20 mg/dia após avaliação de
-tolerância/resposta. Baixo peso pode permanecer em 10 mg por
-várias semanas. Regime usual de bula pediátrica: 10-20 mg/dia. AEP
-descreve alternativa especializada até 40 mg/dia. Tratamento
-contínuo com avaliação inicial frequente e manutenção após
-remissão. [S1]
-TOC
-≥ 7 anos
-VO 10 mg/dia; após cerca de 2 semanas, 20 mg/dia. Baixo peso:
-faixa 20-30 mg/dia; maior peso/adolescentes: 20-60 mg/dia.
-Tratamento contínuo; avaliar resposta em semanas, não em dias.
-[S1]
-Off-label no Brasil conforme produto; doses pré-escolares não são
-esquema rotineiro.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar ideação suicida, ativação/manias, peso/crescimento e
-síndrome serotoninérgica. Evitar IMAO; após fluoxetina aguardar 5 semanas antes de IMAO. Reduzir
-frequência/dose na hepatopatia.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 29)
-Tratamento do transtorno depressivo maior e TOC (uso adulto na bula; uso pediátrico off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Fluoxetina (aeped.es)
-FICHA 207 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+REVISÃO DOCUMENTAL • SEM SELEÇÃO, CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+
+APRESENTAÇÕES E BASE QUÍMICA
+O genérico Eurofarma 1.0043.1159 e o Fluoxetin Cristália 1.0298.0197 são exemplos brasileiros de cápsula dura oral com 20 mg de fluoxetina base, equivalentes a 22,36 mg do cloridrato por cápsula, nas bulas examinadas. Ambas as identificações são de uso adulto. Não abrir ou dividir cápsulas para simular apresentação pediátrica. O cadastro aberto consultado (carga de 20/11/2026) contém registros ativos desses produtos; isso não confirma estoque ou vigência de toda embalagem.
+Daforin 1.3569.0598, EMS Sigma Pharma, tem solução oral de 20 mL rotulada para uso adulto na VP consultada. A composição especifica 20 mg de fluoxetina base por mL (22,36 mg do cloridrato por mL). Para o seu conta-gotas rotulado, 1 mL corresponde a 20 gotas: por gota, 1 mg de base ou 1,118 mg do sal. O texto de modo de uso também chama os 20 mg/mL de cloridrato; para interpretar a massa, distinguir essa redação da equivalência explícita da seção Composição. Não transferir fator para outras apresentações nem converter automaticamente em dose pediátrica.
+
+DEPRESSÃO E TOC: NÃO TRANSPOR ENTRE JURISDIÇÕES
+As apresentações brasileiras acima não trazem posologia pediátrica aprovada nas bulas examinadas. A referência estrangeira para Prozac no dossiê FDA 2026 distingue transtorno depressivo maior (8 a 18 anos na indicação do documento) de TOC (7 a 17 anos). Isso não é autorização pela Anvisa, nem prova de aprovação pediátrica de outra apresentação. Não extrapolar o esquema de TOC para depressão, ou dados dessas indicações para bulimia, ansiedade inespecífica, pré-escolares ou quadros bipolares.
+Na depressão pediátrica moderada a grave, a NICE NG134 vincula a decisão à avaliação especializada, terapia psicológica e acompanhamento inicial próximo. Quando prescrita nesse contexto, a diretriz descreve início com 10 mg ao dia e possibilidade de 20 mg após uma semana se necessário. Menor peso pode exigir menor exposição; há pouca evidência de benefício com doses acima de 20 mg ao dia para esse cenário. Não usar 40 mg/dia como teto rotineiro derivado da ficha histórica.
+No TOC, a NICE CG31 prioriza terapia cognitivo-comportamental com exposição e prevenção de resposta e, quando indicado, considera ISRS com acompanhamento especializado. A titulação, os intervalos e os tetos pertencem à indicação e ao produto estudados; a faixa estrangeira de TOC não é referência de dose para depressão.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Avaliar ideação e comportamento suicida, piora, agitação, acatisia, ativação, mania ou hipomania e história bipolar antes e durante o tratamento, em especial no início e após mudanças. Monitorar tolerabilidade, peso e crescimento quando pertinente. Reavaliar interações serotoninérgicas, risco hemorrágico (incluindo AINEs/anticoagulantes), QT e função hepática segundo o produto e contexto. IMAO, pimozida ou tioridazina exigem checagem de contraindicações e intervalos da bula; as bulas examinadas exigem pelo menos 14 dias após IMAO antes de iniciar fluoxetina e pelo menos 5 semanas na direção inversa, com individualização. Risco agudo de autoagressão requer avaliação imediata; a ficha não gera prescrição, substituição, conversão de gotas ou ajuste de dose.
+
+INDICAÇÕES DO PDF-BASE (registro histórico: ficha 207, p. 219)
+Transtorno depressivo maior e TOC. As faixas e referências históricas permanecem no histórico da versão, sem liberação como regras operacionais.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Eurofarma genérico VP — https://eurofarma.com.br/produtos/bulas/patient/pt/bula-cloridrato-de-fluoxetina.pdf
+[S2] Eurofarma genérico VPS — https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-cloridrato-de-fluoxetina.pdf
+[S3] Cristália Fluoxetin VPS — https://www.cristalia.com.br/produto/160/bula-profissional
+[S4] Daforin EMS, bula digital vinculada à apresentação — https://www.sara.com.br/bula-do-paciente-daforin-20mgml-solucao-com-20ml-ems/7894916981859/pdf
+[S5] Anvisa, cadastro aberto — https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S6] Prozac, dossiê regulatório FDA 2026 — https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/018936Orig1s096.pdf
+[S7] NICE NG134, depressão em crianças e adolescentes — https://www.nice.org.uk/guidance/ng134/chapter/Recommendations
+[S8] NICE CG31, transtorno obsessivo-compulsivo — https://www.nice.org.uk/guidance/cg31/chapter/Recommendations
 219
 ```
 
