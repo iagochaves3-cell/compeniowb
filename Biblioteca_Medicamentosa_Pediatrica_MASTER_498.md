@@ -10503,41 +10503,33 @@ FICHA 230 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ## Ficha 231: Hidróxido de Alumínio + Hidróxido de — página 243
 
 ```text
-231. Hidróxido de Alumínio + Hidróxido de
-Magnésio (+ Simeticona)
+231. Hidróxido de Alumínio + Hidróxido de Magnésio (+ Simeticona)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Dispepsia, pirose,
-epigastralgia e
-gases - associação
-com simeticona
-> 12 anos
-Associação da bula Mylanta Plus: 10-20 mL VO entre refeições e ao
-deitar, máximo 60 mL/dia; não manter dose máxima por > 2
-semanas. Por 10 mL: Al(OH)3 equivalente 612 mg, Mg(OH)2 800 mg
-e simeticona 60 mg. [S1]
-Volume só se aplica à concentração estudada; “gel seco de alumínio
-80 mg/mL” equivale a 61,2 mg/mL de Al(OH)3.
-Mesmas queixas em
-menores; associação
-sem simeticona
-≤ 12 anos ou outra
-concentração/produto
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não há dose pediátrica validada pela bula citada. Sem simeticona,
-não atribuir efeito específico sobre gases. Selecionar formulação e
-faixa autorizada antes de calcular dose. [S1]
-Não extrapolar volume da associação para outro antiácido.
-MONITORIZAÇÃO E PRECAUÇÕES Evitar insuficiência renal grave; risco de hipermagnesemia e
-acúmulo de alumínio. Separar de ferro, quinolonas, tetraciclinas e outros fármacos conforme bula.
-Persistência de dor requer investigação.
+
+MYLANTA PLUS • SUSPENSÃO ORAL COM SIMETICONA
+As cópias das bulas Kenvue consultadas, identificadas pelo registro 1.5721.1215, descrevem 80 mg/mL de gel seco de hidróxido de alumínio (equivalente a 61,2 mg/mL de hidróxido de alumínio), 80 mg/mL de hidróxido de magnésio e 6 mg/mL de simeticona. Em 10 mL: 800 mg de gel seco, equivalentes a 612 mg de hidróxido de alumínio; mais 800 mg de hidróxido de magnésio e 60 mg de simeticona. O gel seco e seu equivalente representam o mesmo componente; não somar. [S1–S2]
+Indicação documental: alívio sintomático de acidez, azia e má digestão em condições descritas em bula, além de sintomas de gases. As duas bulas trazem uso oral adulto e pediátrico acima de 12 anos. Não interpretar como autorização automática aos 12 anos completos. A faixa por tomada documentada para essa suspensão é de 10 a 20 mL, preferencialmente entre refeições e ao deitar, com limite de 60 mL em 24 h (12 medidas de 5 mL). A bula profissional limita o uso da dose máxima a duas semanas; persistência dos sintomas exige reavaliação. Trata-se de referência documental, não de cálculo individualizado. [S1–S2]
+A página promocional do fabricante informa outro número de registro (1.5721.0007); não tratá-lo como equivalente ao identificado nos PDFs. As bulas foram lidas em espelho documental, sem confirmação independente da situação atual do registro no portal da Anvisa. Confira o registro e o rótulo da embalagem efetivamente disponível. [S1–S2, S4]
+
+OUTRAS APRESENTAÇÕES • NÃO INTERCAMBIAR
+Na lista de notificação da Anvisa, a suspensão com alumínio 37 mg/mL, magnésio 40 mg/mL e simeticona 5 mg/mL é distinta do Mylanta Plus. Também são distintos o mastigável triplo de 153 mg + 200 mg + 25 mg e a suspensão binária de hidróxido de alumínio 60 mg/mL + hidróxido de magnésio 40 mg/mL. A listagem não comprova o status individual de uma marca nem autoriza transpor volumes ou limites. [S3]
+Não atribuir efeito específico da simeticona a formulações sem o componente. O mastigável binário de 200 mg + 200 mg tem referência pediátrica acima de 6 anos no item 41; o mastigável binário de 400 mg + 400 mg, item 42, tem referência adulta. Não transferir as idades para outras apresentações. [S3]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+No Mylanta Plus documentado, disfunção renal é contraindicação, não apenas insuficiência grave. Não confundir com redações diferentes de outros produtos. As bulas alertam para interações, inclusive com tetraciclinas e quinolonas; conferir o intervalo específico também na bula do medicamento concomitante. NASPGHAN/ESPGHAN não recomenda tratamento crônico da DRGE pediátrica com antiácidos/alginatos e orienta evitar antiácidos com alumínio em lactentes e crianças com disfunção renal. [S1–S3, S5]
+Ficha documental, sem cálculo ou prescrição automática.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 32)
 Alívio da dispepsia ácida, pirose, epigastralgia e distensão abdominal por gases.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Johnson & Johnson - Mylanta Plus, bula profissional (uploads.consultaremedios.com.br)
-FICHA 231 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Kenvue, bula profissional reproduzida em PDF, registro 1.5721.1215: https://dadosmedicamentos.com.br/bulas-pdf/157211215/profissional
+[S2] Kenvue, bula do paciente reproduzida em PDF, mesmo registro: https://dadosmedicamentos.com.br/bulas-pdf/157211215/paciente
+[S3] Anvisa, IN nº 106/2021, Anexo, itens 40 a 44: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=detalharAto&cod_menu=9428&cod_modulo=310&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00000106&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2021
+[S4] Kenvue, página da marca e identificação publicada: https://www.kenvuebrands.com/br/mylanta/sabor-menta
+[S5] NASPGHAN/ESPGHAN, DRGE pediátrica, recomendação 5.1: https://onlinelibrary.wiley.com/doi/full/10.1097/MPG.0000000000001889
+
+FICHA 231 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 243
 ```
 
