@@ -10030,49 +10030,30 @@ FICHA 217 / 498 • REVISÃO DOCUMENTAL • PÁGINA 229
 ```text
 218. Glicose
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hipoglicemia
-grave/sintomática
-Nascimento-18 anos
-Glicose 200 mg/kg EV = SG 10% 2 mL/kg, em 5-10 min. Seguir com
-infusão de glicose, verificar glicemia em 30 min e depois de hora em
-hora, ajustando à resposta. Não administrar solução concentrada
-sem diluição apropriada. [S1]
-Infusão para manter
-euglicemia após
-correção
-Crianças, titulada por
-glicemia
-AEP descreve necessidades: < 1 ano 7-9 mg/kg/min; 2-6 anos 6-7;
-7-14 anos 5-6; 15-18 anos 4-5. Iniciar conforme idade/contexto e
-titular; RN/prematuros usam protocolo neonatal. mL/h = taxa
-(mg/kg/min) × peso × 60 ÷ concentração (mg/mL). SG 10%=100
-mg/mL. De 1 a < 2 anos, a tabela AEP não oferece faixa explícita: o
-protocolo PCH orienta iniciar SG 10% à taxa hídrica de manutenção e
-titular pela glicemia, com ajuste endocrinológico se necessário. [S2,
-S1]
-Nutrição parenteral
-e veículo de diluição
-Pediatria, prescrição
-individual
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-NP: calcular aporte de glicose em mg/kg/min dentro do total
-energético/hídrico, titulado à glicemia e fase da doença; não há
-volume fixo universal. Como veículo: volume/concentração
-obedecem à compatibilidade e concentração final do medicamento
-diluído. [S1, S2]
-Veículo não é indicação para bolus ou aporte calórico automático.
-MONITORIZAÇÃO E PRECAUÇÕES Acesso central para concentrações elevadas; vigiar
-extravasamento, hiperglicemia, Na/K e sobrecarga. Coletar amostra crítica quando possível sem
-atrasar tratamento. Reduzir infusão gradualmente se risco de hipoglicemia recorrente.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 31)
-Correção de hipoglicemia, suporte calórico em nutrição parenteral e veículo de diluição para medicamentos.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Perth Children’s Hospital - Hypoglycaemia (pch.health.wa.gov.au)
-[S2] AEP - Hipoglucemia, protocolo endocrinologia (static.aeped.es)
-FICHA 218 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+ATUALIZAÇÃO DOCUMENTAL • 02/12/2026 • sem cálculo ou prescrição automática
+IDENTIFICAÇÃO E APRESENTAÇÕES
+Glicose (dextrose). Nas bolsas intravenosas Beker 5% e 10%, a concentração declarada é de glicose anidra: respectivamente 50 mg/mL e 100 mg/mL. A bula expressa o equivalente monoidratado como 55 mg e 110 mg por mL, respectivamente. Não somar as massas nem usar a base monoidratada como se fosse a concentração de glicose anidra.
+A Samtec lista ampolas concentradas de 25% (10 mL) e 50% (10 e 20 mL). O catálogo comercial não substitui a bula nem confirma sozinho a situação regulatória de cada apresentação. Concentrado, bolsa intravenosa e gel bucal não são substituíveis pelo mesmo volume. Não usar 25% ou 50% diretamente no lugar da solução a 10% de um protocolo de resgate.
+O gel de dextrose a 40% descrito em estudos e diretrizes é uma formulação para aplicação bucal, não uma apresentação injetável. Produto específico registrado ou disponível no Brasil não confirmado nesta revisão.
+HIPOGLICEMIA PEDIÁTRICA NÃO NEONATAL • EMERGÊNCIA
+Via enteral somente se o nível de consciência e a deglutição permitirem. Na hipoglicemia grave, proteger a via aérea, acionar a equipe presencial e seguir o protocolo de emergência. O RCH descreve glicose intravenosa a 10% (100 mg/mL), 2 mL/kg (200 mg/kg), para hipoglicemia grave, com aporte subsequente e reavaliação da glicemia. O PCH explicita 5 a 10 minutos no seu protocolo de emergência e monitorização aos 30 minutos seguida de verificações horárias até estabilização; esses tempos não são protocolo universal neonatal. Diabetes tratado com insulina tem orientação própria conforme tecnologia em uso e capacidade de deglutir; não generalizar quantidades de carboidrato da ISPAD para toda hipoglicemia.
+HIPOGLICEMIA NEONATAL • PROTOCOLO PRÓPRIO
+Separar idade gestacional, horas após o parto, sinais clínicos, risco, alimentação e persistência. SBP e CPS descrevem gel bucal a 40% em situações selecionadas com alimentação. No ensaio Sugar Babies, a população era de 35 a 42 semanas de gestação e tinha menos de 48 horas de vida; não extrapolar para prematuridade extrema. A CPS recomenda glicose intravenosa nos sintomáticos; o gel pode ser medida temporária enquanto se estabelece o acesso, sem atrasar o tratamento. Hipoglicemia persistente ou recorrente requer avaliação etiológica e metas próprias, não apenas repetição do esquema de transição.
+APORTE CONTÍNUO, NUTRIÇÃO PARENTERAL E DILUIÇÃO
+TIG em mg/kg/min = concentração final em mg/mL × taxa em mL/h ÷ (peso em kg × 60). Conferência inversa: taxa em mL/h = TIG × peso × 60 ÷ concentração final. Registrar todos os aportes pertinentes; confirmar a solução final e não usar concentração do estoque como concentração da bolsa. Não transpor faixas etárias de um guia para preencher lacunas de outro. Nutrição parenteral e uso como veículo não são indicação de bolus; conferir compatibilidade, volume final, acesso e protocolo local.
+MONITORIZAÇÃO E PRECAUÇÕES
+Reavaliar glicemia e estado neurológico após correção; vigiar sítio de infusão, extravasamento, eletrólitos e balanço hídrico. Considerar amostra crítica se indicada e factível sem atrasar correção urgente. Concentração admissível e via dependem do acesso, da formulação e do protocolo local. Não usar gel/solução oral em paciente incapaz de proteger a via aérea. A ficha não confirma intercambialidade, mistura, estabilidade ou registro brasileiro específico do gel.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+Anvisa, Bulário Eletrônico (rota oficial de conferência regulatória) — https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+Beker, bula profissional, composição e via — https://www.beker.com.br/wp-content/uploads/2024/01/Glicose_Bula_Profissional.pdf
+Beker, bula do paciente, composição e via — https://www.beker.com.br/wp-content/uploads/2024/01/Glicose_Bula_Paciente.pdf
+Samtec, catálogo oficial de apresentações concentradas — https://www.samtec.com.br/catalogo/produto/glicose/
+SBP, documento científico Hipoglicemia neonatal (2022) — https://www.sbp.com.br/fileadmin/user_upload/23452c-DC_Hipoglicemia_neonatal.pdf
+Canadian Paediatric Society, atualização de março de 2025 — https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose
+Harris et al., ensaio Sugar Babies (2013), PMID 24075361 — https://pubmed.ncbi.nlm.nih.gov/24075361/
+Royal Children’s Hospital, diretriz Hypoglycaemia — https://www.rch.org.au/clinicalguide/guideline_index/Hypoglycaemia/
+Perth Children’s Hospital, diretriz Hypoglycaemia (fevereiro de 2026) — https://www.pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Hypoglycaemia
+ISPAD, hipoglicemia em crianças e adolescentes com diabetes (2022) — https://pmc.ncbi.nlm.nih.gov/articles/PMC10107518/
 230
 ```
 
