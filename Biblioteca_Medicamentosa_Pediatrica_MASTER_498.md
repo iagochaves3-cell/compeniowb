@@ -10135,63 +10135,38 @@ FICHA 219 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ```text
 220. Gluconato de Cálcio 10%
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hipocalcemia sintomática
-1 mês-18 anos; neonatos no ramo
-específico
-Gluconato de cálcio EV: esquema selecionado de 0,11 mmol/kg de CÁLCIO ELEMENTAR em 10 min,
-máximo 4,4 mmol. RCH 2026 (1 mês-18 anos): faixa 0,07-0,14 mmol/kg em 10-60 min, mesmo
-máximo de 4,4 mmol; repetir a cada 4-6 h se necessário conforme cálcio ionizado e resposta.
-Produto internacional 0,22 mmol/mL: 0,5 mL/kg, máximo 20 mL para a dose de 0,11 mmol/kg.
-Produto Fresenius 0,2325 mmol/mL: volume aspirado = menor valor entre (0,11 × peso) e 4,4
-mmol, dividido por 0,2325 mmol/mL. [S1] [R1] [S2] [R2]
-Para hipocalcemia em acesso periférico, completar com SF 0,9% para 0,044 mmol/mL: volume final
-= dose (mmol)/0,044; diluente = volume final - volume aspirado. A diluição internacional 10 mL do
-produto 0,22 mmol/mL até 50 mL gera 0,044 mmol/mL; aplicada ao produto Fresenius geraria
-0,0465 mmol/mL e não deve ser repetida. A fonte arredonda o teto para 4,5 mmol/20 mL; aqui
-mantém-se 4,4 mmol, equivalente a 20 mL exatos apenas a 0,22 mmol/mL.
-Hipercalemia com alteração
-eletrocardiográfica
-Crianças/adolescentes
-0,15 mmol/kg de cálcio elementar EV/IO, máximo 6,6 mmol. Produto internacional 0,22 mmol/mL:
-aproximadamente 0,68 mL/kg, máximo 30 mL. Produto Fresenius 0,2325 mmol/mL: aspirar dose
-(mmol)/0,2325. RCH: 2-5 min se instável ou 15-20 min se estável; reavaliar ECG e repetir até 2
-vezes se necessário. Com Fresenius, respeitar também a velocidade máxima de 5 mL/min de
-produto. [S2] [R1] [R2]
-No teto de 6,6 mmol, Fresenius exige 28,387 mL de estoque e pelo menos 5,678 min apenas pelo
-limite da bula. Definir tempo, acesso e diluição pelo protocolo de emergência antes da
-administração; não improvisar injeção periférica concentrada. Cálcio estabiliza o miocárdio, mas
-não reduz o potássio. Neonatos permanecem no ramo específico.
-Hipocalcemia, hipercalemia ou
-toxicidade por magnésio
-Neonatos
-0,15 mmol/kg de cálcio elementar EV/IO; repetir conforme resposta/ionizado. Na circulação
-espontânea, infundir lentamente 10-60 min; situações de parada exigem protocolo de
-ressuscitação. Manutenção neonatal: 0,15 mmol/kg/dose de 4/4-6/6 h, titulada; teto 3 mmol/kg/dia.
-[S3] [R1] [S2] [R2]
-Hipermagnesemia sintomática
-Crianças/adolescentes
-CHEO descreve 60-100 mg/kg de gluconato de cálcio 10% EV, máximo 3 g, em cenário de
-toxicidade por magnésio/ressuscitação; reavaliar antes de repetir. Em paciente com pulso,
-administrar lentamente e monitorar ECG. [S4] [R1] [S2] [R2]
-Massa refere-se ao SAL gluconato, não ao cálcio elementar.
-MONITORIZAÇÃO E PRECAUÇÕES Confirmar potência elementar: a formulação Fresenius declara 0,465 mEq/mL =0,2325 mmol/mL e 9,31
-mg/mL de cálcio total, ampola 10 mL; não equivale à apresentação internacional de 0,22 mmol/mL. Os 98,98 mg/mL de gliconato monoidratado
-equivalem a 95 mg/mL de gliconato, além do sacarato de cálcio excipiente. ECG contínuo, controle de acesso/extravasamento; risco de
-necrose/bradicardia. Não misturar com bicarbonato/fosfato; ceftriaxona+cálcio é especialmente perigosa no RN. Cautela com digoxina. A bula
-Fresenius limita a velocidade a 5 mL/min de produto: tempo nunca inferior ao volume de estoque ÷5; respeitar também os tempos clínicos por
-indicação.
-INDICAÇÕES DO PDF-BASE CORRIGIDO (p. 31)
-Tratamento de urgência da hipocalcemia sintomática, hipercalemia com alteração eletrocardiográfica e hipermagnesemia.
-FONTES DO ESQUEMA • REVISÃO FOCAL EM 14/09/2026
-[S1] NHS Tayside - Hypocalcaemia, revisão 2025 (rightdecisions.scot.nhs.uk)
-[S2] RCH - Hyperkalaemia 2024 (rch.org.au)
-[S3] ANMF - Calcium gluconate (seslhd.health.nsw.gov.au)
-[S4] CHEO - Gluconato de cálcio (outreach.cheo.on.ca)
-[R1] Fresenius Kabi - gliconato de cálcio, bula profissional BU09 (fresenius-kabi.com)
-[R2] RCH - Hypocalcaemia, julho 2026 (rch.org.au)
-FICHA 220 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 14/09/2026
+REFERÊNCIA DOCUMENTAL • sem cálculo ou prescrição automática
+
+APRESENTAÇÕES E UNIDADES
+Prescrever em mmol de cálcio elementar no protocolo que utiliza essa unidade; 1 mmol de Ca²⁺ = 2 mEq. Não confundir mg do sal com mg de cálcio elementar nem substituir cloreto por gluconato no mesmo volume. [ANMF, RCHCa, RCHP]
+Fresenius Kabi, bula BU09/BU08, ampola de 10 mL: 0,465 mEq/mL = 0,2325 mmol/mL de cálcio declarado (9,31 mg/mL de cálcio). A composição distingue gliconato monoidratado, gliconato e sacarato. Isofarma/Halex Istar 97,9 mg/mL é solução para diluição, ampola plástica de 10 mL; 465 mEq/L expressos na bula equivalem a 0,465 mEq/mL. Igualdade de concentração elementar não torna as instruções de preparo e administração intercambiáveis. O produto de referência RCH contém 0,22 mmol/mL. [FVPS, FVP, HVPS, HVP, RCHP]
+
+HIPOCALCEMIA GRAVE • RCH 2026, 1 MÊS A 18 ANOS
+Para o produto da diretriz: 0,07–0,14 mmol/kg, teto 4,4 mmol, em 10–60 min; a repetição em 4–6 h exige reavaliação e dosagem de cálcio antes da nova infusão. A diretriz descreve diluição para 0,11 mmol/mL ou menos nesse produto. Não universalizar uma concentração periférica nem transferir via, diluente ou tempo para outro produto. [RCHCa, RCHP]
+Exemplo de conferência dimensional, não prescrição: 20 mL contêm 4,4 mmol a 0,22 mmol/mL, mas 4,65 mmol a 0,2325 mmol/mL. O valor de 20 mL não é um teto universal. A bula brasileira Fresenius descreve esquemas próprios para crianças, lactentes e recém-nascidos, que não são equivalentes ao esquema RCH. [FVPS, FVP, RCHCa]
+
+HIPERCALEMIA COM ALTERAÇÕES NO ECG • RCH
+O cálcio estabiliza o miocárdio, mas não reduz a calemia. O RCH documenta 0,15 mmol/kg, máximo de 6,6 mmol para gluconato, com tempo e via definidos pela condição clínica. Não reutilizar os 30 mL ou a faixa de tempo da apresentação RCH para uma ampola brasileira. O limite de 5 mL/min da bula Fresenius, nos esquemas onde consta, não é uma meta de administração; na bula, as instruções para hipercalemia e hipermagnesemia estão na seção adulta. Não combinar automaticamente os tempos ou vias do RCH com a bula nacional. [RCHK, FVPS]
+
+NEONATOLOGIA E HIPERMAGNESEMIA • CONTEXTOS ESPECIALIZADOS
+ANMF 2025, exclusivamente neonatal: separa urgência (incluindo hipocalcemia, hipercalemia e toxicidade por magnésio) da manutenção intermitente. O ramo urgente usa 0,15 mmol/kg em seu protocolo; manutenção, frequência, limite diário e vias devem ser consultados na monografia neonatal, sem extrapolar para outras apresentações. A recomendação sobre vidro para uso repetido ou prolongado é do ANMF; não pressupor teor de alumínio de outra marca. Não usar cateter em artéria umbilical. [ANMF, FVPS]
+O CHEO revisado em junho de 2026 situa a faixa de 60–100 mg/kg do sal no ramo de ressuscitação, inclusive por toxicidade por magnésio, e usa apresentações prontas próprias. Não transformar essa faixa em esquema genérico para criança com circulação espontânea, transferi-la para neonatos ou converter seus mg como cálcio elementar. [CHEO]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Uso hospitalar. ECG contínuo e reavaliação do cálcio ionizado, perfusão e local de infusão. O extravasamento pode causar necrose; interromper administração se houver bradicardia importante ou arritmia conforme protocolo. Não administrar simultaneamente com bicarbonato e verificar compatibilidade com fosfatos. A associação de ceftriaxona com cálcio IV tem risco de precipitação, particularmente no recém-nascido; verificar a contraindicação aplicável antes do uso. Não aplicar o ramo RCH de hipercalemia na toxicidade digitálica. [FVPS, RCHCa, RCHK, ANMF]
+
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[FVPS] Bula profissional Fresenius Kabi BU09: https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Gliconato%20de%20C%C3%A1lcio%20-%20Bula%20Profissional%20de%20sa%C3%BAde%20%28259%20KB%29.pdf.coredownload.inline.pdf
+[FVP] Bula do paciente Fresenius Kabi BU08: https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Gliconato%20de%20C%C3%A1lcio%20-%20Bula%20Paciente%20%28263%20KB%29.pdf.coredownload.inline.pdf
+[HVPS] Bula profissional Isofarma/Halex Istar: https://halexistar.com.br/wp-content/uploads/2025/10/2-13171300-1.pdf
+[HVP] Bula do paciente Isofarma/Halex Istar: https://halexistar.com.br/wp-content/uploads/2025/10/1-1111630-1.pdf
+[RCHCa] RCH, hipocalcemia pediátrica: https://www.rch.org.au/clinicalguide/guideline_index/Hypocalcaemia/
+[RCHK] RCH, hipercalemia pediátrica: https://www.rch.org.au/clinicalguide/guideline_index/Hyperkalaemia/
+[RCHP] RCH, guia de injetáveis: https://pig.rch.org.au/pages/calcium-gluconate
+[ANMF] ANMF, uso neonatal, v3.0 de 2025: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Calcium%20Gluconate_ANMFv3.0_20250619.pdf
+[CHEO] CHEO, monografia revisada em junho de 2026: https://outreach.cheo.on.ca/manual/1499
+[ANV] Anvisa, Bulário Eletrônico: https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+FICHA 220 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 232
 ```
 
