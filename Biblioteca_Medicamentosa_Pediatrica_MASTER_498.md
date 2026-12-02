@@ -9873,25 +9873,28 @@ FICHA 213 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 
 ```text
 214. Galsulfase
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
+FICHA DE REFERÊNCIA • TERAPIA DE REPOSIÇÃO ENZIMÁTICA • MPS VI
 INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Mucopolissacaridose
-VI
-Crianças/adolescentes
-1 mg/kg EV uma vez por semana, infundir em pelo menos 4 h. Diluir
-em SF 0,9%: volume de 100 mL para ≤ 20 kg, 250 mL para > 20 kg.
-Usar filtro 0,2 micra, sem agitar. Tratamento contínuo com metas
-funcionais e bioquímicas. [S1]
-Pré-medicar com anti-histamínico, com ou sem antipirético, 30-60
-min antes; ajustar velocidade por tolerância.
-MONITORIZAÇÃO E PRECAUÇÕES Vigiar anafilaxia, obstrução de via aérea, febre e reação
-infusional; interromper diante de reação grave. Não misturar a outras drogas.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 30)
-Tratamento de reposição enzimática na mucopolissacaridose tipo VI (síndrome de Maroteaux-Lamy).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Galsulfase (outreach.cheo.on.ca)
-FICHA 214 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Reposição enzimática de longo prazo para mucopolissacaridose tipo VI confirmada (síndrome de Maroteaux–Lamy, deficiência de arilsulfatase B). Não aplicar a outras mucopolissacaridoses. Confirmar diagnóstico e elegibilidade no serviço especializado. O ensaio principal não incluiu menores de 5 anos; a bula brasileira do paciente informa dados limitados abaixo de 1 ano. A idade de inclusão do ensaio não equivale a contraindicação regulatória.
+APRESENTAÇÃO E VIA
+Naglazyme, BioMarin Brasil. Frasco-ampola de 5 mL com 5 mg (concentração do produto antes da diluição: 1 mg/mL). Concentrado para infusão intravenosa; não é bolsa pronta. Registro 173330001 identificado em documentação regulatória histórica; a vigência da bula profissional brasileira não foi confirmada diretamente no Bulário nesta revisão.
+ESQUEMA DOCUMENTAL • PCDT BRASILEIRO
+A seção 6.5 descreve 1 mg/kg uma vez por semana, por infusão intravenosa, em ambiente hospitalar ou ambulatorial capacitado. Dose de referência do protocolo, sem cálculo ou prescrição automática. Não administrar em bolus. Premedicação e avaliação das condições cardiorrespiratórias cabem à equipe especializada.
+DIVERGÊNCIA DE VOLUME E VELOCIDADE • NÃO USAR COMO PROGRAMAÇÃO DE BOMBA
+O PCDT indica 100 mL para ≤ 20 kg e 250 mL para > 20 kg, mas as taxas citadas de 6 mL/h por 1 h e 80 mL/h por 3 h somam 246 mL. Não aplicar essas taxas ao volume menor nem inferir uma programação para qualquer bolsa. A EMA descreve outra regra de preparo para bolsa nominal de 100 mL em pessoas < 20 kg suscetíveis a sobrecarga; não transportá-la para o PCDT ou para o produto brasileiro. Antes do preparo, a farmácia clínica deve conferir bula profissional vigente, volume efetivo após adicionar o concentrado, protocolo local e parâmetros da bomba. Não há conversão automática para mL/h.
+MONITORIZAÇÃO E PRECAUÇÕES
+Realizar em serviço equipado para reconhecer e tratar reação grave de hipersensibilidade, incluindo anafilaxia. Se reação grave, interromper a infusão e iniciar resposta de emergência conforme protocolo. Avaliar febre ou doença respiratória aguda antes de infundir, risco de sobrecarga e possível comprometimento de via aérea. Não inferir ajuste renal ou hepático pela ausência de dados. Registrar produto/lote e acompanhar resposta funcional e bioquímica.
+EVIDÊNCIA E LIMITES
+Harmatz et al. (2006): ensaio randomizado de 39 participantes, 24 semanas. O PCDT registra diferença de 92 m na caminhada de 12 minutos (IC95% 11–172); o estudo não estabelece benefício sobre mortalidade. Não extrapolar à população neonatal ou a outras doenças.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Ministério da Saúde, PCDT MPS VI (Portaria Conjunta 20/2019) https://www.gov.br/saude/pt-br/assuntos/pcdt/m/mucopolissacaridose-tipo-vi/view
+[S2] PCDT na íntegra, §§ 6.4–6.6 https://www.gov.br/saude/pt-br/assuntos/pcdt/m/mucopolissacaridose-tipo-vi/@@download/file
+[S3] Consulta Anvisa, processo histórico (vigência atual não reconfirmada) https://consultas.anvisa.gov.br/#/medicamentos/25351400371200802/
+[S4] BioMarin Brasil, bula do paciente, cópia documental https://uploads.consultaremedios.com.br/drug_leaflet/Bula-Naglazyme-Paciente-Consulta-Remedios.pdf?1663253886=
+[S5] Conitec, relatório de monitoramento https://www.gov.br/conitec/pt-br/midias/radar/2022/20220714_Relatorio_Monitoramento_03_Galsulfase.pdf
+[S6] Harmatz et al., estudo primário https://pubmed.ncbi.nlm.nih.gov/16647419/
+[S7] EMA, informação europeia, comparação de preparo https://www.ema.europa.eu/pt/documents/product-information/naglazyme-epar-product-information_pt.pdf
+[S8] BioMarin, informação regulatória dos EUA, comparação de segurança https://www.biomarin.com/wp-content/uploads/2024/01/NaglazymePrescribingInformation.pdf
 226
 ```
 
