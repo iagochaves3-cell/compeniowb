@@ -10147,32 +10147,31 @@ FICHA 220 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ## Ficha 221: Gramicidina + Triancinolona + Neomicina — página 233
 
 ```text
-221. Gramicidina + Triancinolona + Neomicina
-+ Nistatina
+221. Gramicidina + Triancinolona + Neomicina + Nistatina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Dermatoses inflamat
-órias/pruriginosas
-com infecção
-bacteriana ou
-fúngica superficial
-secundária
-Pediatria, área limitada
-Aplicar camada fina da associação tópica sobre a área afetada, 2-3
-vezes/dia. Usar a menor quantidade e duração necessárias; reavaliar
-resposta precocemente e interromper se infecção não controlada. A
-bula não define número fixo de dias. [S1]
-Cada g contém triancinolona 1 mg, neomicina base 2,5 mg,
-gramicidina 0,25 mg e nistatina 100.000 U.
-MONITORIZAÇÃO E PRECAUÇÕES Não usar em olhos/ouvidos, lesões virais ou tuberculose
-cutânea, pele extensamente lesada nem sob oclusão. Crianças têm maior risco de supressão adrenal.
-Neomicina: sensibilização, nefro/ototoxicidade se absorção extensa.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 31)
-Dermatoses inflamatórias e pruriginosas cutâneas com infecção bacteriana ou fúngica secundária.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Bula profissional Omcilon-A M - cópia pública (uploads.consultaremedios.com.br)
-FICHA 221 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Consulta documental por produto e contexto, sem cálculo ou prescrição automática.
+
+Omcilon-A M • referência histórica, não oferta atual
+A Anvisa lista o Omcilon-A M da Bristol-Myers Squibb (registro 101800084) entre os medicamentos de referência excluídos, em creme e pomada dermatológicos, em 28/05/2018, por registro cancelado. A bula antiga Rev1013 da pomada é mantida como evidência histórica, não como bula vigente ou indicação de disponibilidade. [S1–S3]
+
+Creme dermatológico EMS • documentação específica
+O extrato da Anvisa de 18/03/2025 identifica o registro 102350651, apresentação 1023506510012, creme dermatológico em bisnaga de 30 g e uso adulto e pediátrico. É um retrato datado do cadastro, não confirmação de comercialização atual. Bula ao paciente aprovada em 26/03/2025: por grama, 1 mg de triancinolona acetonida, 4,167 mg/g de sulfato de neomicina expressos como 2,5 mg/g de neomicina base, 0,25 mg de gramicidina e 100.000 UI de nistatina. A equivalência sal/base é a declarada para esse creme; não é multiplicador universal. As UI de nistatina não se convertem em mg por esta ficha. Confirme apresentação, situação e bula profissional vigente antes de usar; não transfira a composição ou o esquema a outro produto ou à pomada. A bula ao paciente descreve aplicação local 2–3 vezes ao dia para dermatoses inflamatórias e pruriginosas com possibilidade de infecção ou já infectadas. Nessas fontes não se confirmou um limite etário mínimo numérico ou duração pediátrica fixa; o rótulo pediátrico não valida uso neonatal. Registro documental, não é recomendação de primeira linha. [S4–S5]
+
+Eczema e suspeita de infecção secundária • contexto independente
+Exsudato e crostas não comprovam infecção bacteriana. O NICE não recomenda antibiótico tópico ou oral de rotina se o paciente não estiver sistemicamente doente; trata-se o eczema de base e considera-se a extensão, a gravidade e o risco de complicações. O ensaio CREAM avaliou outros antibióticos, não esta associação, em crianças com eczema clinicamente infectado não grave; não demonstra benefício da combinação. Suspeita de eczema herpético ou sinais sistêmicos exigem avaliação rápida, sem aguardar resposta a creme combinado. [S6–S8]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Uso exclusivamente dermatológico para a apresentação descrita. Não utilizar como produto oftálmico ou otológico; perfuração timpânica é contraindicação explícita na bula. Evitar aplicação em pele extensamente lesada, áreas grandes, curativos oclusivos e uso prolongado: há possibilidade de sensibilização local, absorção de neomicina com toxicidade renal/auditiva e supressão adrenal por corticoide, com maior suscetibilidade pediátrica. Hipersensibilidade aos componentes, lesões tuberculosas ou infecção viral são contraindicações da bula. Se houver piora, irritação ou falha, reavaliar o diagnóstico; não prolongar automaticamente. [S2–S4, S6–S8]
+
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Anvisa — Lista B de medicamentos de referência excluídos, p. 9 — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-b-excluidos-06012025.pdf/%40%40download/file#page=9
+[S2] Omcilon-A M — bula profissional histórica Rev1013 — https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Omcilon-AM-Profissional-Consulta-Remedios.pdf
+[S3] Omcilon-A M — bula ao paciente histórica Rev1013 — https://uploads.consultaremedios.com.br/drug_leaflet/Bula-Omcilon-AM-Paciente-Consulta-Remedios.pdf
+[S4] EMS 102350651 — bula ao paciente, aprovada 26/03/2025 — https://bula-anvisa.s3.sa-east-1.amazonaws.com/102350651_paciente.pdf
+[S5] Anvisa — extrato cadastral de 18/03/2025, publicado pela Prefeitura de Mercedes — https://www.mercedes.pr.gov.br/arquivos/licitacoes_anexos/2025/03/PROPOSTA_DE_PRECOS_PREGAO_18_2025__parte_1_.pdf#page=407
+[S6] NICE NG190 — eczema com suspeita de infecção bacteriana secundária — https://www.nice.org.uk/guidance/ng190/chapter/Recommendations
+[S7] CREAM — ensaio randomizado em atenção ambulatorial pediátrica — https://pubmed.ncbi.nlm.nih.gov/28289111/
+[S8] NICE CG57 — eczema atópico em menores de 12 anos — https://www.nice.org.uk/guidance/cg57/chapter/recommendations
 233
 ```
 
