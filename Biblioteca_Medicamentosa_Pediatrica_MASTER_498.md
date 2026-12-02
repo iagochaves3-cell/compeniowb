@@ -9844,43 +9844,25 @@ FICHA 212 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
-Crises focais:
-adjuvante
-≥ 6 anos; adolescência
-6 anos em diante: iniciar 10-15 mg/kg/dia VO em 3 tomadas; titular
-em cerca de 3 dias para 25-35 mg/kg/dia, máximo 50 mg/kg/dia.
-Adolescentes: 300 mg dia 1; 300 mg 12/12 h dia 2; 300 mg 8/8 h dia
-3, titulando a 900-3.600 mg/dia em 3 tomadas. [S1]
-Idade de bula brasileira pode ser ≥ 12 anos; < 12 anos é off-label
-conforme produto.
-Dor neuropática, esp
-asticidade/alteraçõe
-s do tônus e
-irritabilidade
-neurológica
-Neonato-23 meses;
-2-11 anos; ≥ 12 anos
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-VO: neonato-23 meses 5 mg/kg/dose: 1 vez no dia 1; 2 vezes no dia
-2; 3 vezes/dia a partir do dia 3; titular até 10 mg/kg/dose 3
-vezes/dia. 2-11 anos: iniciar 5-10 mg/kg/dose, máximo inicial 300
-mg, com mesma progressão; titular até 20 mg/kg/dose 3 vezes/dia,
-máximo 600 mg/dose. ≥ 12 anos: 300 mg no dia 1 →300 mg 12/12 h
-dia 2 →300 mg 8/8 h dia 3; titular até 3.600 mg/dia. Aumentos a
-cada 3-7 dias ou mais lentamente. [S2]
-Off-label paliativo; reavaliar conforto/função e sedação. Retirada
-gradual, ajuste renal. Não extrapolar máximos maiores à faixa < 2
-anos.
-MONITORIZAÇÃO E PRECAUÇÕES Ajuste obrigatório na insuficiência renal. Monitorar sonolência,
-ataxia e depressão respiratória com opioides. Suspender gradualmente.
+Brasil, cápsula dura Aché (MS 1.0573.0626): 300 mg por cápsula, via oral. As seções de indicação e posologia descrevem uso a partir de 12 anos em crises focais com ou sem evolução tônico-clônica bilateral, em monoterapia ou como adjuvante. O cabeçalho diz “acima de 12 anos”, enquanto as seções específicas dizem “a partir de 12 anos”; a ficha registra as duas redações e não configura uma regra automática no limite. A indicação de dor neuropática dessa bula é para adultos a partir de 18 anos. Sem cálculo ou prescrição automática. [S1, S2, S8]
+O Ministério da Saúde distingue terapia adjuvante de crises focais em pacientes com mais de 3 anos no PCDT de epilepsia (anexo alterado em 05/05/2026). O estudo citado avaliou terapia adicional em crianças de 3 a 12 anos com crises focais refratárias, não monoterapia, tratamento de crises de ausência, dor pediátrica ou uso neonatal. A faixa do PCDT e a população do ensaio não alteram as indicações da bula do produto. [S1, S4, S5]
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+A lista de medicamentos de referência da Anvisa relaciona Neurontin (Viatris, MS 1.8830.0107) em cápsulas de 300 e 400 mg e comprimido revestido de 600 mg. A apresentação estrangeira de 250 mg/5 mL não comprova registro brasileiro. Não converter cápsula ou comprimido em volume, nem reutilizar instruções de manipulação ou divisão de outra formulação. A bula Aché não orienta abertura da cápsula. [S1–S3, S6]
+Pediatria paliativa: o formulário britânico APPM descreve uso especializado para dor neuropática e outros sintomas neurológicos em contextos específicos. Não é indicação pediátrica da bula Aché, nem autoriza aplicar ao neonato ou lactente uma dose de epilepsia, ou usar um esquema comum para dor, irritabilidade e alterações do tônus. Os esquemas históricos foram preservados como fonte do projeto, sem reaproveitamento operacional. [S1, S7]
+MONITORIZAÇÃO E PRECAUÇÕES
+Rever função renal, sonolência, ataxia e alterações de comportamento. Opioides, outros depressores do SNC e doença respiratória podem aumentar o risco de sedação e depressão respiratória. A tabela renal da bula brasileira é de adultos, não uma regra pediátrica. Evitar retirada abrupta de rotina; investigar prontamente sinais de reação de hipersensibilidade grave. [S1, S4, S6]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 30)
-Terapia adjuvante de crises focais (a partir de 12 anos); tratamento de dor neuropática; espasticidade e
-irritabilidade neurológica (off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Gabapentina (aeped.es)
-[S2] APPM 2024 - Gabapentina,pp 93-95 (appm.org.uk)
-FICHA 213 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Fonte histórica: crises focais, dor neuropática e sintomas neurológicos em cuidados especializados. Ver acima a distinção entre indicação de produto, PCDT, estudo e formulário estrangeiro.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Aché: bula profissional BU 06: https://www.ache.com.br/wp-content/uploads/gabapentina_BU_06_VPS_PE-1.pdf
+[S2] Aché: bula do paciente BU 05: https://www.ache.com.br/wp-content/uploads/gabapentina_BU_05_VP_PE-1.pdf
+[S3] Anvisa: Lista A, Neurontin: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf#page=20
+[S4] Ministério da Saúde: PCDT de epilepsia, seção Gabapentina: https://www.gov.br/saude/pt-br/assuntos/pcdt/e/epilepsia/@@download/file
+[S5] Appleton et al.: ensaio adjuvante pediátrico, PMID 10448830: https://pubmed.ncbi.nlm.nih.gov/10448830/
+[S6] FDA/DailyMed: Neurontin, rotulagem dos EUA: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97935fd9-1d4a-43b6-a5d9-de994591187b
+[S7] APPM: formulário de cuidados paliativos, p. 93–95: https://www.appm.org.uk/_webedit/uploaded-files/All%20Files/Formulary/Formulary%202024/APPM%20formulary%206th%20edition%202024%20Final%202023-10-26.pdf#page=95
+[S8] Anvisa: voto 105/2025, quadro comparativo: https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos-1/2025/cd-0436-2025-voto.pdf/@@download/file#page=20
+FICHA 213 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 225
 ```
 
