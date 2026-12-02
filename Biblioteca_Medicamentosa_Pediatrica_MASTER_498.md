@@ -9906,38 +9906,35 @@ FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
 ```text
 215. Ganciclovir
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-CMV congênito
-sintomático
-moderado/grave
-RN, iniciar
-preferencialmente no
-primeiro mês
-Ganciclovir 6 mg/kg/dose EV a cada 12 h por 2-6 semanas se muito
-grave ou VO inviável; depois valganciclovir 16 mg/kg/dose VO de
-12/12 h para completar 6 meses de tratamento antiviral total. [S1]
-CPS atualizada 2025/reafirmada 2026; reavaliar dose pelo
-crescimento.
-Infecção grave por
-CMV em
-imunossuprimidos
-Crianças/adolescentes
-5 mg/kg/dose EV a cada 12 h por 14-21 dias de indução.
-Manutenção, quando indicada: 5 mg/kg EV uma vez/dia, 7
-dias/semana, OU 6 mg/kg uma vez/dia, 5 dias/semana. Duração da
-manutenção conforme órgão, imunidade e virologia. [S2]
-Infundir em 1 h; nunca bolus. Ajuste renal obrigatório.
-MONITORIZAÇÃO E PRECAUÇÕES Hemograma/plaquetas, creatinina e transaminases;
-mielossupressão e toxicidade reprodutiva. Dose neonatal antiga de 7,5 mg/kg/12 h do CHEO não foi
-adotada: priorizada CPS atual. Preparo citotóxico pela farmácia.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 30)
-Tratamento da infecção grave por citomegalovírus (CMV) em imunossuprimidos e citomegalovirose
-congênita sintomática (off-label IV pediátrico).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Canadian Paediatric Society - Congenital CMV (cps.ca)
-[S2] CHEO - Ganciclovir (outreach.cheo.on.ca)
-FICHA 215 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+REFERÊNCIA HOSPITALAR, sem cálculo ou prescrição automática. A indicação neonatal ou em imunossupressão não autoriza usar qualquer apresentação com o mesmo princípio ativo. Não usar ganciclovir EV e valganciclovir VO como equivalentes em mg.
+
+CMV CONGÊNITO SINTOMÁTICO — RECÉM-NASCIDOS.
+SBP nº 79 (24/11/2026, p. 5): avaliação especializada para acometimento do SNC, ocular ou doença relevante de órgão, como pneumonite/hepatite, e viremia grave no contexto clínico. Entre os esquemas descritos: ganciclovir 6 mg/kg por dose EV a cada 12 h por 6 semanas OU valganciclovir 16 mg/kg por dose VO a cada 12 h por 6 meses. São referências distintas, não dois tratamentos simultâneos. O Ministério da Saúde, no guia neonatal histórico, descreve 8–12 mg/kg/DIA EV divididos a cada 12 h por seis semanas para RN selecionados com menos de um mês ao diagnóstico. Não fazer média ou misturar protocolos. [S1, S11]
+A CPS (atualizada em 2025, reafirmada em 2026) recomenda início precoce na doença moderada a grave e admite, nos RN muito doentes, fase EV de 2–6 semanas com transição para valganciclovir VO para completar o curso total de 6 meses; reavaliar função renal e peso ao longo do curso. O esquema de transição não é automático. Não indicar tratamento por PCR positivo isolado, nem extrapolar para pós-natal grave em prematuros ou para perda auditiva isolada sem avaliação especializada. [S1, S4]
+No ensaio de ganciclovir EV neonatal com acometimento do SNC, achado auditivo favorável na população estudada coexistiu com neutropenia grau 3/4 em 29/46 tratados e 9/43 controles. No ensaio de valganciclovir VO, seis meses não melhoraram o desfecho primário de audição da melhor orelha aos seis meses versus seis semanas; houve benefício modesto em alguns desfechos secundários tardios. [S5, S6]
+
+DOENÇA ADQUIRIDA POR CMV E TRANSPLANTE.
+Retinite e outras formas de doença adquirida por CMV em crianças com HIV: a diretriz NIH situa ganciclovir EV como tratamento inicial em conjunto com antirretrovirais, com oftalmologia na retinite; eventual transição, manutenção e duração dependem de órgão, resposta e reconstituição imune. Não aplicar automaticamente a qualquer imunossuprimido. Após transplante, distinguir profilaxia, terapia preemptiva e tratamento de doença estabelecida; a incorporação no SUS (Portaria SECTICS/MS 12/2025) remete a protocolo do Ministério, não estabelece uma posologia pediátrica universal. [S7, S8]
+O CHEO separa manual neonatal e pediátrico geral. A anotação anterior de 7,5 mg/kg por dose a cada 12 h não representa o atual manual neonatal do CHEO, que lista 10–12 mg/kg/DIA em duas doses. Valores de indução ou manutenção das referências de outros contextos não substituem a avaliação do serviço. [S9, S10]
+
+APRESENTAÇÃO, VIA E SEGURANÇA.
+Cymevir, Halex Istar, registro informado nas bulas 1.0311.0100: solução EV pronta, de uso adulto no rótulo, em bolsas de 100, 250 e 500 mL; cada mL contém 1,092 mg de ganciclovir sódico, equivalente a 1 mg de ganciclovir base. Volume nominal da bolsa não é dose. A bula profissional do fabricante traz aprovação de 22/09/2025; a bula pública do paciente foi localizada em espelho do fabricante e o acesso direto à Anvisa não confirmou versão vigente e status registral. Não confundir bolsa pronta com pó liofilizado de 500 mg ou com valganciclovir oral. O manual estrangeiro de frasco-ampola não valida marca nacional nem autoriza reconstituição de bolsa pronta. [S2, S3, S10]
+MONITORIZAÇÃO E PRECAUÇÕES
+Infusão intermitente EV lenta conforme produto e serviço, nunca em bolus; preparo, manuseio e descarte conforme política para fármacos perigosos. Monitorar hemograma com diferencial e plaquetas, função renal e transaminases no contexto neonatal; manter seguimento auditivo, visual e do desenvolvimento quando indicado. Citopenias, toxicidade renal e interações com mielossupressores ou nefrotóxicos exigem reavaliação. Não importar tabela adulta de função renal para RN ou crianças. Não há nesta ficha diluição liberada, velocidade, teto pediátrico universal ou escolha automática do produto. [S1, S2, S4, S7, S9, S10]
+
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Sociedade Brasileira de Pediatria — Diretriz nº 79, pp. 4–6: https://www.sbp.com.br/wp-content/uploads/2026/11/25448d-Diretriz-Citomegalovirus-CMV-na-Neonatologia.pdf
+[S2] Halex Istar — Cymevir, bula profissional: https://halexistar.com.br/wp-content/uploads/2026/09/2-4123198.pdf
+[S3] Halex Istar — Cymevir, bula do paciente: https://www.halexistar.com.br/static/arquivos/downloads/1-181613414.pdf
+[S4] Canadian Paediatric Society — CMV congênito, Tabela 4 e adendo: https://cps.ca/en/documents/position/update-on-congenital-cytomegalovirus-infection-prenatal-prevention-newborn-diagnosis-and-management
+[S5] Kimberlin et al. 2003 — ensaio com ganciclovir EV: https://pubmed.ncbi.nlm.nih.gov/12915819/
+[S6] Kimberlin et al. 2015 — ensaio com valganciclovir VO: https://pubmed.ncbi.nlm.nih.gov/25738669/
+[S7] NIH — infecção oportunista por CMV em crianças com HIV: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-pediatric-opportunistic-infections/cytomegalovirus
+[S8] Ministério da Saúde — Portaria SECTICS/MS nº 12/2025: https://www.gov.br/conitec/pt-br/midias/relatorios/portaria/2025/portaria-sectics-ms-no-12-de-18-de-fevereiro-de-2025
+[S9] CHEO — manual neonatal: https://outreach.cheo.on.ca/manual/1348
+[S10] CHEO — manual pediátrico geral: https://outreach.cheo.on.ca/manual/1588
+[S11] Ministério da Saúde — Atenção à Saúde do Recém-Nascido, tabela 12: https://bvsms.saude.gov.br/bvs/publicacoes/atencao_saude_recem_nascido_profissionais_v2.pdf#page=133
+FICHA 215 / 498 • REVISÃO DOCUMENTAL • 02/12/2026
 227
 ```
 
