@@ -10378,62 +10378,41 @@ FICHA 227 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 
 ```text
 228. Hidrocortisona
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Crise adrenal
-Pediatria
-Hidrocortisona 50-100 mg/m² EV/IM de ataque, máximo 100 mg;
-seguir 50-100 mg/m²/DIA divididos de 6/6 h. Alternativa inicial por
-peso 2-3 mg/kg, máximo 100 mg. Reduzir para dose de estresse/VO
-ao estabilizar. Não confundir mg/m²/dia com mg/m²/dose. [S1]
-Reposição fisiológica
-Pediatria
-8-10 mg/m²/DIA VO divididos em 3 tomadas, maior pela manhã; HAC
-10-15 mg/m²/dia em 3 tomadas, podendo exigir ajuste
-especializado. Tratamento contínuo; estresse leve/moderado
-geralmente 2-3 vezes a dose habitual temporariamente. [S2]
-Choque refratário a
-fluidos/vasoativos,
-insuficiência adrenal
-suspeita
-Crianças, UTI
-Ataque 2 mg/kg EV, máximo 100 mg; CHEO: depois 1 mg/kg/dose de
-6/6 h, máximo 50 mg/dose. Alternativa por superfície 50-100
-mg/m²/dia, máximo 200 mg/dia, fracionada ou contínua. Manter até
-resolução hemodinâmica e reduzir conforme exposição. [S1, S3]
-Exacerbação grave
-de asma quando VO
-inviável
-≥ 2 anos
-4 mg/kg/dose EV a cada 6 h, máximo 100 mg/dose; mudar para
-corticoide VO assim que tolerado e completar curso sistêmico curto,
-em geral 3-5 dias se transição a prednisona/prednisolona; cursos de
-1-2 dias correspondem a dexametasona, não à hidrocortisona
-isolada. [S4, S6]
-Não associar simultaneamente doses plenas equivalentes de outro
-corticoide.
-Dermatites/eczema -
-tratamento tópico
-Pediatria
-Hidrocortisona 1% creme/pomada: camada fina 2 vezes/dia até
-resolver inflamação; suspender ou reduzir após controle e manter
-emoliente. Reavaliar uso persistente, sobretudo face/dobras. [S5]
-Dose tópica é por área, não mg/kg.
-MONITORIZAÇÃO E PRECAUÇÕES Na crise, corrigir hipoglicemia/volemia e monitorar Na/K. Doses
-referem-se à hidrocortisona equivalente da bula, não à massa do sal. Uso sistêmico prolongado
-requer desmame; monitorar infecção, glicemia, PA, crescimento e eixo adrenal.
+ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA • REVISÃO 02/12/2026
+DOCUMENTAL • sem cálculo ou prescrição automática
+
+APRESENTAÇÕES E CONFERÊNCIA FARMACÊUTICA
+Gliocort (Fresenius Kabi; registro declarado nas bulas: 1.0041.0187): pó liofilizado de succinato sódico para uso IM ou IV. A potência declarada de 100 ou 500 mg por frasco corresponde à hidrocortisona base, não à massa do sal (133,672 ou 668,360 mg, respectivamente). Não extrapolar a outros produtos.
+Conforme §8 da bula profissional, após adicionar água para injetáveis, separar volume adicionado de volume total reconstituído: frasco de 100 mg, 2 mL adicionados e volume final de 2,08 mL (aprox. 48,08 mg de base/mL); frasco de 500 mg, 4 mL adicionados e volume final de 4,40 mL (aprox. 113,64 mg de base/mL). São valores documentais de reconstituição, não concentração da bolsa, volume retirável garantido nem prescrição de infusão. Não usar 50 ou 125 mg/mL por simples divisão pelo volume adicionado. Conferir rótulo, produto e protocolo da farmácia antes de converter uma dose em alíquota.
+Infusão IV: a VPS distingue as duas apresentações; a VP traz uma descrição geral que não substitui a instrução por produto da VPS. Não adotar volumes de bolsa como padrão pediátrico/neonatal; concentração final, alíquota, diluente, volume, via e tempo exigem conferência para o cenário.
+Acetato de hidrocortisona dermatológico não é substituto de succinato injetável. Para formulações orais, conferir apresentação e disponibilidade local; a forma/registro de outro país não valida oferta brasileira.
+
+CRISE ADRENAL, DOENÇA INTERCORRENTE E PERIOPERATÓRIO
+Em criança com insuficiência adrenal conhecida ou suspeita e crise, priorizar o manejo emergencial com a equipe presencial. A BSPED separa o esquema inicial IM/IV, as doses subsequentes, a cobertura de estresse oral e as estratégias perioperatórias; em neonatos há critérios próprios. Consultar os quadros originais e o plano individual. Reposição fisiológica ambulatorial e hiperplasia adrenal congênita exigem esquema especializado; não trocar mg/m²/dose por mg/m²/dia ou combinar tabelas como se fossem equivalentes.
+
+CHOQUE SÉPTICO PEDIÁTRICO
+A SSC 2026 sugere não empregar hidrocortisona IV se a estabilidade hemodinâmica for obtida com fluidos e vasoativos. Na instabilidade persistente apesar de ressuscitação adequada, a diretriz não emite recomendação a favor ou contra por insuficiência de evidência. Insuficiência adrenal suspeita ou documentada é um cenário separado para dose de estresse. Não aplicar uma dose universal de hidrocortisona a todo choque refratário.
+
+ASMA AGUDA E DERMATITE ATÓPICA
+Asma: a CPS favorece corticoide sistêmico por via oral quando factível nas exacerbações moderadas a graves e considera via IV em casos graves com vômitos, falha inicial ou insuficiência respiratória iminente. A tabela da CPS para IV usa metilprednisolona e não valida uma dose IV de hidrocortisona. Confirmar o protocolo local e não somar doses plenas de corticoides por padrão.
+Eczema: o RCH cita hidrocortisona tópica 1% como corticoide de baixa potência para crises leves a moderadas em áreas sensíveis, com emoliente e ajuste por região/extensão. Confirmar formulação e indicação do produto local; não calcular a aplicação em mg/kg.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Na crise adrenal, avaliar glicemia, volemia/perfusão e eletrólitos. Em uso sistêmico, considerar glicemia, pressão arterial, retenção hidrossalina, potássio, infecção e supressão adrenal conforme contexto e duração; em tratamento prolongado, planejar suspensão com a equipe responsável. Não usar a ficha para definir terapia neonatal, estabilidade, compatibilidade ou volume de infusão sem a verificação específica.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 32)
-Crise adrenal aguda, reposição na insuficiência adrenal crônica, choque refratário, asma grave, dermatite
-atópica leve (tópica).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Hidrocortisona (aeped.es)
-[S2] SmPC - Hydrocortisone oral solution (medicines.org.uk)
-[S3] CHEO - Hidrocortisona (outreach.cheo.on.ca)
-[S4] NHS NECTAR - Severe asthma, versão 2023 (newcastle-hospitals.nhs.uk)
-[S5] RCH - Eczema 2024 (rch.org.au)
-[S6] CPS - Manejo da exacerbação aguda de asma (cps.ca)
-FICHA 228 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Crise adrenal aguda, reposição na insuficiência adrenal crônica, choque refratário, asma grave, dermatite atópica leve (tópica). Não são indicações regulatórias intercambiáveis.
+
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Anvisa — acesso oficial ao Bulário: https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/bulas-e-rotulos/como-acessar-o-bulario-eletronico
+[S2] Fresenius Kabi — Gliocort VPS BU08, §8, atualização conforme bula padrão aprovada em 05/12/2025: https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Gliocort%20-%20Bula%20Profissional%20da%20Sa%C3%BAde.pdf.coredownload.inline.pdf
+[S3] Fresenius Kabi — Gliocort VP BU07: https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Gliocort%20-%20Bula%20Paciente.pdf.coredownload.inline.pdf
+[S4] BSPED — insuficiência adrenal pediátrica, 2023: https://www.bsped.org.uk/clinical-resources/bsped-adrenal-insufficiency-consensus-guidelines/
+[S5] SSC — sepse e choque séptico pediátrico, 2026: https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in
+[S6] CPS — exacerbação aguda de asma pediátrica, 2021: https://cps.ca/en/documents//position//managing-an-acute-asthma-exacerbation/
+[S7] RCH — eczema, 2024: https://www.rch.org.au/clinicalguide/guideline_index/Eczema/
+[S8] Ministério da Saúde — nota técnica sobre acetato de hidrocortisona: https://www.gov.br/saude/pt-br/composicao/conjur/demandas-judiciais/notas-tecnicas/notas-tecnicas-medicamentos/a/acetato-de-hidrocortisona.pdf/view
+FICHA 228 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 240
 ```
 
