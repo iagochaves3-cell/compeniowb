@@ -10316,46 +10316,27 @@ FICHA 225 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 
 ```text
 226. Hidralazina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Emergência
-hipertensiva e
-hipertensão
-refratária quando VO
-inviável
-Crianças/adolescentes
-0,1-0,2 mg/kg/dose EV a cada 4-6 h, máximo 20 mg/dose. Diluir em
-SF 0,9% para 1 mg/mL; administrar em 3-5 min ou infusão em 15
-min. Titulação hospitalar pode atingir 1,7-3,5 mg/kg/dia divididos em
-4-6 doses. Usar enquanto houver necessidade parenteral e migrar a
-manutenção após estabilização. AEP descreve lactentes 0,1-0,5
-mg/kg/dose EV/IM a cada 6-8 h; respeitar máximo 20 mg/dose e
-resposta. Limite de velocidade EV 0,2 mg/kg/min; transição VO usual
-em 24-48 h. [S1, S2]
-Não reduzir abruptamente PA; reavaliar antes de repetir, pois efeito
-pode ser prolongado.
-Hipertensão arterial
-crônica refratária
-Lactentes/crianças -
-uso off-label
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-VO: iniciar 0,75-1 mg/kg/DIA em 2-4 tomadas, máximo inicial 25
-mg/dose; titular em 3-4 semanas. Tetos: lactentes 5 mg/kg/dia;
-crianças 7,5 mg/kg/dia, sem exceder 200 mg/dia. Tratamento
-contínuo com reavaliação; geralmente associado a
-diurético/betabloqueador. [S2]
-Insuficiência renal/hepática exige intervalo maior ou dose menor.
-MONITORIZAÇÃO E PRECAUÇÕES PA/FC contínuas; risco de hipotensão e taquicardia reflexa.
-Evitar SG 5% no preparo. Na disfunção renal, ampliar intervalo; tratamento prolongado pode causar
-síndrome lúpus-like.
+APRESENTAÇÕES E LIMITES REGULATÓRIOS NO BRASIL
+Apresolina (União Química): comprimidos revestidos de 25 e 50 mg, via oral, uso adulto na bula. Nepresol (Cristália): solução injetável de 20 mg/mL em ampola de 1 mL, uso adulto; vias IM, IV e infusão IV. A bula do Nepresol não recomenda uso pediátrico (segurança e eficácia não estabelecidas). A solução contém propilenoglicol: a bula alerta para toxicidade em menores de 5 anos, sobretudo com outros substratos da álcool desidrogenase, e risco grave no neonato. Não equivale ao pó australiano nem à formulação norte-americana estudada.
+HIPERTENSÃO AGUDA GRAVE — REFERÊNCIAS PEDIÁTRICAS, OFF-LABEL NO BRASIL
+A AAP (Tabela 19) cita 0,1–0,2 mg/kg/dose, com titulação até 0,4 mg/kg/dose, IV ou IM. O CHEO cita 0,1–0,2 mg/kg/dose IV/IM a cada 4–6 h (máximo de 20 mg/dose na sua tabela); essa ficha remete neonatos a protocolo próprio. A AEP traz faixas específicas para lactentes e crianças/adolescentes na sua monografia; não combinar limites entre as fontes. Na emergência com lesão de órgão-alvo, definir o alvo e ritmo de redução da PA com equipe especializada e monitorização; não repetir automaticamente. Há risco de hipotensão imprevisível e taquicardia reflexa.
+HIPERTENSÃO CRÔNICA GRAVE — REFERÊNCIA ORAL, OFF-LABEL NO BRASIL
+A AEP cita início com 0,75–1 mg/kg/dia em 2–4 administrações (máximo inicial 25 mg/dose), titulação gradual em 3–4 semanas; tetos próprios de 5 mg/kg/dia em lactentes e 7,5 mg/kg/dia em crianças, sem exceder 200 mg/dia. Não equiparar a uma dose por tomada nem a primeira linha. Monitorar PA, FC, retenção hídrica e tolerância; em uso prolongado, considerar hemograma e vigilância de sinais de lúpus induzido e vasculite conforme bula e contexto. Disfunção renal/hepática exige individualização. Não supor fracionabilidade ou concentração de suspensão.
+NEONATOLOGIA E PREPARO — NÃO INTERCAMBIÁVEIS
+A ANMF 2026 é exclusiva de recém-nascidos e diferencia VO, IV intermitente e IV contínua; seus produtos e preparos não devem ser transpostos ao Nepresol. Na bula Cristália, 20 mg em volume final de 10 mL resultam em 2 mg/mL (SF 0,9% ou água para injetáveis); em volume final de 50 mL, 0,4 mg/mL (SF 0,9%). Isso descreve preparo da bula adulta, não indicação pediátrica. O CHEO descreve concentração usual de 1 mg/mL em protocolo hospitalar próprio; conferir monografia, velocidade, excipientes e protocolo da farmácia, sem tratar as concentrações como opções equivalentes. Não usar soluções de glicose para o preparo do Nepresol. Não usar estas referências para extrapolar dose ou liberar vazão.
+MONITORIZAÇÃO E PRECAUÇÕES
+Ficha documental, sem cálculo ou prescrição automática. Não há conversão automática entre vias, ajuste renal calculado ou protocolo neonatal vinculado ao produto brasileiro.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 31)
-Tratamento de emergências hipertensivas graves e hipertensão arterial refratária.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Hidralazina (outreach.cheo.on.ca)
-[S2] AEP - Hidralazina, novembro 2022 (aeped.es)
-FICHA 226 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Emergências hipertensivas graves e hipertensão arterial refratária; registro histórico, não autorização pediátrica da bula brasileira.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+Cristália (Nepresol), bula profissional: https://www.cristalia.com.br/produto/135/bula-profissional
+Cristália (Nepresol), bula do paciente: https://www.cristalia.com.br/produto/135/bula-paciente
+União Química (Apresolina), bula profissional: https://www.uniaoquimica.com.br/wp-content/uploads/2025/11/apresolina_profissional_bula_1762255428844.pdf
+União Química (Apresolina), bula do paciente: https://www.uniaoquimica.com.br/wp-content/uploads/2025/11/apresolina_paciente_bula_1762255468563.pdf
+AAP, Tabela 19: https://publications.aap.org/pediatrics/article/140/3/e20171904/38358/Clinical-Practice-Guideline-for-Screening-and
+CHEO, manual parenteral: https://outreach.cheo.on.ca/manual/1603
+AEP, Pediamécum: https://www.aeped.es/pediamecum/generatepdf/api?n=83989
+ANMF, recém-nascidos (2026): https://www.anmfonline.org/wp-content/uploads/2026/03/Hydralazine_ANMFv2.0_20260319.pdf
 238
 ```
 
