@@ -10260,29 +10260,19 @@ FICHA 223 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ```text
 224. Hedera Helix
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Tosse produtiva com
-necessidade de
-facilitar
-expectoração
-≥ 2 anos, extrato
-específico de Hedera
-helix
-Extrato seco 7 mg/mL: 2-7 anos, 17,5 mg VO 3 vezes/dia (2,5
-mL/dose); > 7 anos, 35 mg 3 vezes/dia (5 mL/dose). Usar por pelo
-menos 1 semana; manter 2-3 dias após cessarem sintomas. [S1]
-Doses são do extrato padronizado da bula Abrilar; outros extratos
-não são automaticamente equivalentes.
-MONITORIZAÇÃO E PRECAUÇÕES Contraindicado < 2 anos. Reavaliar dispneia, febre, escarro
-purulento ou persistência. Pode causar alergia, náuseas/diarreia; contém sorbitol, evitar intolerância
-hereditária à frutose.
+Abrilar (Farmoquímica), solução oral 7 mg/mL de extrato seco das folhas, frascos de 100 ou 200 mL com copo-medida; formulações padrão e menta descritas na bula. Registro 1.0390.0141 na bula. Os 7 mg/mL correspondem ao extrato, não ao marcador hederacosídeo C (0,95 mg/mL ± 20%). Não converter por peso ou presumir equivalência com outro extrato, produto, concentração ou sachê. [S1–S2]
+Indicação de bula: alívio sintomático em afecções broncopulmonares inflamatórias agudas ou crônicas com aumento das secreções e/ou broncoespasmo associado. Não usar como substituto de tratamento de resgate para broncoespasmo agudo. A indicação europeia tem escopo próprio: expectorante em tosse produtiva para preparações definidas. [S1–S2,S4]
+Referência documental do Abrilar 7 mg/mL: faixa de 2 a 7 anos descrita na seção de posologia, 2,5 mL VO por tomada, três vezes/dia (17,5 mg de extrato por tomada); acima de 7 anos, 5 mL VO por tomada, três vezes/dia (35 mg de extrato por tomada). A capa diz “acima de 2 anos”, e a contraindicação se refere a menores de 2 anos; conferir a idade limítrofe e a apresentação, sem automatizar. A bula profissional descreve mínimo de uma semana em inflamações respiratórias menores e manutenção por dois a três dias após redução dos sintomas, não necessariamente após o desaparecimento completo. Não usar o limite de bula como alvo de ajuste. Sem cálculo ou prescrição automática. [S1–S3]
+MONITORIZAÇÃO E PRECAUÇÕES
+Contraindicado em menores de 2 anos pelo risco de agravamento respiratório e em hipersensibilidade aos componentes. Considerar a presença de sorbitol na avaliação de intolerância à frutose; a EMA destaca a intolerância hereditária à frutose para produtos que contêm sorbitol. Pode ocorrer efeito laxante; a monografia europeia relata também reações alérgicas e sintomas gastrointestinais. Reavaliar se houver dispneia, febre, expectoração purulenta ou com sangue, sintomas persistentes ou piora. A EMA recomenda avaliação antes de tratar tosse persistente ou recorrente entre 2 e 4 anos; sua recomendação de reavaliar a persistência após uma semana não estende a posologia brasileira. [S1–S4]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 31)
-Expectorante e secretolítico vegetal para tosse produtiva em afecções broncopulmonares (a partir de 2
-anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] FQM - Abrilar, bula profissional (fitoterapiabrasil.com.br)
-FICHA 224 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Expectorante e secretolítico vegetal para tosse produtiva em afecções broncopulmonares. Aplicabilidade e formulação devem ser verificadas na bula específica.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] FQM, Abrilar, bula do paciente AR110825, 14/10/2025: https://fqmgrupo.com.br/fqmfarma/userfiles/products/17915659216ac9206102e82.pdf
+[S2] Farmoquímica, Abrilar, bula profissional AR110825, 14/10/2025, cópia do PDF da bula: https://dadosmedicamentos.com.br/bulas-pdf/103900141/profissional
+[S3] Anvisa, orientação sobre Hedera helix em menores de dois anos, v2, 30/09/2023: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/fitoterapicos-dinamizados-e-especificos/informes/fitoterapicos/orientacao-sobre-produtos-a-base-de-hedera-helix.pdf
+[S4] EMA/HMPC/325716/2017, revisão 2, seções 4.1–4.8: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hedera-helix-l-folium-revision-2_en.pdf
+FICHA 224 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 236
 ```
 
