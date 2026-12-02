@@ -9745,12 +9745,12 @@ ETILENOGLICOL E TERAPIAS EXTRACORPÓREAS — CONTEXTOS DISTINTOS
 A indicação na bula americana abrange também etilenoglicol. O documento SUS citado é específico para metanol. Dados pediátricos limitados na NT; segurança e eficácia pediátricas não estabelecidas na bula americana. Não extrapolar automaticamente a neonatos. Hemodiálise intermitente e terapias contínuas são modalidades distintas: não reutilizar automaticamente o intervalo ou um esquema contínuo entre elas. A ficha histórica não habilita fórmula de BIC. [S1, S3, S4, S5]
 
 MONITORIZAÇÃO E PRECAUÇÕES
-Suspeita de intoxicação grave: atendimento hospitalar imediato e contato com CIATox; não aguardar calculadora. Considerar evolução clínica e laboratorial, equilíbrio ácido-base, função renal, eletrólitos, intervalo desde a exposição e concentração do tóxico quando disponível. A NT §2.5 usa <20 mg/L em um critério de suspensão; a bula americana usa <20 mg/dL em seu contexto. Não são equivalentes (20 mg/dL = 200 mg/L). O EXTRIP cita 200 mg/L com melhora clínica para término da terapia extracorpórea no metanol, não como critério universal de suspensão do antídoto. Não escolher um limiar automaticamente: seguir protocolo assistencial validado e discutir com a toxicologia. [S1, S3, S4, S5]
+Suspeita de intoxicação grave: atendimento hospitalar imediato e contato com CIATox; não aguardar calculadora. Considerar evolução clínica e laboratorial, equilíbrio ácido-base, função renal, eletrólitos, intervalo desde a exposição e concentração do tóxico quando disponível. Em documentos do Ministério da Saúde, há divergência não resolvida: a NT 127/2025 §2.5, p. 3, imprime 20 mg/L em um critério de suspensão associado à resolução da acidose e dos sinais de toxicidade; a seção geral de suspensão do fluxograma SAES imprime 20 mg/dL para o critério análogo; o bloco específico sobre fomepizol do mesmo fluxograma menciona 25 mg/dL para álcoois tóxicos. São valores documentais, não uma faixa terapêutica nem critérios intercambiáveis. A bula americana cita 20 mg/dL no seu próprio contexto. Na comparação de unidades, 20 mg/dL = 200 mg/L e 25 mg/dL = 250 mg/L. O EXTRIP usa 200 mg/L com melhora clínica no contexto de término da terapia extracorpórea no metanol, não como critério universal de suspensão do antídoto. Não adotar um limiar a partir desta ficha: conciliar com a toxicologia e o protocolo assistencial vigente. Para a rede de Belo Horizonte, a Nota SMSA-BH 01/2025 descreve a discussão do caso da UPA com o CIATox. [S1, S3, S4, S5, S8, S9]
 
 INDICAÇÕES DO PDF-BASE (registro documental, p. 30)
 Intoxicações agudas por metanol ou etilenoglicol; manter separação de toxicante, jurisdição e modalidade de tratamento. A fonte histórica permanece preservada, sem cálculo no catálogo.
 
-FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
 [S1] MS NT 127/2025 §§2.3–2.8 — https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-no-127-2025-cgurg-dahu-saes-ms.pdf/view
 [S2] Anvisa Voto 282/2025 — https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos/2025/rop-16.2025/2-6.pdf
 [S3] American Regent DailyMed NDC 0517-0710-01 — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82dc2920-af7f-4e43-9f6d-8877a71884cd
@@ -9758,7 +9758,9 @@ FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
 [S5] EXTRIP etilenoglicol — https://pubmed.ncbi.nlm.nih.gov/36765419/
 [S6] Anvisa Voto 188/2025 — https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos-1/2025/cd-1148-2025-voto.pdf
 [S7] Anvisa consulta de registro — https://www.gov.br/anvisa/pt-br/sistemas/consulta-a-registro-de-medicamentos/
-FICHA 209 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
+[S8] SAES/MS — Fluxograma assistencial de intoxicação por metanol, seções de suspensão e fomepizol — https://www.gov.br/saude/pt-br/composicao/saes/publicacoes/fluxograma-metanol.pdf/view
+[S9] SMSA-BH — Nota Técnica 01/2025, p. 4, fluxo municipal — https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/saude/2025/09-10-2025-smsa-nt-metanol-01-25.pdf#page=4
+FICHA 209 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 221
 ```
 
