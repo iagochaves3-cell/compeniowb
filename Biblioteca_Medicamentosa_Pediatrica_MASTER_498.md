@@ -10463,29 +10463,37 @@ FICHA 229 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ```text
 230. Hidróxido de Alumínio
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Pirose e hiperacidez
-- indicação adulta no
-original
-Adultos; sem
-extrapolação pediátrica
-automática
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Fonte CONITEC descreve suspensão 60 mg/mL: 300-600 mg VO por
-dose,4 vezes/dia, antes das refeições e ao deitar. Este é esquema de
-referência da indicação adulta, não dose pediátrica. [S1]
-Para criança, não foi validado regime antiácido seguro nesta fonte;
-priorizar diagnóstico/tratamento etiológico.
-MONITORIZAÇÃO E PRECAUÇÕES Evitar em insuficiência renal por acúmulo de alumínio.
-Constipação, hipofosfatemia e interações por redução de absorção. Uso > 2 semanas aumenta risco e
-requer reavaliação; não tratar sintomas persistentes indefinidamente.
+
+PIROSE E HIPERACIDEZ • REFERÊNCIA ADULTA (DOCUMENTAL)
+A Conitec avaliou a suspensão oral simples de 60 mg/mL; a Portaria SECTICS/MS nº 43/2023 incorporou essa concentração ao SUS. O documento compara com a concentração histórica de 61,5 mg/mL e considera as apresentações equivalentes no contexto da incorporação. Isso não torna iguais os valores nominais no rótulo, nem confirma registro ativo de uma marca. [S1–S2]
+Na suspensão simples de 60 mg/mL, o volume documental de 5 a 10 mL corresponde a 300 a 600 mg de hidróxido de alumínio. Anvisa e o rótulo Airela descrevem quatro tomadas ao dia para essa apresentação. A referência adulta já constante na ficha é mantida para consulta; não serve para derivar dose pediátrica e não constitui teto pediátrico. [S3, S6]
+Vitamedic informa suspensão oral simples a 6%, frasco de 240 mL. A EMS lista apresentação de 61,5 mg e frasco de 240 mL; não se confirmou o par vigente de bulas por produto e o status sanitário individual na consulta direta ao Bulário. Não usar a página comercial para confirmar equivalência de marca, via, dose ou situação regulatória. [S1, S4–S5]
+Não transferir para o produto simples limites ou faixas etárias de combinações com magnésio, com ou sem simeticona; essas combinações têm composição e rotulagem próprias. [S3]
+
+REFLUXO GASTROESOFÁGICO • PEDIATRIA
+NASPGHAN/ESPGHAN não recomenda antiácidos ou alginatos como tratamento crônico da DRGE em lactentes e crianças. Para antiácidos contendo alumínio, a diretriz orienta não usar em lactentes nem em crianças com disfunção renal. Não foi estabelecido nesta revisão um esquema pediátrico para a suspensão simples. [S7]
+
+HIPERFOSFATEMIA • DOENÇA RENAL CRÔNICA
+A KDIGO 2017, item 4.1.7, recomenda evitar o uso prolongado de quelantes de fósforo contendo alumínio na DRC G3a a G5D, para prevenir intoxicação. A recomendação não define dose de resgate pediátrica. Não extrapolar o volume antiácido para essa finalidade. [S8]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+O rótulo da suspensão simples orienta agitar antes de usar, alerta para constipação, precaução em doença renal e possível interferência na absorção de outros medicamentos. O intervalo de duas horas consta dessa fonte; verificar a bula do medicamento concomitante, pois pode exigir outra separação. A exposição prolongada a antiácidos contendo alumínio pode reduzir o fosfato. Sintomas persistentes ou recorrentes requerem reavaliação, não repetição automática. [S3, S6–S8]
+Ficha documental, sem cálculo ou prescrição automática.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 32)
-Alívio sintomático da pirose e hiperacidez gástrica (uso adulto na bula).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CONITEC - Relatório 833, hidróxido de alumínio 60 mg/mL (gov.br)
-FICHA 230 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Alívio sintomático da pirose e hiperacidez gástrica (uso adulto na bula de origem).
+
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Conitec, relatório 833 (2023): https://www.gov.br/conitec/pt-br/midias/relatorios/2023/suspensao-oral-de-hidroxido-de-aluminio-na-concentracao-de-60-mg-ml
+[S2] Ministério da Saúde, Portaria SECTICS/MS nº 43/2023: https://bvsms.saude.gov.br/bvs/saudelegis/sctie/2023/prt0043_25_07_2023.html
+[S3] Anvisa, IN nº 106/2021, anexo, item 38 e distinção dos itens de associação: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=detalharAto&cod_menu=9428&cod_modulo=310&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00000106&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2021
+[S4] Vitamedic, apresentação da suspensão: https://www.vitamedic.ind.br/_produto/hidroxido-de-aluminio/
+[S5] EMS, apresentação do fabricante: https://www.ems.com.br/medicamentos/hidroxido-de-aluminio/
+[S6] Airela, rótulo da suspensão simples: https://airela.com.br/wp-content/uploads/2022/12/Hidroxido_De_aluminio_bula-10x15-cm.pdf
+[S7] NASPGHAN/ESPGHAN, diretriz de DRGE pediátrica, recomendação 5.1: https://onlinelibrary.wiley.com/doi/full/10.1097/MPG.0000000000001889
+[S8] KDIGO, DRC-DMO, recomendação 4.1.7: https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2017-CKD-MBD-Guideline.pdf
+
+FICHA 230 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 242
 ```
 
