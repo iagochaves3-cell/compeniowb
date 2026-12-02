@@ -10376,38 +10376,27 @@ ANMF, recém-nascidos (2026): https://www.anmfonline.org/wp-content/uploads/2026
 
 ```text
 227. Hidroclorotiazida
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hipertensão; edema
-de insuficiência
-cardíaca ou
-síndrome nefrótica
-Crianças; lactentes
-Hidroclorotiazida 1-2 mg/kg/DIA VO em 1-2 tomadas. Lactentes < 6
-meses podem necessitar até 3 mg/kg/dia sob monitorização. Teto da
-AEP: lactentes 37,5 mg/dia; crianças 100 mg/dia. Ajustar ao controle
-da PA/edema; duração conforme doença. [S1]
-Hipercalciúria
-idiopática persistent
-e/sintomática
-Crianças sob nefrologia
-1,5-2,5 mg/kg VO uma vez pela manhã, ajustando à calciúria e
-tolerância; respeitar teto etário. Meta usual: cálcio urinário < 4
-mg/kg/24 h após 2 anos. Reavaliar tentativa de retirada após cerca
-de 1 ano de controle. [S2]
-Iniciar medidas dietéticas adequadas; não restringir cálcio alimentar
-indiscriminadamente.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar Na/K/Mg/Ca, função renal, PA e balanço. Pode causar
-hipocalemia, hiponatremia, hipomagnesemia, hiperglicemia e hiperuricemia. Evitar em anúria e
-corrigir distúrbios hidroeletrolíticos.
+APRESENTAÇÕES E LIMITES REGULATÓRIOS NO BRASIL
+Clorana (Sanofi Medley, registro identificado 183260436): comprimidos de 25 mg e 50 mg de hidroclorotiazida por unidade, via oral, bula para uso adulto e pediátrico. As indicações de bula incluem hipertensão arterial e edema em contextos como insuficiência cardíaca, cirrose e síndrome nefrótica. A bula do Clorana orienta não partir, abrir ou mastigar. Não presumir que comprimidos de outras marcas, associações ou líquidos magistrais sejam intercambiáveis. Não foi confirmada uma apresentação líquida brasileira registrada para esta ficha.
+HIPERTENSÃO CRÔNICA E EDEMA — NÃO FUNDIR ESQUEMAS
+A bula brasileira descreve 2–3 mg/kg/dia em duas tomadas e apresenta faixas totais por idade: 12,5–25 mg/dia até 2 anos e 25–100 mg/dia de 2 a 12 anos. O texto sobrepõe as faixas aos 2 anos; não escolher automaticamente a faixa nesse ponto nem tratar os valores fixos como mínimos obrigatórios. Para hipertensão crônica ambulatorial em crianças, a AAP (Tabela 17) descreve início de 1 mg/kg/dia, máximo de 2 mg/kg/dia até 37,5 mg/dia, em uma ou duas administrações. Esse limite é do esquema de hipertensão da AAP, não teto universal para edema, hipercalciúria ou recém-nascidos. A formulação extemporânea de 1 mg/mL citada pela AAP não é apresentação brasileira confirmada.
+HIPERCALCIÚRIA IDIOPÁTICA — AVALIAÇÃO ESPECIALIZADA; FORA DA BULA CONSULTADA
+A EAU pediátrica situa o tiazídico após avaliação da causa, hidratação e ajuste dietético, especialmente na perda renal de cálcio. Quando indicado, traz faixa inicial de 0,5–1 mg/kg/dia. A ficha anterior citava 1,5–2,5 mg/kg em dose matinal de uma revisão da SEPEAP, em cenário de resposta insuficiente ou intolerância ao citrato. Não são faixas intercambiáveis de início, nem se aplica retirada após um ano de forma universal. Manter ingestão de cálcio adequada à idade; acompanhar calciúria, citratúria e a tolerância conforme nefrologia pediátrica.
+NEONATOLOGIA — REFERÊNCIA INTERNACIONAL, NÃO TRANSPOR À BULA BRASILEIRA
+A ANMF traz esquemas orais de consenso para recém-nascidos em contextos de UTIN, como sobrecarga hídrica e doença pulmonar crônica. Distinguir mg/kg/dose de mg/kg/dia; suspensões de 1, 2, 5 ou 10 mg/mL citadas pela ANMF são preparações de farmácia daquele protocolo, não opções brasileiras presumidas. A ANMF sinaliza cautela na icterícia; a bula do Clorana contraindica o produto em crianças com icterícia. Não transpor a recomendação internacional para esse produto.
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir pressão arterial, volemia, diurese, função renal, sódio, potássio, magnésio e cálcio, além de glicemia e urato conforme contexto. Na bula do Clorana, anúria, disfunção renal grave (depuração abaixo de 30 mL/min), distúrbios eletrolíticos graves e doença hepática grave são contraindicações, não gatilhos para ajuste automático. Considerar fotoproteção e avaliação de lesões suspeitas em tratamento prolongado. Ficha documental, sem cálculo ou prescrição automática.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 32)
-Tratamento de hipertensão arterial e edemas associados à insuficiência cardíaca ou síndrome nefrótica;
-hipercalciúria idiopática.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Hidroclorotiazida (aeped.es)
-[S2] SEPEAP - Hipercalciuria, Pediatría Integral (pediatriaintegral.es)
-FICHA 227 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Hipertensão arterial, edema por insuficiência cardíaca ou síndrome nefrótica e hipercalciúria idiopática; esta última mantida como referência de especialidade, não como indicação do Clorana.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+Clorana, fabricante, aba Profissional, PDF em §§ 1, 4, 5 e 8: https://sm.far.br/aae
+Clorana, bula do paciente (aprovação indicada em 03/07/2023): https://bula-anvisa.s3.sa-east-1.amazonaws.com/183260436_paciente.pdf
+Anvisa, lista de referências: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
+AAP, hipertensão crônica pediátrica, Tabela 17: https://publications.aap.org/pediatrics/article/140/3/e20171904/38358/Clinical-Practice-Guideline-for-Screening-and
+EAU, litíase pediátrica e hipercalciúria: https://uroweb.org/guidelines/paediatric-urology/chapter/urinary-stone-disease
+SEPEAP, revisão sobre hipercalciúria de 2017 (contexto histórico): https://www.pediatriaintegral.es/publicacion-2017-12/hipercalciuria-2/
+ANMF, monografia neonatal: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/neomed21hydrochlorothiazide.pdf
+FICHA 227 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 239
 ```
 
