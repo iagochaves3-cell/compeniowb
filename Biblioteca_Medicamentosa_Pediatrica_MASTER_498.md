@@ -10453,31 +10453,34 @@ FICHA 228 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ```text
 229. Hidroxicloroquina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Lúpus eritematoso
-sistêmico, artrite
-idiopática juvenil e
-afecções reumáticas
-selecionadas
-Crianças, bula citada ≥
-6 anos
-3-5 mg/kg/dia de SULFATO de hidroxicloroquina VO em 1-2 tomadas,
-máximo 400 mg/dia. Para uso crônico, manter teto de 5 mg/kg/dia
-do peso real para limitar toxicidade retiniana. Tratamento contínuo
-com avaliação de atividade após semanas/meses. [S1, S2]
-200 mg do sulfato = 155 mg de base; não aplicar conversão duas
-vezes.
-MONITORIZAÇÃO E PRECAUÇÕES Avaliação oftalmológica basal e seguimento conforme risco.
-Monitorar função renal/hepática e sintomas visuais; ajustar em doença renal/hepática. Risco de QT e
-hipoglicemia; evitar em retinopatia estabelecida.
+
+APRESENTAÇÃO E UNIDADES — Reuquinol® (Apsen, registro informado nos dizeres legais 1.0118.0162): comprimido revestido oral de 400 mg de sulfato, equivalentes a 309,6 mg de hidroxicloroquina base nessa apresentação. Não confundir sal com base. Os 200 mg de sulfato equivalentes a 155 mg de base referem-se à rotulagem do Plaquenil dos EUA; não confirmam apresentação brasileira ou intercambialidade. A bula digital do paciente informa que o comprimido Reuquinol 400 mg pode ser partido; não generalizar essa informação, nem presumir que a divisão reproduza qualquer dose ponderal. O cabeçalho da bula diz uso pediátrico acima de 6 anos; a seção de contraindicações menciona menores de 6 anos. Não inferir elegibilidade aos 6 anos completos, nem extrapolar para neonatos ou lactentes. [S1–S3, S9]
+
+LÚPUS ERITEMATOSO SISTÊMICO (LES) — O PCDT brasileiro inclui hidroxicloroquina no tratamento contínuo do LES. A diretriz ACR 2025 também contempla LES de início na infância e recomenda participação de reumatologista pediátrico sempre que possível. Não aplicar a posologia adulta de bula a crianças, nem extrapolar para lúpus neonatal. Conferir indicação, apresentação que permita administrar a dose e risco retiniano individual. [S1, S4, S8]
+
+ARTRITE IDIOPÁTICA JUVENIL (AIJ) — A bula usa a nomenclatura histórica artrite reumatoide juvenil ou artrite crônica juvenil. O PCDT brasileiro de AIJ de 2026 não lista hidroxicloroquina no esquema. Não transformar menção de bula em tratamento de rotina, nem copiar esquema de LES. [S1, S5]
+
+MALÁRIA — A bula descreve indicações limitadas a espécies e cepas sensíveis. Para atendimento no Brasil, consultar o guia vigente do Ministério da Saúde conforme espécie, gravidade, idade, peso e contexto. Não converter nem substituir cloroquina por hidroxicloroquina a partir desta ficha. [S1, S6]
+
+Uso documental, sem cálculo ou prescrição automática.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Avaliar maculopatia prévia e hipersensibilidade aos derivados de 4-aminoquinolina. Rever função renal e hepática, risco de hipoglicemia, cardiomiopatia, QT e medicamentos concomitantes que prolonguem QT; a bula prevê seguimento hematológico em uso prolongado. O risco retiniano depende de exposição diária, duração e fatores individuais, incluindo doença renal. A AAO recomenda avaliação basal e seguimento com OCT e autofluorescência de campo amplo; o adiamento do rastreio anual nos primeiros cinco anos é opção da AAO para baixo risco, não substitui automaticamente a orientação de seguimento da bula brasileira. Não transformar o limiar oftalmológico em dose de tratamento, nem esperar sintomas visuais para iniciar o acompanhamento. [S1, S7]
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 32)
-Tratamento do lúpus eritematoso sistêmico, artrite idiopática juvenil e afecções reumáticas (bula acima de
-6 anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Hidroxicloroquina (aeped.es)
-[S2] AAO 2026 - Hydroxychloroquine retinopathy screening (aao.org)
-FICHA 229 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+LES, artrite idiopática juvenil e outras afecções reumáticas selecionadas. A formulação histórica não constitui um esquema único para essas indicações.
+
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Apsen — bula digital do Reuquinol — https://produtos.apsen.com.br/reuquinol
+[S2] Reuquinol — bula do paciente, PDF histórico — https://bula-anvisa.s3.sa-east-1.amazonaws.com/1011801620067_paciente.pdf
+[S3] Anvisa — consulta do registro de Reuquinol — https://consultas.anvisa.gov.br/#/medicamentos/253510047670249/
+[S4] Ministério da Saúde — PCDT LES — https://www.gov.br/saude/pt-br/assuntos/pcdt/l/lupus-eritematoso-sistemico/view
+[S5] Ministério da Saúde — PCDT AIJ, 2026 — https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-idiopatica-juvenil/view
+[S6] Ministério da Saúde — guia nacional de malária, 2026 — https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/malaria/tratamento
+[S7] AAO — rastreamento de retinopatia, revisão 2025 — https://pubmed.ncbi.nlm.nih.gov/41232611/
+[S8] ACR — diretriz de LES, 2025 — https://pubmed.ncbi.nlm.nih.gov/41187097/
+[S9] DailyMed — Plaquenil, rotulagem dos EUA — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=34496b43-05a2-45fb-a769-52b12e099341
+FICHA 229 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 241
 ```
 
