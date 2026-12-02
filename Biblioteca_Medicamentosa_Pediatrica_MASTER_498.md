@@ -9810,60 +9810,27 @@ FICHA 211 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
-Edema agudo de
-pulmão,
-insuficiência
-cardíaca e
-sobrecarga
-volêmica; crise
-hipertensiva com
-excesso de volume
-Crianças/adolescentes
-EV 0,5-2 mg/kg/dose a cada 6-12 h inicialmente; ajustar à diurese.
-Se resposta insuficiente após ≥ 2 h, incrementos de 1 mg/kg/dose
-até teto excepcional de 6 mg/kg/dose e 200 mg/dose. Infundir
-lentamente, nunca ≥ 4 mg/min. BIC alternativa: ataque 0,1-2 mg/kg
-(máximo 40 mg), depois 0,05-0,4 mg/kg/h; teto absoluto
-individualizado 10-40 mg/h. Final 1 ou 10 mg/mL em SF/SG 5%; mL/h
-= mg/kg/h × peso ÷ mg/mL. Manter até euvolemia e reavaliar. [S1,
-S3]
-A indicação hipertensiva é adjuvante quando há hipervolemia; não é
-esquema universal da emergência hipertensiva.
-Edema pulmonar/ins
-uficiência cardíaca
-no RN
-Neonatos
-RN com idade gestacional < 31 semanas: 1 mg/kg EV a cada 24 h,
-máximo 1 mg/kg/DIA; alguns usos crônicos permitem intervalo de 48
-h. RN ≥ 31 semanas: iniciar 1 mg/kg/dose EV; máximo 2 mg/kg/dose
-a cada 12-24 h. Doses > 1 mg/kg infundir em 15-30 min. Ajustar à
-idade pós-natal, função renal e resposta; reavaliar diariamente. [S2,
-S3]
-Intervalo neonatal exige idade gestacional/pós-natal e função renal.
-Edema/insuficiência
-cardíaca e
-sobrecarga volêmica
-- manutenção oral
-Lactentes/crianças,
-exceto RN
-VO: início habitual 0,5-2 mg/kg/dose (não ultrapassar 20-40 mg na
-dose inicial), a cada 6-24 h; titular gradualmente, teto 6 mg/kg/DIA e
-600 mg/dia. No edema agudo com VO viável, AEP descreve 2 mg/kg
-uma vez, incrementos 1-2 mg/kg a cada 6-8 h, teto 6 mg/kg/dose e
-200 mg/dose. Usar menor dose eficaz; duração conforme retenção
-de volume. [S3]
-Tetos elevados pertencem a tratamento especializado; na
-emergência pulmonar prefere-se via EV.
-MONITORIZAÇÃO E PRECAUÇÕES Diurese, peso, balanço, Na/K/Mg/Ca e creatinina. Ototoxicidade
-com doses altas/rápidas e aminoglicosídeos; risco de alcalose/hipovolemia. Sem benefício em anúria
-irreversível.
+Brasil — solução injetável Hypofarma, registro MS 1.0387.0038: 10 mg/mL, ampola de 2 mL (20 mg por ampola). Para lactentes e crianças abaixo de 15 anos, as bulas consultadas reservam a via parenteral a situações com risco de vida e descrevem 1 mg/kg com teto de 20 mg/dia, não 20 mg por dose. A via IM é excepcional e não é adequada ao edema agudo de pulmão. Não transferir o esquema de adultos ou de outro produto. Sem cálculo ou prescrição automática. [S1, S2]
+Na administração EV, a bula descreve aplicação lenta e limite de 4 mg/min; na insuficiência renal grave, com creatinina sérica acima de 5 mg/dL no texto do produto, descreve 2,5 mg/min. Trata-se de limite de velocidade, não de dose, nem de critério renal pediátrico universal. [S1, S2]
+Crianças a partir de 4 semanas — Perth Children’s Hospital, referência institucional australiana: para EV intermitente, pelo menos 20 minutos e a menor velocidade entre 0,5 mg/kg/min e 4 mg/min; o protocolo inclui limite de 2,5 mg/min na disfunção renal. Os esquemas EV contínuo, EV intermitente e VO devem ser lidos separadamente nas fontes; não combinar seus limites nem transferir diluentes ou concentrações para a ampola brasileira sem verificação. [S3]
+Neonatologia — ANMF v2.0 de 17/11/2026, referência australiana: o intervalo nos prematuros é definido pela idade pós-menstrual (corte de 34 semanas), enquanto nos nascidos a termo o protocolo diferencia pela idade pós-natal. Infusão contínua é outro esquema. Não usar idade gestacional ao nascer como se fosse idade pós-menstrual, nem aplicar o corte histórico de 31 semanas como regra geral. [S4]
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+Diferenciar a solução injetável brasileira do comprimido oral de 40 mg exemplificado na bula da Biosintética/Aché. A coincidência de concentração com uma solução oral estrangeira não torna as formulações intercambiáveis. Os antigos tetos absolutos, ataque em BIC e opções genéricas de concentração da ficha anterior não foram mantidos como instrução de preparo ou de prescrição. [S1–S5]
+MONITORIZAÇÃO E PRECAUÇÕES
+Reavaliar diurese, balanço hídrico, pressão, peso, função renal e eletrólitos. Infusão rápida, doses altas e associações ototóxicas aumentam o risco auditivo. Revisar as contraindicações do produto e a indicação clínica antes de usar. [S1–S4]
+Alerta por lote — Hypofarma, injetável 10 mg/mL, caixa de 100 ampolas de 2 mL: a RE 4.448/2025 determinou recolhimento/suspensão dos lotes 25060692, 25060693, 25060694, 25060695 e 25060696. A RE 642/2026 abrangeu o lote distinto 25061165. Conferir o lote e o ato aplicável com a farmácia, sem estender a medida a todos os lotes, fabricantes ou à via oral. [S6–S8]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 30)
-Edema agudo de pulmão, insuficiência cardíaca congestiva, sobrecarga volêmica e crises hipertensivas.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Furosemida (outreach.cheo.on.ca)
-[S2] CHEO - Furosemida neonatal (outreach.cheo.on.ca)
-[S3] AEP - Furosemida, atualização maio 2025 (aeped.es)
-FICHA 212 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+A ficha histórica descreve sobrecarga volêmica e edema em contextos selecionados. A fonte original foi preservada no histórico; a seção não estabelece esquema para toda emergência hipertensiva nem autoriza repetir doses.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Hypofarma: bula profissional: https://hypofarma.com.br/wp-content/uploads/2025/05/bula_furosemida_PS.pdf
+[S2] Hypofarma: bula do paciente: https://hypofarma.com.br/wp-content/uploads/2025/05/bula_furosemida_paciente.pdf
+[S3] PCH: monografia pediátrica, p. 2–4: https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Furosemide.pdf
+[S4] ANMF: monografia neonatal v2.0: https://www.anmfonline.org/wp-content/uploads/2026/11/Furosemide-Standard-concentration_ANMFv2.0_20261117.pdf
+[S5] Aché: bula de furosemida comprimido: https://www.ache.com.br/wp-content/uploads/application/pdf/bula-paciente-furosemida.pdf
+[S6] Anvisa: recolhimento de novembro de 2025: https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2025/anvisa-determina-recolhimento-de-lotes-de-furosemida
+[S7] DOU: RE 4.448/2025, p.100: https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=07%2F11%2F2025&jornal=515&pagina=100#page=1
+[S8] Anvisa: RE 642/2026, linha da furosemida: https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-apreensao-de-lotes-falsos-de-mounjaro-e-botox
+FICHA 212 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 224
 ```
 
