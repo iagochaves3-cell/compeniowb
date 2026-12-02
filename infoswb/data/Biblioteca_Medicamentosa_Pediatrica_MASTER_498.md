@@ -10350,75 +10350,28 @@ FICHA 224 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ```text
 225. Heparina Não Fracionada
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Tratamento de
-tromboembolismo
-venoso
-Neonatos, lactentes,
-crianças/adolescentes
-HNF 75 U/kg EV em 10 min; depois < 1 ano 28 U/kg/h, ≥ 1 ano 20 U/kg/h.
-Titular para anti-Xa 0,35-0,7 U/mL ou TTPa correspondente do laboratório.
-Manter fase parenteral até estratégia de anticoagulação definida. Final
-100 U/mL; mL/h=U/kg/h×peso÷ 100. Duração TOTAL de anticoagulação:
-TEV provocado selecionado, 6 semanas; se embolia pulmonar,
-recorrência, trombo oclusivo persistente em 6 semanas, câncer,
-anticorpos antifosfolípides persistentes/trombofilia maior ou risco
-contínuo, em geral 3 meses ou individualizar. TEV não provocado: 6-12
-meses. Recomendações condicionais ASH/ISTH 2025. [S1, S2, S5]
-O prazo total pode ser completado com outro anticoagulante; não implica
-manter HNF EV durante todos esses meses.
-Profilaxia de TEV
-Pediatria, risco individual
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não existe regime universal de HNF profilática para todas as crianças; não
-usar anticoagulação sistêmica rotineira apenas por cateter. Em
-cardiopatia/shunt ou cateter com risco específico, AEP descreve 10-15
-U/kg/h EV, pelo período de risco, com hematologia/cardiologia. [S1]
-Não substituir profilaxia individual por dose terapêutica.
-Hemofiltração/hemodi
-álise contínua
-Pediatria, circuito
-extracorpóreo
-Bolus 20-50 U/kg antes do filtro; iniciar RN/lactentes 10 U/kg/h e
-crianças/adolescentes 5 U/kg/h. Manutenção 5-20 U/kg/h, ajustada a TTPa
-pós-filtro 1,5-2 vezes o controle ou ACT 180-220 s. Duração enquanto
-circuito em uso. [S1]
-Hemodiálise
-intermitente
-Crianças
-Diretriz pediátrica descreve infusão no circuito 20-30 U/kg/h, ajustada a
-coagulação do circuito e sangramento; duração conforme sessão. Bolus e
-interrupção final individualizados pelo serviço renal. [S3]
-Não extrapolar as doses fixas de adultos.
-Circulação
-extracorpórea em
-cirurgia cardíaca
-Crianças,
-perfusionista/anestesia
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Esquema estudado: 300 U/kg EV antes da CEC, suplementado por
-ACT/nível de heparina; alvo histórico ACT > 450 s. Protocolos
-individualizados podem requerer dose diferente, especialmente no RN.
-Administrar e reverter conforme plano de perfusão; não usar infusão de
-TEV como substituto. [S4]
-Variação 200-450 U/kg relatada em crianças não constitui faixa de dose
-livre; titulação é obrigatória.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar sangramento, hemograma/plaquetas, anti-Xa/TTPa; evitar HNF
-em HIT. Evitar IM e produtos com álcool benzílico no RN. Distinguir U/mL de U/kg/h; CEC, diálise e TEV têm
-metas diferentes.
+Medicamento de alta vigilância. Distinguir anticoagulação sistêmica de anticoagulação do circuito e de selagem de cateter. Sem cálculo ou prescrição automática.
+Apresentações brasileiras consultadas: Hemofol (Cristália), frasco-ampola EV 5.000 UI/mL com 5 mL (25.000 UI por frasco; contém álcool benzílico) e ampola SC 5.000 UI em 0,25 mL (20.000 UI/mL; sem álcool benzílico na composição declarada). A ampola SC não substitui o frasco EV, inclusive no neonato. A bula contraindica a apresentação com álcool benzílico para neonatos; quando indicada HNF EV neonatal, confirmar formulação apropriada sem conservantes com a farmácia. A indicação descrita no item 1 da bula profissional é relacionada à hemodiálise. Não confundir essa indicação com autorização dos esquemas institucionais estrangeiros abaixo. [S1–S2]
+Tratamento de tromboembolismo venoso (TEV): o CHEO descreve, em seu ramo pediátrico, ataque de 75 UI/kg EV em 10 min e manutenção inicial de 28 UI/kg/h abaixo de 1 ano ou 20 UI/kg/h acima de 1 ano. O texto desse protocolo não especifica exatamente 1 ano; para neonatos há manual separado com critérios próprios. A decisão de administrar ataque e a titulação dependem do risco hemorrágico e do protocolo. Anti-Xa terapêutico de 0,35–0,70 UI/mL nesses protocolos; usar TTPa apenas conforme a correlação e as regras locais, não como equivalência universal. [S3–S4]
+Concentração final de 100 UI/mL é exemplo do CHEO, não concentração comercial nem preparo universal. Conferência dimensional quando a bolsa já estiver validada: mL/h = (UI/kg/h × kg) ÷ (UI/mL da bolsa); inverso = (mL/h × UI/mL) ÷ kg. Não usar 100 UI/mL como valor padrão sem conferir o rótulo e o volume final. [S3]
+Duração total da anticoagulação segundo ASH/ISTH 2025: 6 semanas apenas em TEV provocado selecionado e de baixo risco; este ramo exclui embolia pulmonar, recorrência, oclusão persistente na revisão de 6 semanas, trombose associada a câncer, anticorpos antifosfolípides persistentes ou trombofilia maior e risco persistente. Para outros TEV provocados, 3 meses em geral, individualizando risco persistente; TVP ou embolia não provocadas: 6–12 meses. São recomendações condicionais para duração total, não para manter HNF EV pelo mesmo prazo. [S5]
+Profilaxia: sem esquema universal em pediatria. Não iniciar anticoagulação sistêmica apenas por presença de cateter. Shunt, cardiopatias e risco trombótico específico requerem protocolo da equipe; a faixa histórica de 10–15 UI/kg/h do acervo não foi confirmada para uso geral.
+Hemodiálise intermitente: a diretriz europeia histórica descreve 20–30 UI/kg/h no circuito; ajustar risco de sangramento, coagulação do circuito e sessão, não extrapolar doses fixas de adultos. Hemofiltração/depuração contínua: não transpor dose de hemodiálise ou TEV; protocolo de nefrologia/UTI define anticoagulante, acesso ao circuito, alvo e titulação. O acervo histórico registrava bolus 20–50 UI/kg, manutenção inicial 10 UI/kg/h em RN/lactentes ou 5 UI/kg/h nas demais faixas e manutenção 5–20 UI/kg/h, com metas pós-filtro; não validado como esquema geral e mantido exclusivamente como histórico. [S6,S8]
+Circulação extracorpórea (CEC): o protocolo de perfusão do CHW, Austrália, exemplifica 300 ou 400 UI/kg segundo peso, com verificação do ACT e conduta intraoperatória própria. Os 300 UI/kg e ACT acima de 450 s da ficha anterior são exemplos históricos, não metas universais. Não substituir por infusão de TEV ou de diálise. [S7]
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir princípio ativo, via, conservante, concentração comercial/final, unidade e bomba com dupla checagem independente. Considerar sangramento, plaquetas/hemograma e o exame de anticoagulação indicado. Trombocitopenia induzida pela heparina requer avaliação imediata; não usar HNF em histórico incompatível. Não administrar por via IM. [S1–S4]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 31)
-Anticoagulação em circuitos de hemodiálise e circulação extracorpórea; profilaxia e tratamento tromboembólico
-(fórmulas sem álcool benzílico em neonatos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Heparina (aeped.es)
-[S2] CHEO - Heparina (outreach.cheo.on.ca)
-[S3] European Paediatric Dialysis Working Group - Hemodialysis in children (pmc.ncbi.nlm.nih.gov)
-[S4] Gruenwald/Manlhiot - Anticoagulation in pediatric CPB (ject.edpsciences.org)
-[S5] ASH/ISTH - Tratamento de TEV pediátrico, atualização 2025 (hematology.org)
-FICHA 225 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Anticoagulação em circuitos de hemodiálise e circulação extracorpórea; profilaxia e tratamento tromboembólico. As indicações e vias dependem do produto e do protocolo.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Cristália, bula do paciente de Hemofol: https://www.cristalia.com.br/index.php/produto/108/bula-paciente
+[S2] Cristália, bula profissional de Hemofol: https://www.cristalia.com.br/index.php/produto/108/bula-profissional
+[S3] CHEO, monografia pediátrica de heparina sódica: https://outreach.cheo.on.ca/manual/1600
+[S4] CHEO, monografia neonatal de heparina: https://outreach.cheo.on.ca/manual/1351
+[S5] ASH/ISTH, diretriz de tratamento do TEV pediátrico, 2025: https://www.hematology.org/Resources/Clinical-Practice-Guidelines/Venous-Thromboembolism-Guidelines/Pediatrics/Treatment-of-VTE-in-Pediatric-Patients
+[S6] European Paediatric Dialysis Working Group, hemodiálise pediátrica, referência histórica: https://pmc.ncbi.nlm.nih.gov/articles/PMC1766474/
+[S7] Sydney Children’s Hospitals Network, perfusão pediátrica, §13: https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2014-0002.pdf
+[S8] SECIP, técnicas pediátricas de depuração extrarrenal, 2020: https://secip.info/images/uploads/2020/09/PROTOCOLO-TECNICAS-DE-DEPURACION-EXTRARRENAL.pdf
+FICHA 225 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 237
 ```
 
