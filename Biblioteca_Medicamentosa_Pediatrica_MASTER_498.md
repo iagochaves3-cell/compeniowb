@@ -9740,38 +9740,30 @@ FICHA 209 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026
 
 ```text
 210. Formoterol
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Manutenção da
-asma, sempre
-associada a
-corticoide inalatório
-> 6 anos; dose
-depende do dispositivo
-Formoterol inalatório: 12 mcg de 12/12 h; AEP descreve 12-24 mcg
-de 12/12 h, máximo 48 mcg/dia, reservado às apresentações
-autorizadas e gravidade. Uso contínuo, titulando à menor dose
-eficaz. [S1]
-Não equivaler automaticamente cápsula de 12 mcg às doses de
-4,5/6 mcg em combinações; esquema MART exige bula/protocolo da
-combinação.
-DPOC
-Indicação
-essencialmente adulta
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não há esquema pediátrico de DPOC estabelecido; não extrapolar a
-indicação adulta para crianças. [S1]
-Indicação original mantida como restrição clínica.
-MONITORIZAÇÃO E PRECAUÇÕES LABA isolado é contraindicado na asma; não substitui corticoide.
-Tremor, taquicardia, hipocalemia e QT; avaliar técnica/dispositivo e controle antes de aumentar. Não
-usar cápsulas inalatórias por via oral.
+CONSULTA DOCUMENTAL • BRONCODILATADOR DE LONGA AÇÃO • SEM CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+
+FORMOCAPS — Aché — APRESENTAÇÃO SIMPLES
+Cápsula com pó para inalação pela boca, não para engolir. A apresentação é rotulada com 12 mcg de fumarato de formoterol di-hidratado por cápsula. A bula do paciente lista 15 ou 30 cápsulas com inalador e refil com 30; usar o dispositivo previsto para este produto, com técnica verificada e supervisão de adulto na criança. A lista CMED consultada documenta apresentação, não prova de estoque ou de vigência da bula. [S1, S2, S5]
+
+ASMA PEDIÁTRICA — MANUTENÇÃO, NÃO RESGATE COM LABA ISOLADO
+Na bula profissional da Aché, a cápsula simples é descrita como adjuvante ao corticoide inalatório. A seção pediátrica descreve uma cápsula duas vezes ao dia e teto nominal de 24 mcg/dia para aquele produto e contexto. Não importar a faixa de adultos nem o teto histórico de 48 mcg/dia para crianças. A capa da bula do paciente diz acima de 5 anos, mas seu texto e a posologia profissional dizem 5 anos ou mais. Confirme a versão vigente e a elegibilidade aos 5 anos completos antes da decisão. Não extrapolar a menores de 5 anos, neonatos ou DPOC pediátrica. Não trate uma crise aguda com cápsula simples de formoterol; siga o plano de resgate apropriado, sem atrasar avaliação de piora. [S1, S2, S3]
+
+ASSOCIAÇÕES, DISPOSITIVOS E UNIDADES NÃO INTERCAMBIÁVEIS
+As estratégias AIR/MART previstas nas diretrizes empregam corticoide inalatório + formoterol em apresentações, dispositivos e faixas etárias próprios. A recomendação GINA para 6–11 anos e a estratégia do PCDT não validam a cápsula isolada como substituta. Conferir dose medida e dose emitida na apresentação específica: 100/6 mcg medidos e 80/4,5 mcg emitidos são descritos para uma combinação com budesonida, não para Formocaps. O PDF do paciente traz uma equivalência de base de 4,9 mcg que não foi confirmada na composição do PDF profissional; não usar esse número como fator massa sal/base ou dose emitida. A divergência não autoriza arredondar, converter ou escolher outra marca. [S1–S4]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Reavaliar técnica, adesão ao corticoide, sintomas e exacerbações antes de escalonar. Considerar tremor, taquicardia, hipocalemia, risco arrítmico e interações. DPOC é um contexto adulto na bula consultada, separado da asma pediátrica. Não combinar automaticamente com outro LABA. [S1–S4]
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 30)
-Broncodilatador de longa ação associado a corticosteroides inalatórios na manutenção da asma e DPOC.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Formoterol (aeped.es)
-FICHA 210 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Manutenção da asma associada a corticoide inalatório e uso no contexto de DPOC em adultos, sem extrapolação pediátrica para DPOC.
+
+FONTES DO ESQUEMA • CONSULTA EM 01/12/2026
+[S1] Aché Formocaps — bula profissional hospedada pelo fabricante, composição, §§ 1, 5 e 8 — https://www.ache.com.br/wp-content/uploads/FORMOCAPS-12MCG-CAPS-VPS-SITE-4.pdf
+[S2] Aché Formocaps — bula do paciente BU04a, composição e modo de uso — https://www.ache.com.br/wp-content/uploads/Formocaps_BU-04a_VP_768_SAP-4907801_SITE-4.pdf
+[S3] MS — PCDT Asma, Portaria Conjunta 43/2026, anexo atualizado em 04/09/2026, §§ 7.4–7.4.1 — https://www.gov.br/saude/pt-br/assuntos/pcdt/a/asma/view
+[S4] GINA 2026 Summary Guide, pp. 28–30 e tabela 7 — https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf
+[S5] Anvisa/CMED — lista histórica de preços e apresentação de Formocaps, julho de 2025 — https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/pdf_conformidade_site_20250707_104547402.pdf#page=1191
+FICHA 210 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026 222
 222
 ```
 
