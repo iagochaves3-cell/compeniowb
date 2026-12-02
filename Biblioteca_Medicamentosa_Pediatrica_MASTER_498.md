@@ -10539,42 +10539,33 @@ FICHA 231 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ## Ficha 232: Hidróxido Férrico em Sacarose (Sacarato — página 244
 
 ```text
-232. Hidróxido Férrico em Sacarose (Sacarato
-Férrico)
+232. Hidróxido Férrico em Sacarose (Sacarato Férrico)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Deficiência de ferro
-na DRC -
-manutenção
-≥ 2 anos
-Sacarato de ferro EV 0,5 mg/kg/dose, máximo 100 mg. Em
-hemodiálise: a cada 2 semanas por 12 semanas; DRC sem diálise ou
-diálise peritoneal com eritropoetina: a cada 4 semanas por 12
-semanas. Diluir em SF para 1-2 mg/mL e infundir 5-60 min. [S1]
-Regime de MANUTENÇÃO da bula; reposição do déficit total
-pediátrico não está estabelecida nela.
-Falha/intolerância ao
-ferro oral, incluindo
-DII
-Pediatria, uso off-label
-CHEO descreve 2 mg/kg EV semanal, com ajuste ao déficit; teto 7
-mg/kg/dose e 300 mg/dose no paciente sem DRC. DII em estudo
-pediátrico: 2,5-3,5 mg/kg/dose, máximo 200 mg, em 2 infusões
-separadas por 1 semana; reavaliar estoques e necessidade de novos
-ciclos. Diluir em SF e infundir 30-60 min no esquema de DII. [S2, S3]
-Não administrar déficit calculado inteiro em uma dose; total e
-número de infusões dependem de Hb, ferritina, peso e perdas.
-MONITORIZAÇÃO E PRECAUÇÕES Todas as doses em FERRO ELEMENTAR. Monitorar PA/reações
-durante e ≥ 30 min após; evitar sobrecarga e avaliar infecção ativa. Conferir ferritina/TSAT, Hb e
-inflamação; ferro sérico nas primeiras 48 h pode ser enganoso.
+
+NORIPURUM EV • APRESENTAÇÃO BRASILEIRA
+A bula do paciente Blanver BU_01, aprovada em 09/02/2026, identifica a solução intravenosa de 20 mg de ferro por mL, registro 1.1524.0015. A ampola de 5 mL fornece 100 mg de ferro; a massa de 2.700 mg do complexo não é a dose de ferro. A formulação EV não é a ferripolimaltose oral ou intramuscular. Confirme fabricante, apresentação e preparo com a bula profissional vigente; a VPS desta revisão não foi confirmada nesta consulta. [S1]
+Contexto documental da VP: anemia por deficiência de ferro. Quando clinicamente indicado em crianças e adolescentes, o texto limita a administração a 3 mg de ferro/kg (0,15 mL/kg da apresentação de 20 mg/mL) por vez, até três vezes por semana. É um limite da bula, não uma dose padrão nem um esquema aplicável a neonatos. A revisão atual não apresenta a tabela de reservas por peso da cópia anterior. Não transpor o máximo adulto de 7 mg/kg ou 500 mg, nem administrar todo o déficit calculado em uma aplicação. [S1]
+
+MANUTENÇÃO NA DRC NÃO É REPOSIÇÃO DO DÉFICIT • VENOFER, FDA
+Manutenção de ferro a partir de 2 anos: 0,5 mg de ferro/kg por dose, máximo 100 mg. DRC em hemodiálise: a cada duas semanas por 12 semanas. DRC sem diálise ou com diálise peritoneal em uso de eritropoetina: a cada quatro semanas por 12 semanas. A bula norte-americana permite injeção EV lenta em 5 minutos ou infusão em NaCl 0,9%, concentração final de 1–2 mg/mL, em 5–60 minutos. Não extrapolar esses parâmetros para o produto brasileiro, para menores de 2 anos nem para reposição integral do déficit pediátrico, para a qual essa bula não estabelece dose. [S2]
+
+DOENÇA INFLAMATÓRIA INTESTINAL (DII) E FALHA OU INTOLERÂNCIA AO FERRO ORAL
+A decisão pela via EV depende da atividade da doença, gravidade da anemia, tolerância e resposta ao ferro oral. Em crianças com DII em remissão, um estudo retrospectivo pequeno utilizou duas infusões de 2,5–3,5 mg/kg (máximo de 200 mg por dose), com uma semana de intervalo. Trata-se do protocolo estudado, não de posologia universal ou autorização regulatória brasileira. Em manual institucional distinto, CHEO cita 2 mg/kg semanais e, para pacientes sem doença renal, teto de 7 mg/kg e 300 mg; não combinar esse teto com o esquema do estudo, da FDA ou da Blanver. [S3–S5]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Usar em estabelecimento de saúde com suporte imediato para reação grave. Monitorar pressão arterial, reações de hipersensibilidade e local de infusão durante a administração e observar por pelo menos 30 minutos após. A bula brasileira contraindica sobrecarga férrica, anemia sem deficiência de ferro, distúrbios da utilização do ferro, alergia ao produto e alergia grave a outro ferro parenteral; recomenda interromper na bacteremia. Acompanhar Hb, ferritina e saturação da transferrina conforme contexto e inflamação; para Venofer, a FDA desaconselha ferro sérico nas primeiras 48 h. Não misturar parâmetros entre complexos de ferro. [S1–S3]
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 32)
 Tratamento da anemia ferropriva grave com intolerância ou falha ao ferro oral (doença renal crônica, DII).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] FDA/DailyMed - Venofer (dailymed.nlm.nih.gov)
-[S2] CHEO - Ferro sacarato (outreach.cheo.on.ca)
-[S3] Danko/Weidkamp - Iron sucrose in pediatric IBD, estudo primário (pmc.ncbi.nlm.nih.gov)
-FICHA 232 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+
+STATUS • Sem cálculo ou prescrição automática. Material documental para conferência profissional.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Blanver, Noripurum EV, VP aprovada em 09/02/2026 — https://blanver.com.br/wp-content/uploads/2026/03/01_Noripurum-EV_Bula_Paciente.pdf
+[S2] FDA, Venofer, revisão 02/2026, §§2.1, 2.5–2.6 e 5 — https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021135Orig1s042lbl.pdf
+[S3] CHEO, manual de ferro sacarato, revisão 11/2025 — https://outreach.cheo.on.ca/manual/1617
+[S4] Danko e Weidkamp, estudo primário em DII pediátrica (PMID 27199624) — https://pubmed.ncbi.nlm.nih.gov/27199624/
+[S5] ESPGHAN, posicionamento sobre anemia em doença gastrointestinal (2025) — https://onlinelibrary.wiley.com/doi/10.1002/jpn3.12454
+FICHA 232 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 244
 ```
 
