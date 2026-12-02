@@ -10094,40 +10094,36 @@ ISPAD, hipoglicemia em crianças e adolescentes com diabetes (2022) — https://
 ```text
 219. Glucagon
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hipoglicemia grave
-quando acesso
-venoso indisponível
-Crianças/adolescentes
-Glucagon IM/SC: < 25 kg, 0,5 mg; ≥ 25 kg, 1 mg, dose única.
-Alternativa ponderal 0,02-0,2 mg/kg, máximo 1 mg. Reavaliar em
-10-15 min e obter acesso para glicose se resposta inadequada. Após
-despertar, ofertar carboidrato. [S1]
-Choque por
-intoxicação por
-betabloqueador
-Pediatria,
-toxicologia/UTI
-50-150 mcg/kg EV de ataque, máximo 10 mg, diluído em SG 5% e
-administrado lentamente; se resposta, BIC 0,3-2 mcg/kg/min titulada
-à perfusão. Manter enquanto necessário, com tratamento
-toxicológico associado. Concentração final hospitalar 0,04
-mg/mL=40 mcg/mL em SG 5%; mL/h=dose(mcg/kg/min)×peso× 60
-÷ 40. [S1, S2]
-Dose toxicológica pela AEP; concentração pelo CHEO. Monitorar
-vômito/aspiração; não atrasar suporte e outras terapias.
-MONITORIZAÇÃO E PRECAUÇÕES Não adiar glicose EV esperando efeito. Eficácia menor com
-depleção de glicogênio/jejum prolongado; monitorar glicemia, K, PA e vômitos/aspiração.
-Contraindicado em feocromocitoma; cautela em insulinoma. Soluções eletrolíticas podem precipitar
-glucagon.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 31)
-Tratamento de emergência da hipoglicemia grave quando o acesso IV não está disponível; intoxicação por
-betabloqueadores (off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Glucagon (aeped.es)
-[S2] CHEO - Glucagon, concentração para BIC (outreach.cheo.on.ca)
-FICHA 219 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+REFERÊNCIA DOCUMENTAL • sem cálculo ou prescrição automática
+
+HIPOGLICEMIA GRAVE EM CRIANÇAS E ADOLESCENTES COM DIABETES
+GlucaGen® HypoKit (Novo Nordisk, registro M.S. 1.1766.0014): frasco-ampola de 1 mg de glucagon com seringa de água para injeção de 1 mL. A concentração declarada do produto reconstituído é 1 mg/mL; a equivalência 1 mg = 1 UI é específica desta apresentação e não se refere a unidades de insulina. Usar a solução imediatamente após reconstituição. [VPS, VP, CMED]
+Para resgate SC ou IM, a bula profissional descreve 0,5 mg abaixo de 25 kg e 1 mg acima de 25 kg, citando também referência etária aproximada de 6–8 anos. A redação não resolve peso exatamente 25 kg nem critérios conflitantes entre idade e peso. Não inferir a dose nesses casos nem importar o ponto de corte de outro fabricante. A alternativa ponderal ampla da versão anterior não é o esquema da bula brasileira. [VPS, ISPAD, RCH]
+Acionar assistência de emergência e não atrasar glicose IV quando indicada e disponível. Nada por via oral durante alteração de consciência ou deglutição insegura. A bula prevê administração de glicose IV se não houver resposta em 10 min. Quando desperto e com deglutição segura, oferecer carboidrato conforme plano assistencial e monitorar recorrência. Minidose SC em DM com consciência preservada é outro protocolo e não substitui o resgate da hipoglicemia grave. [VPS, VP, ISPAD, RCH]
+
+INTOXICAÇÃO GRAVE POR BETABLOQUEADOR • OFF-LABEL
+A AHA 2025 considera razoável glucagon em bolus seguido de infusão para bradicardia sintomática ou hipotensão na intoxicação com risco de vida; evidência limitada, não substitui suporte imediato, CIATox/toxicologia e outras terapias indicadas. Não extrapolar para bloqueadores de canais de cálcio, para os quais o benefício é incerto. A faixa pediátrica da AEP é referência de toxicologia, não autorização de preparo para a apresentação brasileira. [AHA, AEP]
+A bula profissional brasileira orienta uso imediato após reconstituição e veda infusão intravenosa para o GlucaGen® HypoKit. Não combinar esquema toxicológico com uma diluição importada de outro contexto. O manual neonatal CHEO rotula sua preparação de 1 mg em 24 mL finais como 0,04 mg/mL arredondados, não 40 mcg/mL exatos; essa concentração não autoriza calcular vazão para o kit brasileiro. [VPS, CHEO]
+
+OUTRAS FORMULAÇÕES E POPULAÇÕES
+Baqsimi® (FDA, revisão de março de 2025): dispositivo nasal de dose única de 3 mg para hipoglicemia grave associada ao diabetes a partir de 1 ano nos EUA. Limite regulatório estrangeiro, não confirmação de registro brasileiro ou disponibilidade. Não usar pó injetável pela via nasal nem converter entre dispositivos. [FDA]
+Hipoglicemia neonatal e hiperinsulinismo exigem protocolo especializado, com glicose IV como tratamento inicial do hiperinsulinismo; o papel do glucagon é contextual. Não extrapolar os limiares do resgate do diabetes pediátrico para recém-nascidos nem gerar infusão a partir desta ficha. [HI, CHEO, VPS]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Acompanhar glicemia, resposta neurológica e risco de vômito/aspiração; em ambiente hospitalar, monitorar hemodinâmica e eletrólitos conforme indicação. A depleção de glicogênio pode reduzir a resposta. Hipersensibilidade e feocromocitoma contraindicam o GlucaGen; insulinoma exige cautela pela bula do injetável e é contraindicação na bula FDA da apresentação nasal. [VPS, VP, FDA]
+
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[VPS] GlucaGen HypoKit, bula profissional brasileira, aprovada em 15/05/2025: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/Glucagen_HypoKit_Bula_do_Profissional.pdf
+[VP] GlucaGen HypoKit, bula do paciente brasileira, aprovada em 30/06/2021: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Glucagen%20HypoKit_Bula%20Paciente.pdf
+[CMED] Anvisa/CMED, lista histórica de apresentações, não demonstra estoque: https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/pdf_conformidade_site_20250707_104547402.pdf#page=1250
+[ISPAD] Consenso de hipoglicemia em crianças e adolescentes com diabetes: https://doi.org/10.1111/PEDI.13443
+[RCH] Protocolo hospitalar em crianças com diabetes estabelecido: https://www.rch.org.au/clinicalguide/guideline_index/Diabetes_mellitus__management_of_unwell_children_with_established_diabetes_in_hospital/
+[AHA] Diretriz 2025, circunstâncias especiais, intoxicação por betabloqueadores: https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation
+[AEP] Pediamécum, glucagon, protocolos específicos: https://www.aeped.es/pediamecum/generatepdf/api?n=83471
+[CHEO] Manual neonatal, preparo, estabilidade e riscos: https://outreach.cheo.on.ca/manual/1350
+[HI] Diretriz internacional de hiperinsulinismo, PMID 37454648: https://pubmed.ncbi.nlm.nih.gov/37454648/
+[FDA] Bula dos EUA, Baqsimi, revisão de março de 2025: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210134s004lbl.pdf
+FICHA 219 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 231
 ```
 
