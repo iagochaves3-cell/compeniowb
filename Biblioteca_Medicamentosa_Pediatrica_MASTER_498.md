@@ -9779,31 +9779,24 @@ FICHA 210 / 498 • REFERÊNCIAS CLICÁVEIS • 01/12/2026 222
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
 INDICAÇÃO / POPULAÇÃO
 DOSE, INTERVALO E DURAÇÃO
-Cistite aguda não
-complicada
-Adolescentes do sexo
-feminino > 12 anos
-Fosfomicina trometamol 3 g VO, dose única. Não repetir diariamente
-por rotina. [S1]
-Não é esquema para pielonefrite, sepse ou ITU complicada. Doses
-repetidas têm evidência incerta e maior risco de eventos adversos.
-Cistite em crianças
-menores
-≤ 12 anos
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Sem regime de trometamol confirmado nesta monografia para
-recomendação pediátrica rotineira; formulação europeia de 2 g foi
-retirada após revisão regulatória em 2020. [S1, S2]
-Não substituir por dose de fosfomicina cálcica ou dissódica EV.
-MONITORIZAÇÃO E PRECAUÇÕES Reavaliar febre/dor lombar e cultura. Administrar afastada de
-alimento conforme bula. Selecionar alternativa na insuficiência renal grave e infecção complicada.
+Brasil — Monuril® (Zambon), granulado para solução oral. As bulas do fabricante consultadas identificam uso adulto; em menores de 12 anos, dose, eficácia e segurança não estão estabelecidas. A avaliação médica individual mencionada em bula não constitui indicação pediátrica aprovada nem estabelece posologia aos 12 anos ou acima. Sem cálculo ou prescrição automática. [S1, S2]
+Europa — referência regulatória não transferível ao Brasil: o Anexo III da EMA descreve dose oral única de 3 g de fosfomicina para cistite aguda não complicada em mulheres e adolescentes do sexo feminino com mais de 12 anos. Não extrapolar para exatamente 12 anos, meninos, neonatos, pielonefrite, sepse ou ITU complicada. A suspensão da apresentação pediátrica europeia de 2 g após a revisão não é posologia alternativa. [S4, S5]
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+Cada envelope do produto brasileiro contém 8 g de granulado, com 5,631 g de fosfomicina trometamol equivalentes a 3 g de fosfomicina. O peso do granulado não é a massa do fármaco. As embalagens de um e dois envelopes não definem o número de doses do paciente. Não inferir concentração em mg/mL após dissolução, fracionamento ou equivalência com fosfomicina cálcica oral ou dissódica intravenosa. [S1, S2]
+O DOU de 31/03/2025, p. 219, registra a renovação do processo 25001.003216/87 até 03/2035 e identifica as apresentações 1.0084.0139.002-1 e 1.0084.0139.003-1. É evidência da decisão naquela data, não confirmação em tempo real de situação cadastral ou estoque. As cópias VP/VPS vinculadas pelo fabricante datam de 12/12/2023; não são apresentadas como as últimas disponíveis no Bulário. [S1, S2, S3, S6]
+MONITORIZAÇÃO E PRECAUÇÕES
+A bula profissional brasileira contraindica em caso de hipersensibilidade à fosfomicina ou aos componentes, depuração de creatinina inferior a 10 mL/min ou hemodiálise. Alerta para reações de hipersensibilidade graves e diarreia persistente, intensa ou com sangue; descreve redução da exposição com metoclopramida. Febre, dor lombar ou comprometimento sistêmico exigem reavaliação do diagnóstico, não repetição automática do esquema de cistite. [S2, S4, S7]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 30)
-Tratamento de cistite aguda não complicada (uso adulto na bula; uso pediátrico off-label selecionado).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Fosfomicina (aeped.es)
-[S2] EMA - Revisão regulatória das formulações de fosfomicina,2020 (ema.europa.eu)
-FICHA 211 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+O PDF-base registra cistite aguda não complicada e uso pediátrico fora da bula em situação selecionada. A nota histórica não autoriza cálculo nem amplia a bula brasileira.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026
+[S1] Zambon — bula do paciente, apresentação e advertências (12/12/2023): https://databaseprodotti.zambon.com/sites/default/files/product_downloads/Bula%20do%20Paciente%20-%20Monuril.pdf
+[S2] Zambon — bula profissional, identificação e seções 4–6 (12/12/2023): https://databaseprodotti.zambon.com/sites/default/files/product_downloads/Bula%20do%20Profissional%20de%20Sa%C3%BAde%20-%20Monuril%20%281%29.pdf
+[S3] DOU — 31/03/2025, p. 219, expediente 0891893/24-5: https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=31%2F03%2F2025&jornal=515&pagina=219#page=1
+[S4] EMA — Anexo III, seção 4.2, granulado oral: https://www.ema.europa.eu/en/documents/referral/fosfomycin-article-31-referral-annex-iii_en.pdf
+[S5] EMA — decisão regulatória sobre as apresentações: https://www.ema.europa.eu/en/medicines/human/referrals/fosfomycin-containing-medicinal-products
+[S6] Anvisa — Listas A de referência e excluídos: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/lista-de-medicamentos-de-referencia
+[S7] NICE NG224 — 1.1.25–1.1.26, diferenciação entre ITU alta e baixa: https://www.nice.org.uk/guidance/ng224/chapter/Recommendations
+FICHA 211 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 223
 ```
 
