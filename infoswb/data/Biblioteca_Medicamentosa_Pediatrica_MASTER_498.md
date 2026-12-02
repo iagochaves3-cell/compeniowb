@@ -10054,26 +10054,37 @@ FICHA 216 / 498 • REVISÃO DOCUMENTAL • PÁGINA 228
 ```text
 217. Glicerina (Glicerol)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Constipação distal e
-impactação fecal
-retal
-Lactentes/crianças/adol
-escentes
-Via retal: 1 supositório pediátrico apropriado à faixa etária a cada 24
-h quando necessário; < 2 anos, apresentação de lactente; 2-12
-anos, infantil; > 12 anos, adulto. Duração curta; evitar > 7 dias
-consecutivos sem reavaliação. [S1]
-A massa por supositório varia: não intercambiar tamanhos. Não
-constitui tratamento completo da impactação proximal/extensa.
-MONITORIZAÇÃO E PRECAUÇÕES Não usar em suspeita de obstrução, abdome agudo,
-sangramento/inflamação retal; interromper se resistência à introdução ou dor.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 30)
-Alívio sintomático da constipação intestinal distal e impactação fecal (via retal).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Glicerol (aeped.es)
-FICHA 217 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Consulta profissional • sem cálculo ou prescrição automática.
+
+SUPOSITÓRIO RETAL • ALÍVIO SINTOMÁTICO
+Glicerol retal pode ser considerado para alívio pontual em casos selecionados. Não substitui avaliação da causa, um plano de desimpactação quando indicado ou a manutenção da constipação funcional. [1–4,9,10]
+O fabricante informa 0,92 g de glicerol por unidade na apresentação Granado Lactente (descrita como destinada a lactentes de até dois anos) e 1,55 g por unidade na Infantil (a partir de dois anos). São descrições do fabricante, não cortes universais por idade. As descrições se sobrepõem no limite de dois anos; não selecionar automaticamente nessa idade. Conferir o produto e a rotulagem física. Ambas são apresentadas pelo fabricante como medicamentos de notificação simplificada, não como registros sanitários individuais. A ficha não afirma vigência individual do produto ou disponibilidade. [1,3,4]
+No Formulário Nacional, valores dos moldes (massa da unidade formulada) não equivalem necessariamente à massa de glicerol de um produto comercial. Não intercambiar tamanhos, substituir por unidade adulta, fracionar ou converter em mL de enema só pela massa. A frequência diária e a regra 2–12 anos da ficha histórica não foram confirmadas para estes produtos brasileiros e não devem ser usadas como regra de prescrição. [1–4]
+
+ENEMA DE GLICERINA 12% • APRESENTAÇÃO NÃO INTERCAMBIÁVEL
+Solução 120 mg/mL é exclusivamente retal, não injetável, mesmo quando o excipiente é água para injetáveis ou o recipiente parece uma bolsa de infusão. Os volumes das embalagens não são doses. [5–8]
+Sanobiol, veiculado no site Cristália, Reg. MS 1.0139.0023: as bulas vinculadas descrevem uso adulto e restrito a hospitais. Não aplicar a posologia desse produto em pediatria. [5,6]
+Farmace: as bulas vinculadas descrevem uso adulto e pediátrico individualizado, mas não definem volume pediátrico por idade/peso que sustente automatização. A faixa geral de volumes não é dose pediátrica. Essa diferença de rotulagem não autoriza intercâmbio entre produtos ou uso domiciliar do enema. Confirme protocolo da unidade e indicação especializada. [7,8]
+
+CONSTIPAÇÃO FUNCIONAL E IMPACTAÇÃO FECAL
+ESPGHAN/NASPGHAN recomenda PEG como opção para constipação funcional; supositórios são opção em casos selecionados quando outras alternativas não são apropriadas ou eficazes. Enemas não são recomendados como rotina associada à manutenção. O NICE prioriza estratégia oral na desimpactação e reserva intervenções retais para falha dos tratamentos orais, com consentimento. Nenhuma dessas referências define dose pediátrica universal de glicerol retal nem autoriza volume de produto hospitalar para crianças. [9,10]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Não iniciar terapia retal em suspeita de obstrução ou abdome agudo, dor abdominal não esclarecida, ou sangramento retal sem avaliação. Distensão importante com vômitos, início desde o nascimento/primeiras semanas ou eliminação de mecônio após 48 horas em recém-nascido a termo exigem investigação, não uso rotineiro. Hipersensibilidade a componentes contraindica o produto. Não forçar introdução diante de dor ou resistência; reavaliar se houver sangramento, piora ou sintomas persistentes. Para enemas, conferir também restrições específicas da bula e o risco de desidratação. [1,5–10]
+
+FONTES DO ESQUEMA • REVISÃO 02/12/2026
+[1] Anvisa, lista de medicamentos de baixo risco sujeitos à notificação, item supositório de glicerina — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/notificados/arquivos/in-3-2009-lista-padronizada-de-medicamentos-sujeitos-a-notificacao-simplificada.pdf#page=67
+[2] Anvisa, Formulário Nacional, supositórios de glicerina — https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/formulario-nacional/arquivos/8065json-file-1#page=155
+[3] Granado, informação do fabricante: Lactente — https://www.granado.com.br/granado/supositorio-de-glicerina-granado-lactente
+[4] Granado, informação do fabricante: Infantil — https://www.granado.com.br/granado/supositorio-de-glicerina-granado-infantil
+[5] Sanobiol/Cristália, bula profissional — https://www.cristalia.com.br/produto/360/bula-profissional
+[6] Sanobiol/Cristália, bula do paciente — https://www.cristalia.com.br/produto/360/bula-paciente
+[7] Farmace, bula profissional — https://farmace.com.br/wp-content/uploads/2024/03/glicerina_12_profissional.pdf
+[8] Farmace, bula do paciente — https://farmace.com.br/wp-content/uploads/2024/03/glicerina_12_paciente.pdf
+[9] ESPGHAN/NASPGHAN, diretriz de constipação funcional, 2026 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13446596/
+[10] NICE CG99, guia completo: sinais de alarme e tratamento da impactação — https://www.nice.org.uk/guidance/cg99/evidence/full-guidance-pdf-245466253
+FICHA 217 / 498 • REVISÃO DOCUMENTAL • PÁGINA 229
 229
 ```
 
