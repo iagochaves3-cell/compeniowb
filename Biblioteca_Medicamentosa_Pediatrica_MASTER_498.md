@@ -10914,31 +10914,28 @@ FICHA 243 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 ## Ficha 244: Imunoglobulina Humana Antirrábica — página 256
 
 ```text
-244. Imunoglobulina Humana Antirrábica
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Profilaxia
-pós-exposição da
-raiva quando
-imunoglobulina
-indicada
-Todas as idades; não
-previamente imunizado
-Imunoglobulina HUMANA antirrábica 20 UI/kg, dose única. Infiltrar o
-máximo possível em/ao redor de todas as feridas; remanescente IM
-distante da vacina conforme CDC. Administrar no dia 0, ou até o 7º
-dia após primeira vacina. [S1]
-Não confundir com soro equino, cuja dose é diferente. Vacina e
-imunoglobulina em locais distintos.
-MONITORIZAÇÃO E PRECAUÇÕES Não exceder 20 UI/kg de rotina, nem aplicar na mesma
-seringa/local da vacina. Diluição depende do produto: usualmente SF; HyperRab 300 UI/mL requer SG
-5%. Feridas digitais: evitar pressão/isquemia. Completar vacinação e protocolo nacional de PEP.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
-Imunização passiva pós-exposição ao vírus da raiva em acidentes graves.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CDC - Rabies biologics, atualização agosto 2026 (cdc.gov)
-FICHA 244 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+244. Imunoglobulina Humana Antirrábica (IGHAR)
+PROFILAXIA PÓS-EXPOSIÇÃO • CONSULTA PROFISSIONAL • SEM CÁLCULO AUTOMÁTICO
+A indicação é definida pelo protocolo nacional e pela avaliação da exposição, do animal, das lesões, da vacinação anterior e da imunocompetência. Não é tratamento da raiva clínica nem substitui limpeza da lesão, vacinação indicada e encaminhamento à vigilância. Não é automaticamente indicada em toda mordedura. Em imunocomprometidos com exposição de risco, o CRIE prevê avaliação para IGHAR mesmo após vacinação anterior; não aplicar a exclusão de forma automática. [S1–S3]
+BRASIL • DOSE E TÉCNICA NO CONTEXTO DO CRIE
+Quando indicada, 20 UI/kg de imunoglobulina humana, uma vez, o mais cedo possível no início da profilaxia; se não administrada no início, o CRIE admite até a terceira dose de vacina (dia 7 do esquema, não sétimo dia após a agressão). Não repetir de rotina nem exceder a dose. Infiltrar dentro e ao redor das lesões a maior fração anatomicamente viável. O CRIE orienta administrar o remanescente por via IM em sítio separado e distante da vacina; nunca na mesma seringa ou no mesmo sítio. Em dedos ou espaços pequenos, infiltrar cautelosamente pelo risco de síndrome compartimental. Cenários de escassez têm orientação brasileira própria (NT 134/2022); não misturar com o esquema de rotina. [S1–S3]
+PRODUTO • IDENTIDADE E DILUENTE
+IGHAR humana não é soro antirrábico equino. A NT 35/2026 descreve o soro equino VINRAB; não transferir dose ou diluição para IGHAR. O manual CRIE descreve apresentação humana de 150 UI/mL, frasco de 2 mL (300 UI/frasco); conferir fabricante, lote e rótulo. O voto Anvisa CD 0275/2026 refere pleito de importação excepcional para o PNI de produto Kamada 300 UI/2 mL; não prova registro comercial ativo nem estoque local. O valor de 150 UI/mL não vale para todo produto. [S1, S4–S6]
+Em lesões múltiplas, o CRIE menciona diluição em soro fisiológico quando necessária, mas deve ser conferida para o produto efetivamente recebido. Nos EUA, o CDC e a bula FDA orientam glicose 5% para diluir especificamente HyperRAB 300 UI/mL, não soro fisiológico. Essa fonte estrangeira não comprova fornecimento no SUS e não se aplica ao KamRAB 150 UI/mL. Não liberar cálculo automático, preparo ou arredondamento sem identificação inequívoca e protocolo aplicável. [S1, S6–S8]
+MONITORIZAÇÃO E PRECAUÇÕES
+Investigar reação anafilática prévia ao produto. Infiltração cuidadosa em pequenos compartimentos, equipe apta a tratar hipersensibilidade e registro de fabricante, lote, dose e sítios. Conservar conforme a bula; o CRIE descreve 2–8 °C, sem congelamento. [S1, S6]
+INDICAÇÃO DO PDF-BASE • p. 33
+Imunização passiva pós-exposição ao vírus da raiva em acidentes graves; esta descrição histórica não é critério isolado de uso.
+FONTES DO ESQUEMA E ESCOPO • 03/12/2026
+[S1] MS, CRIE 6ª ed., cap. 13, pp. 114–115. https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2024/manual-dos-centros-de-referencia-para-imunobiologicos-especiais-6a-edicao#page=116
+[S2] MS, NT 8/2022, protocolo nacional. https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/copy_of_nota-tecnica-n-8_2022-cgzv_deidt_svs_ms.pdf/view
+[S3] MS, NT 134/2022, orientação de escassez. https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-134-2022-cgzv-deidt-svs-ms/view
+[S4] MS, NT Conjunta 35/2026, soro equino e técnica. https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-35-2026-cggi-cgici-dpni-cgzha-dedt-svsa-ms-e-cgzha-dedt-svsa-ms.pdf#page=4
+[S5] Anvisa, voto CD 0275/2026, escopo da importação. https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos-1/2026-1/cd-0275-2026-voto.pdf
+[S6] Health Canada, monografia profissional e informação ao paciente do KamRAB, jan. 2025, estrangeira. https://pdf.hres.ca/dpd_pm/00078241.PDF
+[S7] CDC, orientação por produto nos EUA. https://www.cdc.gov/rabies/hcp/clinical-care/biologics.html
+[S8] FDA, bula HyperRAB 300 UI/mL, estrangeira. https://www.fda.gov/media/191523/download
+FICHA 244 / 498 • REVISÃO DOCUMENTAL • 03/12/2026
 256
 ```
 
