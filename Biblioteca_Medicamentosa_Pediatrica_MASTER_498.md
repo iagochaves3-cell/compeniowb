@@ -10945,39 +10945,31 @@ FICHA 244 / 498 • REVISÃO DOCUMENTAL • 03/12/2026
 ## Ficha 245: Imunoglobulina Humana Antitetânica — página 257
 
 ```text
-245. Imunoglobulina Humana Antitetânica
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Profilaxia do tétano
-em ferimento de alto
-risco quando
-indicada
-Todas as idades,
-inclusive RN em risco
-Imunoglobulina humana antitetânica 250 UI IM, dose única, em local
-diferente da vacina. Indicação conforme tipo de ferida, doses
-vacinais, imunodepressão e risco neonatal. Limpeza/desbridamento
-e vacinação complementam a proteção. [S1]
-Tratamento de
-tétano manifesto,
-inclusive neonatal
-Todas as idades
-500 UI IM, dose única. Doses históricas de 3.000-6.000 UI podem
-constar de protocolos, porém CDC e nota brasileira 2025 indicam
-500 UI como tão eficaz e menos dolorosa. Não repetir sem indicação
-específica. [S1]
-Não neutraliza toxina já ligada às terminações nervosas; exige UTI,
-controle de espasmos e tratamento do foco.
-MONITORIZAÇÃO E PRECAUÇÕES Distinguir imunoglobulina HUMANA de soro antitetânico equino.
-Não usar apresentação IM por via EV/intratecal. Vigiar reação alérgica e atualizar vacinação, pois a
-doença não confere imunidade.
+245. Imunoglobulina Humana Antitetânica (IGHAT)
+Pediatria e neonatologia • referência clínica • sem cálculo automático
+
+APRESENTAÇÃO E UNIDADES
+O Manual dos CRIE descreve 250 UI totais por apresentação de 1 mL ou 2 mL. A quantidade em UI no frasco não é uma concentração em UI/mL. Confira apresentação, volume final da reconstituição se pertinente, concentração e via no produto disponível. Identificar somente “IGHAT” não determina o volume a administrar. Não confundir com soro antitetânico equino (SAT), imunoglobulina humana intravenosa inespecífica ou vacina.
+
+PROFILAXIA PÓS-EXPOSIÇÃO QUANDO INDICADA
+O Manual dos CRIE prevê 250 UI IM em dose única para crianças e adultos, em grupo muscular distinto do local da vacina quando ambos forem indicados. O tipo de lesão, as doses vacinais documentadas e a condição imunológica definem a conduta; a imunoglobulina não substitui a limpeza adequada, o desbridamento quando necessário nem a vacinação indicada. Imunodeprimidos com indicação de imunoprofilaxia devem receber IGHAT em vez de SAT segundo o CRIE. O manual prevê indicações próprias para recém-nascido em risco com mãe desconhecida ou inadequadamente vacinada e para prematuro com lesão potencialmente tetanogênica, independentemente da história vacinal materna. Não é profilaxia neonatal de rotina.
+
+TÉTANO CLÍNICO
+Tétano acidental e neonatal têm capítulos próprios no Guia de Vigilância em Saúde. O guia distingue dose terapêutica de 500 UI IM da profilática de 250 UI. Não aplicar exceções do capítulo de tétano acidental ao recém-nascido nem repetir a dose por conta do peso ou da persistência dos sintomas. Hospitalização e manejo do foco, via aérea e espasmos seguem protocolo assistencial; o guia neonatal orienta consulta ao CRIE regional. A imunoglobulina neutraliza toxina ainda não ligada, não reverte a toxina já fixada. A doença não substitui imunização.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Não administrar a apresentação IM por via EV ou intratecal. Anafilaxia à dose anterior é contraindicação descrita no Manual dos CRIE; a decisão em quadro de risco exige avaliação especializada. Conservar conforme bula e cadeia de frio; o Manual dos CRIE cita 2–8 °C, sem congelamento. Não foi confirmada uma bula brasileira atual para o produto de cada unidade; não inferir fabricante, estoque, volume retirável ou intercambialidade.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
-Profilaxia do tétano em ferimentos de alto risco e tratamento do tétano acidental e neonatal.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] SESAU-AL - Nota informativa 07/2025 (saude.al.gov.br)
-[S2] CDC - Clinical care of tetanus (cdc.gov)
-FICHA 245 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Profilaxia em ferimentos de alto risco e tratamento do tétano acidental e neonatal.
+
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+Manual dos CRIE, 6ª ed., §§8.2–8.8: https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2024/manual-dos-centros-de-referencia-para-imunobiologicos-especiais-6a-edicao#page=94
+Guia de Vigilância em Saúde, 6ª ed., tétano acidental: https://bvsms.saude.gov.br/bvs/publicacoes/guia_vigilancia_saude_6ed_v1.pdf#page=332
+Guia de Vigilância em Saúde, 6ª ed., tétano neonatal: https://bvsms.saude.gov.br/bvs/publicacoes/guia_vigilancia_saude_6ed_v1.pdf#page=341
+CDC, profilaxia após ferimentos (contexto dos EUA): https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
+CDC, tétano clínico (contexto dos EUA): https://www.cdc.gov/tetanus/hcp/clinical-care/index.html
+FICHA 245 / 498 • REFERÊNCIAS CLICÁVEIS
 257
 ```
 
