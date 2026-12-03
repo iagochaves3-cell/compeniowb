@@ -11287,39 +11287,29 @@ FICHA 251 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 ```text
 252. Insulina Lispro
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-DM - cobertura
-prandial e correção
-de hiperglicemia
-Crianças e
-adolescentes
-Lispro SC antes das refeições; dose prandial =
-carboidratos(g)/relação g/U; correção = (glicemia atual−alvo)/fator
-mg/dL por U, subtraindo insulina ativa. Administrar próximo da
-refeição, habitualmente 0-15 minutos antes; se necessário, logo
-após. Contínuo; sem máximo universal. [S1, S2]
-DM - bomba
-subcutânea contínua
-Crianças e
-adolescentes;
-equipamento
-compatível
-Usar lispro U100 compatível com a bomba. Programar basal em U/h
-e bolus por carboidratos/correção; estimativa inicial basal cerca de
-30-50% da dose diária, distribuída nas 24 h e ajustada por horário.
-Não existe taxa única pediátrica. [S1, S2]
-Não usar U200 nem misturas em bomba; interromper bomba sem
-reposição basal expõe à cetoacidose.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar glicose continuamente ou antes/depois das refeições.
-Necessidade cai com insuficiência renal/hepática. A precisão de meia unidade é útil em crianças
-pequenas.
+Diabetes mellitus: insulina prandial ultrarrápida para controle da hiperglicemia. Em DM1, integra um esquema basal-bolus ou a infusão subcutânea contínua por equipamento compatível. Não substitui a cobertura basal quando o tratamento é por injeções. Sem dose, alvo, fator de correção ou programação basal universais. [1–8]
+HUMALOG BRASIL • 100 UI/mL
+Refil: 3 mL = 300 UI por refil, para caneta reutilizável compatível; não confundir com caneta descartável. KwikPen brasileira: 3 mL = 300 UI por caneta; aplicação subcutânea, com incremento de 1 UI e faixa do seletor de 1 a 60 UI por aplicação. A capacidade do seletor não é um limite posológico. Esta caneta não aplica meia unidade. Não transferir líquido da caneta para seringa, bomba ou outro dispositivo. O dispositivo Junior KwikPen e as apresentações U200 de outros países não validam equivalência nem disponibilidade brasileira. [1–5,9]
+Idade: as bulas brasileiras de refil e KwikPen trazem uso pediátrico acima de 3 anos. A afirmação de que menores de 3 anos não foram estudados não altera o limite do cabeçalho; não liberar automaticamente pela idade exata de 3 anos nem extrapolar para neonatos. As bulas situam a aplicação subcutânea até 15 minutos antes da refeição ou, em situações especiais, imediatamente depois. Individualizar conforme plano da endocrinologia; considerar ingestão, glicemia, insulina ativa, exercício e risco de hipoglicemia. [1–5,7]
+Frasco-ampola 10 mL: não aplicar a ele as regras de uso do refil ou da caneta. A Lilly menciona risco de redução temporária de oferta, o que não demonstra estoque local ou cancelamento. Nesta revisão, os dois links de frasco no índice brasileiro da Lilly abriram bulas de Humulin N (NPH), não de Humalog. Confirme a bula exata e o registro da apresentação no Bulário antes de usar suas orientações de via, estabilidade ou preparo. A notificação de descontinuação de Mix 25/Mix 50, de 31/03/2026, refere-se às misturas com protamina, não ao Humalog simples. [6,10]
+CANETA, REFIL, BOMBA E VIA HOSPITALAR • NÃO INTERCAMBIÁVEIS
+Os cabeçalhos de refil e caneta identificam via subcutânea; o texto geral da seção de posologia também menciona lispro intravenosa sob supervisão. Essa menção não autoriza aplicar diretamente por via intravenosa com caneta ou refil. Para eventual preparo EV hospitalar, confirmar frasco, indicação, via e protocolo específicos; esta ficha não libera regime de cetoacidose, diluição ou bomba EV. Sem cálculo automático. Para bomba subcutânea, somente produto e reservatório expressamente compatíveis no manual e na bula aplicável. Não transferir insulinas concentradas ou suspensões com protamina para bomba. Falha de infusão exige plano de contingência individual, com monitorização de glicose e cetonas quando indicada. Não converter a antiga estimativa basal percentual em prescrição de bomba. [1–9]
+MONITORIZAÇÃO E PRECAUÇÕES
+Não usar durante episódio de hipoglicemia ou em caso de hipersensibilidade aos componentes. Rever monitorização com mudanças de dispositivo, insulina, ingestão ou função renal/hepática. Observar risco de hipoglicemia e, quando pertinente, hipocalemia. Alternar locais SC; não aplicar em área de lipodistrofia ou amiloidose cutânea. Refil e KwikPen em uso: 15–30 °C por até 28 dias conforme as bulas brasileiras; proteger de calor e luz, não congelar. Esse prazo não é o tempo de troca do reservatório de uma bomba. [1–5,7–8]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 34)
 Diabetes mellitus: cobertura prandial, correção de hiperglicemia e infusão subcutânea contínua por bomba.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Bula regulatória Humalog - lispro (medicines.org.uk)
-[S2] SBD 2026 - insulinoterapia no DM 1 (diretriz.diabetes.org.br)
-FICHA 252 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+FONTES DO ESQUEMA • CONFERÊNCIA 03/12/2026
+[1] Lilly Brasil, Humalog refil: bula do paciente, aprovação 10/12/2025. https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:711b285d-c2c9-473f-868d-160dc97585b8/renditions/original/as/Humalog%C2%AE_Refil_Bula_Paciente_2_.pdf?assetname=Humalog%C2%AE_Refil_Bula_Paciente_2_.pdf_NEW_TAB
+[2] Lilly Brasil, Humalog refil: bula profissional, aprovação 10/12/2025, §§ 1, 4–6 e 8. https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1eaaccf0-fb72-4190-9121-57772e234d76/renditions/original/as/Humalog%C2%AE_Refil_Bula_HCP_2_.pdf?assetname=Humalog%C2%AE_Refil_Bula_HCP_2_.pdf_NEW_TAB
+[3] Lilly Brasil, Humalog KwikPen: bula do paciente, aprovação 13/11/2025. https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:966315f0-4779-4777-856a-6b316e33e890/renditions/original/as/Humalog%C2%AE_Kwikpen_100UI_Bula_Paciente.pdf?assetname=Humalog%C2%AE_Kwikpen_100UI_Bula_Paciente.pdf_NEW_TAB
+[4] Lilly Brasil, Humalog KwikPen: bula profissional, aprovação 13/11/2025, §§ 1, 4–6 e 8. https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:fc49e5d5-9aa4-4328-93a6-ff53c9ce92b4/renditions/original/as/Humalog%C2%AE_Kwikpen_100UI_Bula_HCP.pdf?assetname=Humalog%C2%AE_Kwikpen_100UI_Bula_HCP.pdf_NEW_TAB
+[5] Lilly Brasil, Humalog KwikPen 100 UI/mL: instruções do dispositivo. https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9817deb6-e074-4f60-bf1e-8990e0328486/renditions/original/as/Humalog%C2%AE_Kwikpen_100UI_Uso_Paciente.pdf?assetname=Humalog%C2%AE_Kwikpen_100UI_Uso_Paciente.pdf_NEW_TAB
+[6] Lilly Brasil, avisos de fornecimento. https://www.lilly.com/br/medicamentos/disponiveis/avisos
+[7] SBD 2026, tratamento da criança com DM1. https://diretriz.diabetes.org.br/peculiaridades-do-tratamento-da-crianca-com-dm1/
+[8] ISPAD 2024, capítulo 16, tecnologia de administração de insulina. https://www.ispad.org/static/385aea98-9b80-4b58-b8ff9ca2eeb74eed/ICPCG-Chapter-16-2024.pdf
+[9] EMA, Humalog: apresentações e dispositivos europeus, não equivalentes a registro no Brasil. https://www.ema.europa.eu/en/documents/product-information/humalog-epar-product-information_en.pdf
+[10] Anvisa, Bulário Eletrônico. https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+FICHA 252 / 498 • REVISÃO DOCUMENTAL • SEM CÁLCULO AUTOMÁTICO
 264
 ```
 
