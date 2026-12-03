@@ -10821,36 +10821,25 @@ FICHA 239 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026 251
 ```text
 240. Imiglucerase
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Gaucher tipos 1 e 3 -
-manifestações não
-neurológicas
-Crianças/adolescentes
-Imiglucerase 15-60 U/kg EV a cada 2 semanas; início com 60 U/kg a
-cada 2 semanas quando doença significativa/óssea. 15 U/kg pode
-melhorar citopenias e organomegalia, sem eficácia óssea
-equivalente. Tratamento contínuo, ajustado às metas. Diluir em SF
-para 100-200 mL; primeira infusão ≤ 0,5 U/kg/min, seguintes ≤ 1
-U/kg/min. [S1]
-Gaucher tipo 3 -
-manifestações
-neurológicas
-Crianças/adolescentes
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não há esquema de imiglucerase comprovadamente eficaz para
-sintomas neurológicos; o regime acima visa manifestações
-sistêmicas. [S1]
-Não prometer reversão do acometimento neurológico.
-MONITORIZAÇÃO E PRECAUÇÕES Risco de reação à infusão/anafilaxia e anticorpos; monitorar
-hemograma, volume visceral, osso e crescimento. Reconstituição/filtro conforme bula, sem agitar.
-Ajustes de frequência/dose por centro de referência.
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Doença de Gaucher tipo 1 ou tipo 3 confirmada • manifestações sistêmicas
+A reposição enzimática trata manifestações não neurológicas significativas. No SUS, o PCDT de 2025, §7.2.4, recomenda iniciar 30 U/kg por infusão EV a cada 2 semanas em crianças menores de 12 anos e adolescentes menores de 19 anos que ainda não completaram o crescimento ósseo (avaliação radiográfica). Reserva 60 U/kg a cada 2 semanas para doença grave, com reavaliação semestral no centro de referência. O esquema inicial de 15 U/kg a cada 2 semanas desse PCDT é para adultos sem doença grave, não para iniciar tratamento pediátrico. Em menores de 4 anos, o PCDT contempla imiglucerase ou alfavelaglicerase conforme avaliação especializada e disponibilidade. [S1]
+A EMA relata que 15 U/kg a cada 2 semanas melhorou desfechos hematológicos e organomegalia, sem benefício ósseo demonstrado no esquema citado; não substitui o critério pediátrico do SUS. Os limites europeus de 0,5 U/kg/min nas infusões iniciais e 1 U/kg/min nas seguintes são máximos sob supervisão, não vazões em mL/h, nem metas de bomba. A documentação brasileira consultada registra infusão EV de 1 a 2 horas; prescritor e farmácia devem conferir a bula vigente do produto e o protocolo do serviço. Não combinar orientações de jurisdições diferentes para programar a infusão. [S2, S4]
+Gaucher tipo 3 • manifestações neurológicas
+A eficácia nos sintomas neurológicos não está estabelecida e não há esquema recomendado para esse desfecho. No PCDT, a resposta neurológica não orienta ajuste de dose. O tipo 2 não deve ser equiparado aos tipos 1 e 3 para fins de elegibilidade. [S1, S2]
+MONITORIZAÇÃO E PRECAUÇÕES
+Cerezyme 400 U: o material brasileiro do fabricante distingue 424 U no frasco, 10,2 mL de água estéril adicionada, 10,6 mL reconstituídos no frasco e 10,0 mL retirados contendo 400 U (40 U/mL). Separar concentração do frasco da concentração final da bolsa. A referência brasileira descreve SF 0,9% para volume final de 100 a 200 mL conforme a dose, não a adição de 100 a 200 mL ao medicamento. U expressa atividade enzimática; não converter em mg ou usar equivalências com outras enzimas. [S4, S5]
+Acompanhar resposta hematológica, visceral, óssea e crescimento; registrar produto e lote. Infusão requer supervisão e estrutura para tratar reações de hipersensibilidade; em reação grave, interromper e prestar assistência imediata. Considerar anticorpos anti-imiglucerase diante de suspeita de hipersensibilidade ou perda de resposta, conforme avaliação especializada. Não substituir o acompanhamento do centro de referência por esta ficha. [S1, S2, S4]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
-Terapia de reposição enzimática a longo prazo na doença de Gaucher tipos 1 e 3.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] EMA - Cerezyme, informação profissional (ema.europa.eu)
-FICHA 240 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Reposição enzimática de longo prazo na doença de Gaucher tipos 1 e 3; aplicar ao acometimento não neurológico conforme as fontes. Referência profissional, sem cálculo automático ou programação de bomba.
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[S1] Ministério da Saúde — PCDT Gaucher, Portaria nº 10/2025: https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-gaucher/view
+[S2] EMA — Cerezyme, §§4.1–4.4 e 6.6: https://www.ema.europa.eu/pt/documents/product-information/cerezyme-epar-product-information_pt.pdf
+[S3] Sanofi — acesso à bula digital: https://sm.far.br/akk
+[S4] Sanofi — guia profissional com bula incorporada, tabela de reconstituição e preparo: https://www.sanoficonecta.com.br/dam/jcr%3A1d1fda25-f1c4-4375-84cf-710399f5b5d5/manual_cerz_gaucher.pdf#page=22
+[S5] Sanofi — guia do paciente com bula incorporada: https://www.sanoficonecta.com.br/dam/jcr%3A387ee05e-29c4-4939-a356-f43bdbf1c528/manual_cerz_gaucher_paciente.pdf#page=8
+[S6] Anvisa — RE nº 2.871 de 23/07/2026, Cerezyme 400 U, processo 25351.190141/2019-74. A resolução documenta o ato; situação atual no cadastro não conferida diretamente: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8499&cod_modulo=293&link=S&numeroAto=00002871&orgao=RE%2FGGBIO%2FANVISA%2FMS&seqAto=000&tipo=RES&valorAno=2026
+FICHA 240 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 252
 ```
 
