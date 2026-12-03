@@ -11015,7 +11015,7 @@ FICHA 244 / 498 • REVISÃO DOCUMENTAL • 03/12/2026
 Pediatria e neonatologia • referência clínica • sem cálculo automático
 
 APRESENTAÇÃO E UNIDADES
-O Manual dos CRIE descreve 250 UI totais por apresentação de 1 mL ou 2 mL. A quantidade em UI no frasco não é uma concentração em UI/mL. Confira apresentação, volume final da reconstituição se pertinente, concentração e via no produto disponível. Identificar somente “IGHAT” não determina o volume a administrar. Não confundir com soro antitetânico equino (SAT), imunoglobulina humana intravenosa inespecífica ou vacina.
+O Manual dos CRIE descreve 250 UI totais por apresentação de 1 mL ou 2 mL. A quantidade em UI no frasco não é uma concentração em UI/mL. Confira apresentação, volume final da reconstituição se pertinente, concentração e via no produto disponível. Identificar somente “IGHAT” não determina o volume a administrar. Um produto documentado é Tetanogamma® (CSL Behring; registro 1.0151.0111 informado na bula), seringa preenchida de 1 mL, 250 UI totais, 250 UI/mL, pronta para aplicação exclusivamente IM. Não aplicar a concentração a outros frascos ou inferir que é o estoque da unidade. Não confundir com soro antitetânico equino (SAT), imunoglobulina humana intravenosa inespecífica ou vacina.
 
 PROFILAXIA PÓS-EXPOSIÇÃO QUANDO INDICADA
 O Manual dos CRIE prevê 250 UI IM em dose única para crianças e adultos, em grupo muscular distinto do local da vacina quando ambos forem indicados. O tipo de lesão, as doses vacinais documentadas e a condição imunológica definem a conduta; a imunoglobulina não substitui a limpeza adequada, o desbridamento quando necessário nem a vacinação indicada. Imunodeprimidos com indicação de imunoprofilaxia devem receber IGHAT em vez de SAT segundo o CRIE. O manual prevê indicações próprias para recém-nascido em risco com mãe desconhecida ou inadequadamente vacinada e para prematuro com lesão potencialmente tetanogênica, independentemente da história vacinal materna. Não é profilaxia neonatal de rotina.
@@ -11023,8 +11023,11 @@ O Manual dos CRIE prevê 250 UI IM em dose única para crianças e adultos, em g
 TÉTANO CLÍNICO
 Tétano acidental e neonatal têm capítulos próprios no Guia de Vigilância em Saúde. O guia distingue dose terapêutica de 500 UI IM da profilática de 250 UI. Não aplicar exceções do capítulo de tétano acidental ao recém-nascido nem repetir a dose por conta do peso ou da persistência dos sintomas. Hospitalização e manejo do foco, via aérea e espasmos seguem protocolo assistencial; o guia neonatal orienta consulta ao CRIE regional. A imunoglobulina neutraliza toxina ainda não ligada, não reverte a toxina já fixada. A doença não substitui imunização.
 
+DIVERGÊNCIA ENTRE BULA E GUIA NACIONAL
+As bulas brasileiras VP e VPS de Tetanogamma® aprovadas em 19/12/2025 descrevem 250 UI na profilaxia habitual e admitem 500 UI em exposições que a bula classifica como de risco muito elevado. Para tétano manifesto, elas descrevem 3.000–6.000 UI; o Guia de Vigilância apresenta 500 UI no quadro terapêutico. Isso é divergência de contexto e fonte, não uma faixa para escolha automática. Não aplicar o esquema de exceção da bula a recém-nascidos sem avaliação especializada. Confirme produto, indicação e protocolo vigente com CRIE/infectologia.
+
 MONITORIZAÇÃO E PRECAUÇÕES
-Não administrar a apresentação IM por via EV ou intratecal. Anafilaxia à dose anterior é contraindicação descrita no Manual dos CRIE; a decisão em quadro de risco exige avaliação especializada. Conservar conforme bula e cadeia de frio; o Manual dos CRIE cita 2–8 °C, sem congelamento. Não foi confirmada uma bula brasileira atual para o produto de cada unidade; não inferir fabricante, estoque, volume retirável ou intercambialidade.
+Não administrar a apresentação IM por via EV ou intratecal. Anafilaxia à dose anterior é contraindicação descrita no Manual dos CRIE; a decisão em quadro de risco exige avaliação especializada. Conservar conforme bula e cadeia de frio; o Manual dos CRIE cita 2–8 °C, sem congelamento. A bula de Tetanogamma® não confirma o produto em estoque na unidade, nem autoriza intercâmbio, conversão de qualquer frasco ou uso intravenoso daquela seringa.
 
 INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
 Profilaxia em ferimentos de alto risco e tratamento do tétano acidental e neonatal.
@@ -11035,6 +11038,8 @@ Guia de Vigilância em Saúde, 6ª ed., tétano acidental: https://bvsms.saude.g
 Guia de Vigilância em Saúde, 6ª ed., tétano neonatal: https://bvsms.saude.gov.br/bvs/publicacoes/guia_vigilancia_saude_6ed_v1.pdf#page=341
 CDC, profilaxia após ferimentos (contexto dos EUA): https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html
 CDC, tétano clínico (contexto dos EUA): https://www.cdc.gov/tetanus/hcp/clinical-care/index.html
+CSL Behring Brasil, Tetanogamma® · médico: https://labeling.cslbehring.com/pi/br/tetanogamma/pt/tetanogamma-bula-prof-saude.pdf
+CSL Behring Brasil, Tetanogamma® · paciente: https://labeling.cslbehring.com/pi/br/tetanogamma/pt/tetanogamma-bula-paciente.pdf
 FICHA 245 / 498 • REFERÊNCIAS CLICÁVEIS
 257
 ```
@@ -11045,59 +11050,45 @@ FICHA 245 / 498 • REFERÊNCIAS CLICÁVEIS
 ## Ficha 246: Imunoglobulina Humana Intravenosa — página 258
 
 ```text
-246. Imunoglobulina Humana Intravenosa
-(IGIV)
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Doença de Kawasaki
-Crianças
-IGIV 2 g/kg EV, dose TOTAL única; alternativa histórica: 0,4 g/kg/dia
-por 4-5 dias (total 1,6-2 g/kg). Infusão conforme produto,
-habitualmente prolongada em 8-12 h; associar tratamento
-anti-inflamatório/antiplaquetário do protocolo. Refratariedade exige
-reavaliação, não repetição automática. [S1, S3]
-Púrpura
-trombocitopênica
-imune
-Crianças com indicação
-de tratamento
-0,8-1 g/kg EV no dia 1, podendo repetir uma vez em até 3 dias;
-alternativa 0,4 g/kg/dia por 2-5 dias. Escolher pelo
-sangramento/necessidade de elevar plaquetas. [S1]
-Imunodeficiências
-primárias humorais
-Crianças
-Ataque 0,4-0,8 g/kg EV; manutenção 0,2-0,8 g/kg a cada 3-4
-semanas, ajustando infecções e IgG pré-infusão. Terapia contínua,
-individualizada. [S1]
-Síndrome de
-Guillain-Barré
-Crianças
-0,4 g/kg/dia EV por 5 dias (total 2 g/kg). Velocidade conforme
-produto e tolerância; monitorar respiração/autonomia. [S1]
-Síndrome
-inflamatória
-multissistêmica
-pediátrica (SIM-P)
-Pediatria hospitalizada
-IGIV 2 g/kg EV de dose TOTAL pelo peso ideal, máximo 100 g (ACR).
-Avaliar função ventricular e volume antes; na disfunção cardíaca,
-alternativa 1 g/kg/dia por 2 dias, mantendo teto total 100 g.
-Protocolo Le Bonheur permite dividir o total durante 24 h. Associar
-corticoide quando indicado. [S2, S4]
-MONITORIZAÇÃO E PRECAUÇÕES Infusão e diluente dependem da marca/concentração; não
-existe velocidade universal em mL/kg/h. Riscos: anafilaxia, hemólise, trombose, meningite asséptica
-e lesão renal. Monitorar PA, função renal, hidratação e reações; ajustar vacinas vivas após IGIV.
+246. Imunoglobulina Humana Intravenosa (IGIV)
+Pediatria • referência clínica e farmacêutica • sem cálculo automático
+
+APRESENTAÇÃO, INFUSÃO E UNIDADES
+Uma apresentação documentada é Sandoglobulina® Privigen® (CSL Behring; registro 1.0151.0120 informado na VPS), solução EV pronta a 100 mg/mL = 0,1 g/mL (10%), com prolina. A bula lista, entre as apresentações, 2,5 g/25 mL e 5 g/50 mL. Não transferir diluente, velocidade, limite ou contraindicação entre marcas, apresentações a 5% e 10%, nem entre produto EV e imunoglobulina humana subcutânea ou antitetânica. A disponibilidade local deve ser confirmada na embalagem e na farmácia.
+Para este produto, a VPS descreve, se necessária, diluição com igual volume de glicose a 5% para obter 50 mg/mL; o volume final inclui produto e diluente. A bula permite pós-enxágue da linha com SF, mas não misturar o produto com SF. Usar linha separada e conferir o preparo com a farmácia. Não automatizar volumes.
+A VPS descreve início de 0,3 mL/kg/h por aproximadamente 30 minutos, elevação gradual conforme tolerância até 4,8 mL/kg/h e exceção de até 7,2 mL/kg/h somente na reposição em imunodeficiência primária quando já tolerada. O PCDT de PTI descreve outra rampa em mL/kg/min; não transpor essa rampa para este produto. Tempo total previsto não é programação de bomba nem substitui limites por fase, concentração e tolerância.
+
+KAWASAKI
+AHA 2024: 2 g/kg de dose total, habitualmente em infusão única de 8–12 h; considerar infusão mais lenta em choque ou disfunção miocárdica e individualizar a base ponderal na obesidade. O esquema fracionado de 1,6–2 g/kg totais em 2–5 dias consta da bula do produto e não substitui a estratégia aguda preferida pela AHA. Tratamento adjuvante, refratariedade e nova infusão dependem de avaliação cardiológica/reumatológica; não repetir automaticamente.
+
+TROMBOCITOPENIA IMUNE (PTI)
+O PCDT nacional de 2026 distingue emergência hemorrágica da primeira linha não emergencial. Em crianças/adolescentes com indicação, a primeira linha descreve 0,8–1 g/kg no primeiro dia, com repetição por resposta e total de até 2 g/kg no ciclo, ou 400 mg/kg/dia durante 5 dias. O quadro separado de emergência prevê um ou dois dias e condição explícita para a segunda dose; não autoriza repetir toda dose a partir de um único número de plaquetas. A VPS do Privigen descreve outro intervalo de repetição e duração alternativa; não mesclar as duas referências. Avaliar sangramento, indicação e resposta com hematologia.
+
+REPOSIÇÃO NA IMUNODEFICIÊNCIA PRIMÁRIA
+Como referência de bula do Privigen, dose inicial de 0,4–0,8 g/kg, seguida de 0,2–0,8 g/kg a cada 3–4 semanas. A indicação e os ajustes por infecções, IgG pré-infusão e resposta dependem de imunologia e do protocolo aplicável. Não confundir reposição continuada com esquemas de imunomodulação ou transferir a exceção de velocidade.
+
+GUILLAIN–BARRÉ
+O PCDT descreve 0,4 g/kg/dia EV por 5 dias (2 g/kg ao final do curso) para pacientes elegíveis. A VPS registra experiência pediátrica limitada. Não converter o total para uma infusão única. Monitorizar função respiratória e instabilidade autonômica no ambiente indicado.
+
+SIM-P / MIS-C
+A referência internacional ACR v3 cita 2 g/kg no total pelo peso ideal, máximo 100 g, em casos hospitalizados pertinentes. Avaliar função ventricular e estado volêmico previamente; em disfunção cardíaca pode-se fracionar em dois dias, sem duplicar o total. A Nota Técnica de Belo Horizonte usa referência local própria e não deve ser fundida com a ACR. SIM-P não é indicação listada na VPS consultada; decisão especializada, sem cálculo automático ou inferência de registro brasileiro para essa finalidade.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir hipersensibilidade, riscos de trombose, hemólise, meningite asséptica, disfunção renal e sobrecarga circulatória. Confirmar hidratação adequada e, quando pertinente, função renal, vigilância de hemólise e monitorização durante e após a infusão conforme o produto e o serviço. Para Privigen, hiperprolinemia tipo I ou II é contraindicação da VPS; deficiência de IgA com anticorpos anti-IgA e histórico de hipersensibilidade exige conferência da bula. Vacinas vivas podem exigir ajuste de intervalo conforme dose, indicação e PNI. Não há rampa universal em mL/kg/h, nem conversão de protocolo válida para toda marca. Cálculo automático indisponível.
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 34)
-Doença de Kawasaki, púrpura trombocitopênica imune, imunodeficiências primárias, síndrome de
-Guillain-Barré, SIM-P associada à Covid-19 (off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Imunoglobulina EV (aeped.es)
-[S2] Le Bonheur Children’s Hospital - MIS-C guideline (lebonheur.org)
-[S3] RCH - Kawasaki disease (rch.org.au)
-[S4] ACR - Clinical Guidance MIS-C, versão 3,2022 (rcastoragev 2.blob.core.windows.net)
-FICHA 246 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Doença de Kawasaki, PTI, imunodeficiências primárias, síndrome de Guillain–Barré e SIM-P associada à Covid-19. O documento não comprova estoque ou registro para cada indicação.
+
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+CSL Behring Brasil · Sandoglobulina Privigen, profissional: https://labeling.cslbehring.com/pi/br/sandoglobulina-privigen/pt/sandoglobulina-privigen-bula-prof-saude.pdf
+CSL Behring Brasil · Sandoglobulina Privigen, paciente: https://labeling.cslbehring.com/pi/br/sandoglobulina-privigen/pt/sandoglobulina-privigen-bula-paciente.pdf
+AHA 2024 · Kawasaki, seção de tratamento: https://doi.org/10.1161/CIR.0000000000001295
+Ministério da Saúde · PCDT nacional de PTI 2026: https://www.gov.br/saude/pt-br/assuntos/pcdt/t/trombocitopenia-imune-primaria/view
+Ministério da Saúde · PCDT Guillain–Barré: https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sindrome-de-guillain-barre/view
+Ministério da Saúde · reposição na imunodeficiência primária: https://www.gov.br/saude/pt-br/assuntos/pcdt/i/imunodeficiencia-primaria-com-predominancia-de-defeitos-de-anticorpos-imunoglobulina-humana/view
+ACR · Guia MIS-C versão 3: https://doi.org/10.1002/art.42062
+Belo Horizonte · Nota Técnica 039/2020 atualizada em 2023, SIM-P: https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/saude/2023/nota-tecnica-covid-19-039_2020_-atualizada-04082023.pdf#page=6
+FICHA 246 / 498 • REFERÊNCIAS CLICÁVEIS
 258
 ```
 
