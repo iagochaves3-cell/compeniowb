@@ -10576,28 +10576,23 @@ FICHA 232 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 
 ```text
 233. Hidroxiquinolina + Trolamina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Amolecimento/remoç
-ão de tampão de
-cerume
-Adulto e pediátrico,
-conforme bula
-Solução otológica hidroxiquinolina 0,4 mg/mL + trolamina 140
-mg/mL: instilar 5 gotas no ouvido afetado, 3 vezes/dia. Manter
-ouvido voltado para cima por 5 min após aplicação. Duração
-conforme remoção/reavaliação; bula não fixa número de dias. [S1]
-Não exceder dose/frequência: segurança de doses maiores não
-estabelecida.
-MONITORIZAÇÃO E PRECAUÇÕES Não usar diante de perfuração timpânica, inflamação, secreção
-ou dor de ouvido sem avaliação. Evitar contato ocular e ingestão; possível dermatite. Confirmar
-integridade do tímpano antes de irrigação.
+INDICAÇÃO E APRESENTAÇÃO BRASILEIRA • CERUMIN®
+Solução exclusivamente otológica para remoção de tampão de cerume. Frasco conta-gotas de 8 mL, hidroxiquinolina 0,4 mg/mL + trolamina 140 mg/mL. Bulas Novartis VPS9/VP9, aprovadas em 16/09/2025; registro informado na bula 1.0068.1116. A consulta direta do status atual no registro Anvisa não retornou nesta revisão; a data é a da bula consultada, não nova confirmação cadastral. [S1, S2, S4]
+A hidroxiquinolina é quantificada como base livre; o borato se forma na formulação. O rótulo informa 31 gotas/mL para este frasco e 4,5 mg de trolamina por gota (arredondado). Não converter para outro gotejador, produto ou via. [S1]
+ESQUEMA DE BULA • REFERÊNCIA DOCUMENTAL
+A bula descreve 5 gotas no ouvido afetado, três vezes ao dia, com o ouvido voltado para cima por 5 minutos. Não fixa número de dias; 28 dias após abertura é prazo de validade do produto, não duração do tratamento. Não há segurança estabelecida para doses, frequências ou vias diferentes. [S1, S2]
+PEDIATRIA • DIFERENCIAR BULA E DIRETRIZ
+A bula descreve uso pediátrico, mas distingue estudos controlados com trolamina em adultos e maiores de 12 anos de dados de segurança em recém-nascidos e demais faixas pediátricas. Isso não demonstra eficácia neonatal isoladamente. A diretriz AAO-HNSF define como população-alvo pacientes com mais de 6 meses e desaconselha cerumenolíticos antes de 3 anos; também desaconselha cerumenolíticos e irrigação diante de membrana timpânica não íntegra. A diretriz não constitui restrição etária da bula brasileira. Não presumir elegibilidade em bebês ou na ausência de avaliação otológica. [S1, S3]
+MONITORIZAÇÃO E PRECAUÇÕES • SEGURANÇA E REAVALIAÇÃO
+Hipersensibilidade aos componentes é contraindicação de bula. Contém sulfito de sódio, associado a reações alérgicas em pessoas suscetíveis; dermatite é reação descrita. Dor, secreção, suspeita de perfuração, tubo de ventilação ou cirurgia otológica tornam necessária confirmação clínica antes de escolher a intervenção. Se a remoção não resolver os sintomas, reavaliar outras causas. Não usar como tratamento de infecção; não confundir ação de um componente com indicação aprovada do produto. [S1–S3]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 32)
-Remoção de rolha de cerume e limpeza do conduto auditivo externo.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Novartis - Cerumin, bula aprovada 16/09/2025 (cópia pública) (onepharma.com.br)
-FICHA 233 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Remoção de rolha de cerume e limpeza do conduto auditivo externo. Esta ficha não habilita prescrição ou cálculo automático.
+FONTES DO ESQUEMA • CONSULTA EM DEZEMBRO DE 2026
+[S1] Novartis, Cerumin, bula profissional VPS9: https://portal.novartis.com.br/medicamentos/wp-content/uploads/2021/10/Bula-CERUMIN-Solucao-Otologica-Medico.pdf
+[S2] Novartis, Cerumin, bula do paciente VP9: https://portal.novartis.com.br/medicamentos/wp-content/uploads/2021/10/Bula-CERUMIN-Solucao-Otologica-Paciente.pdf
+[S3] AAO-HNSF, diretriz de impactação de cerume, 2017: https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599816671491
+[S4] Anvisa, consulta do produto (atualização cadastral não confirmada): https://consultas.anvisa.gov.br/#/medicamentos/25351660134201241/
+FICHA 233 / 498 • REVISÃO DOCUMENTAL • PÁGINA 245
 245
 ```
 
