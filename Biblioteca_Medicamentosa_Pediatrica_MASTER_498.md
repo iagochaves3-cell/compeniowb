@@ -11192,28 +11192,24 @@ FICHA 250 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 ```text
 251. Insulina Glulisina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-DM - cobertura
-prandial
-DM 1 ≥4 anos
-SC até 15 minutos antes ou até 20 minutos após iniciar refeição.
-Dose = carboidratos da refeição (g) ÷ relação carboidrato/insulina
-individual; somar correção = (glicemia atual − alvo) ÷ fator de
-sensibilidade, descontando insulina ativa. Repetir nas refeições;
-contínuo, sem dose máxima universal. [S1, S2]
-Associar insulina basal. Relação e fator devem ser estabelecidos por
-perfil glicêmico; não há número fixo de U/kg por refeição seguro
-para toda criança.
-MONITORIZAÇÃO E PRECAUÇÕES Prevenir sobreposição de correções e hipoglicemia. Ajustar na
-disfunção renal/hepática e alteração alimentar. Evidência pediátrica de DM 2 não estabelecida na
-fonte do fabricante.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 34)
-Diabetes mellitus: cobertura prandial rápida a partir de 4 anos de idade.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Sanofi - Apidra: uso, idade e horário (apidra.com)
-[S2] SBD 2026 - tratamento do DM 1 no SUS (diretriz.diabetes.org.br)
-FICHA 251 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+DM1 • cobertura prandial subcutânea em esquema individualizado
+As bulas brasileiras de Apidra e Apidra SoloStar (Sanofi, Anvisa 1.8326.0343, 15/10/2026) indicam diabetes que requer insulina e trazem no cabeçalho “acima de 4 anos”. A VPS descreve estudo em pacientes de 4 a 17 anos com DM1 e ausência de estudo abaixo de 4 anos. Não converter esses enunciados em aprovação automática no dia em que completa 4 anos. A EMA indica a partir de 6 anos; a informação dos EUA e o ensaio não substituem a bula brasileira. Em 26 semanas, glulisina foi não inferior à lispro para HbA1c em DM1 em esquema basal-bolus (572 participantes; somente 9 de 4–5 anos). Isso não comprova equivalência universal de dose nem eficácia em DM2 pediátrico. [S1–S4]
+Momento da aplicação: no Brasil, a bula descreve até 15 minutos antes ou imediatamente após a refeição. Os 20 minutos após o início da refeição da bula dos EUA não devem aparecer como instrução brasileira. Em DM1, não substitui a insulina basal no esquema de múltiplas aplicações. Relação carboidrato/insulina, fator de sensibilidade, alvo e insulina ativa são parâmetros do plano individual, não números universais para bolus prandial ou corretivo. [S1, S2, S5]
+APRESENTAÇÕES E VIAS • produto, dispositivo e conteúdo nominal
+100 UI/mL. Frasco-ampola de 10 mL contém 1.000 UI; SoloStar preenchida de 3 mL contém 300 UI. A caneta é SC, com passos de 1 UI e 1 a 80 UI por aplicação conforme o dispositivo; essa faixa mecânica não é dose recomendada nem limite terapêutico. A bula também descreve refil avulso de 3 mL (300 UI), mas a Sanofi comunicou a descontinuação definitiva da apresentação em carpule em 2022. Não confundir refil avulso com caneta preenchida. Retomada de distribuição do frasco anunciada em 27/04/2026 não comprova estoque local ou status de cada apresentação. [S1, S6, S7]
+MONITORIZAÇÃO E PRECAUÇÕES
+Bomba SC contínua: somente frasco da apresentação compatível e equipamento aprovado para glulisina. A bula orienta trocar cateter e reservatório em no máximo 48 horas, respeitando também intervalos menores exigidos pelo equipamento; não misturar nem diluir na bomba. Planejar alternativa de administração e resposta à falha, pela possibilidade de hiperglicemia, cetose e cetoacidose. Conferir glicose, risco de hipoglicemia, função renal/hepática, mudança alimentar, atividade e doses recentes. [S1, S2, S5]
+Infusão EV: via descrita somente para o frasco, sob supervisão e protocolos hospitalares. A VPS descreve concentração final de 1 UI/mL em NaCl 0,9% em bolsa PVC com linha dedicada; dextrose e Ringer são incompatíveis para preparar essa infusão. Isso informa compatibilidade do preparado, não taxa EV, dose ou substituição automática da insulina prevista no protocolo de cetoacidose. Não usar caneta em via EV ou bomba. [S1]
+Consulta documental sem cálculo automático de bolus, taxa de bomba ou preparo EV.
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[S1] Sanofi Brasil — Apidra/Apidra SoloStar, VP e VPS aprovadas em 15/10/2026: https://sm.far.br/akq
+[S2] DailyMed — APIDRA, rotulagem dos EUA: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa
+[S3] EMA — Apidra, informações de produto: https://www.ema.europa.eu/en/documents/product-information/apidra-epar-product-information_en.pdf
+[S4] Philotheou et al., ensaio pediátrico de 26 semanas: https://pubmed.ncbi.nlm.nih.gov/21291333/
+[S5] SBD — insulinoterapia no DM1: https://diretriz.diabetes.org.br/insulinoterapia-no-diabetes-mellitus-tipo-1-dm1/
+[S6] Sanofi Brasil — descontinuação do carpule de 3 mL: https://www.sanofi.com.br/pt/noticias/informacoes-de-produtos/2022-10-14-descontinuacao-apidra
+[S7] Sanofi Brasil — retomada de distribuição do frasco-ampola em 27/04/2026: https://www.sanofi.com.br/pt/noticias/informacoes-de-produtos/2026-04-27-comunicado-sobre-o-abastecimento-de-apidra-insulina-glulisina-vial-frasco-ampola-solucao-injetavel-100ui-ml
+FICHA 251 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 263
 ```
 
