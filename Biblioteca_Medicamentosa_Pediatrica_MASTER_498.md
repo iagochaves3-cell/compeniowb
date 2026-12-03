@@ -10732,31 +10732,26 @@ FICHA 236 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 ```text
 237. Idarucizumabe
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Reversão urgente da
-dabigatrana em
-sangramento
-grave/cirurgia
-Indicação regulatória
-em ADULTOS
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não há dose pediátrica estabelecida: a informação EMA declara
-segurança/eficácia não estabelecidas < 18 anos. Em evento
-pediátrico, decisão de resgate por hematologia/toxicologia; não
-extrapolar automaticamente o regime adulto de 5 g. [S1]
-Indicação original explicitamente adulta, mantida para evitar uso
-pediátrico indevido.
-MONITORIZAÇÃO E PRECAUÇÕES Reverte dabigatrana, não heparinas ou inibidores Xa. Avaliar
-testes de coagulação, última dose e função renal. Risco trombótico reaparece após reversão; sorbitol
-é relevante em intolerância hereditária à frutose.
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Reversão urgente da dabigatrana • uso hospitalar adulto
+Praxbind é um reversor específico da dabigatrana em hemorragia não controlada ou com risco de morte e em cirurgia de emergência ou procedimento urgente quando há necessidade de reversão rápida. Não reverte heparinas, antagonistas da vitamina K ou inibidores do fator Xa. A Anvisa documenta a aprovação brasileira; as cópias consultadas da bula trazem registro 1.0367.0175 e uso adulto. A vigência do registro e a versão mais recente da bula profissional não foram confirmadas diretamente no Bulário nesta revisão.
+Apresentação EV pronta de 50 mg/mL, dois frascos de 50 mL. São 2,5 g por frasco e 5 g em 100 mL na dose total adulta; 50 mg/mL não é a massa por frasco. A bula profissional brasileira consultada descreve duas infusões consecutivas de 5 a 10 minutos cada ou administração em bolus EV. Não tratar dois frascos como duas doses completas; não misturar com outros medicamentos na mesma linha. Conferir a via e o preparo com a bula do produto disponível.
+Uma nova dose adulta de 5 g não é repetição programada. Na bula profissional brasileira consultada, considerar apenas com alteração de coagulação e novo sangramento relevante ou segundo procedimento urgente. A ficha europeia inclui cenário adicional em que ressangrar ameaçaria a vida com tempos de coagulação prolongados; manter os documentos separados. A ficha europeia não estabelece teto diário investigado.
+Crianças e adolescentes • evidência insuficiente
+A bula europeia não estabelece segurança e eficácia abaixo de 18 anos. O ensaio pediátrico NCT02815670 analisou um único participante tratado; seu protocolo experimental não define dose assistencial. Em emergência pediátrica, acionar hematologia/toxicologia e equipe de suporte. Não extrapolar os 5 g de adultos nem derivar dose por kg dessa apresentação. O RE-VERSE AD estudou 503 adultos, em coorte aberta sem comparador; não valida esquema pediátrico.
+MONITORIZAÇÃO E PRECAUÇÕES 
+Confirmar qual anticoagulante foi usado, última administração, função renal, gravidade e necessidade de controle do foco. Considerar dTT (tempo de trombina diluído), ECT (tempo de coagulação de ecarina) e TTPa conforme disponibilidade e contexto. O efeito anticoagulante pode reaparecer em até 24 horas; reavaliar hemostasia e exames se houver recorrência. O risco trombótico da doença de base volta após reversão; eventual retomada da anticoagulação exige estabilidade e hemostasia. A ficha europeia documenta 2 g de sorbitol por frasco, 4 g no esquema adulto; intolerância hereditária à frutose exige avaliação de risco-benefício e, se usado, monitorização intensificada. Suspender e tratar prontamente reação alérgica grave. A não incorporação nas decisões do SUS consultadas não é cancelamento de registro nem comprova estoque local. Ficha documental, sem cálculo automático.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
-Reversão urgente da anticoagulação por dabigatrana em hemorragias graves ou cirurgias de emergência
-(uso adulto).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] EMA - Praxbind, informação profissional (ema.europa.eu)
-FICHA 237 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Reversão hospitalar da dabigatrana em hemorragia grave ou cirurgia urgente, originalmente em adultos.
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[A] Anvisa • aprovação brasileira do Praxbind https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2018/medicamentos-para-cancer-e-hemorragias-aprovados
+[B] Boehringer • cópia da bula brasileira para paciente I25-01 https://storage.googleapis.com/retailon-publico/inteliger/bulas/Bulas_Tarja_Verm/PRAXBIND_103670175_paciente.pdf
+[C] Boehringer • cópia da bula brasileira profissional I23-01 https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Praxbind-Profissional-Consulta-Remedios.pdf
+[D] EMA • informação profissional e prospecto §§2, 4.2, 4.4, 5.1, 6.6 https://www.ema.europa.eu/en/documents/product-information/praxbind-epar-product-information_en.pdf
+[E] ClinicalTrials.gov • resultados NCT02815670 https://clinicaltrials.gov/study/NCT02815670?tab=results
+[F] Pollack et al. • RE-VERSE AD, coorte completa https://pubmed.ncbi.nlm.nih.gov/28693366/
+[G] Conitec • decisões de incorporação no SUS https://www.gov.br/conitec/pt-br/assuntos/avaliacao-de-tecnologias-em-saude/ordem-alfabetica-1/d
+FICHA 237 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 249
 ```
 
