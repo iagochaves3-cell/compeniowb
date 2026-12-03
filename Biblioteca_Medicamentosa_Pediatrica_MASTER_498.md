@@ -10852,40 +10852,26 @@ FICHA 241 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 ```text
 242. Imipramina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Enurese noturna,
-adjuvante
-temporário após
-avaliação
-≥ 6 anos
-Imipramina 25 mg VO cerca de 1 h antes de deitar; se resposta
-insuficiente após 1 semana: < 12 anos até 50 mg/noite; ≥ 12 anos
-até 75 mg/noite. Nunca exceder 2,5 mg/kg/dia nem 75 mg/dia. Para
-perda urinária no começo da noite, dividir 25 mg à tarde e dose
-remanescente à noite. Reavaliar benefício e tentar retirada gradual
-após período de controle. [S1]
-Depressão e
-transtorno do pânico
-- indicação adulta do
-original
-População pediátrica
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não transportar automaticamente os esquemas adultos. Depressão
-em adolescentes tem doses históricas de bula, mas
-indicação/segurança pediátrica e alternativas exigem psiquiatria;
-pânico pediátrico sem esquema validado nesta fonte. [S1]
-Uso de tricíclico requer decisão especializada; não é primeira
-escolha para depressão pediátrica.
-MONITORIZAÇÃO E PRECAUÇÕES ECG, PA/FC e interações antes/durante uso; risco de arritmia,
-retenção urinária, glaucoma, convulsão e toxicidade letal em sobredose. Dispensar quantidade
-segura; retirar gradualmente. Evitar IMAO.
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Enurese noturna refratária — não é primeira escolha. Excluir causa orgânica, identificar sintomas urinários diurnos e constipação, e avaliar alarme/desmopressina conforme o quadro. Considerar imipramina somente após avaliação especializada e resposta insuficiente ou inadequação de alternativas. A indicação de tratamento ativo aos 6 anos na ICCS não equivale a idade mínima para imipramina em todos os países. [S1, S6, S7]
+Brasil — Imipra, Cristália, cloridrato de imipramina 25 mg por comprimido revestido, via oral. A bula profissional descreve referência ponderal de 1,7 mg/kg/dia, com início na primeira semana de 25 mg/dia (5–8 anos), 25–50 mg/dia (9–12 anos) e 25–75 mg/dia (acima de 12 anos). Limites publicados por faixa: 30, 50 e 80 mg/dia, respectivamente; são tetos documentais, não doses-alvo. A própria bula diz “acima de 5 anos” na indicação, embora a tabela comece em 5; não resolver o caso de exatamente 5 anos por inferência. Comprimido não deve ser partido ou mastigado. Não arredondar para alcançar os tetos de 30 ou 80 mg. Via oral, em geral após o jantar na bula; eventual antecipação para 16 h é decisão especializada. Após resposta, a bula descreve 1–3 meses antes de redução gradual para manutenção. [S1, S2]
+EUA — DailyMed, produto distinto: início rotulado a partir dos 6 anos com 25 mg VO cerca de 1 h antes de deitar; após uma semana sem resposta satisfatória, 50 mg/noite nos menores de 12 anos e até 75 mg/noite acima de 12 anos. A redação desta bula deixa exatamente 12 anos sem faixa de titulação explícita. O limite ponderal nela é 2,5 mg/kg/dia; 75 mg/dia é o limite descrito para a escalada de enurese. Não importar automaticamente idade, hora, tetos ou apresentações dos EUA para o produto brasileiro. [S5]
+Depressão, pânico e dor crônica — indicações adultas na bula brasileira consultada. Não extrapolar a posologia ao paciente pediátrico. A menção de dose para adolescentes em rotulagem estrangeira para depressão não autoriza essa indicação no Brasil. [S1, S5]
+MONITORIZAÇÃO E PRECAUÇÕES
+Rever história cardíaca, pressão, frequência, interações e necessidade de ECG conforme risco e protocolo. Alergia a tricíclicos, uso concomitante de IMAO e infarto recente exigem verificação das contraindicações em bula. Atenção a distúrbio de condução/QT, glaucoma de ângulo fechado, retenção urinária, convulsões e insuficiência renal/hepática. Não associar anticolinérgico para enurese segundo NICE. Em cursos repetidos, NICE orienta revisão trimestral e retirada gradual. Dispensar a menor quantidade necessária, manter longe de crianças e procurar emergência imediatamente se houver suspeita de ingestão indevida; sobredose pode ser fatal. [S1, S2, S5, S6]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
 Enurese noturna refratária (acima de 5 anos); depressão e transtornos de pânico em adultos.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] FDA/DailyMed - Imipramine hydrochloride (dailymed.nlm.nih.gov)
-FICHA 242 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+REGISTRO, APRESENTAÇÃO E LIMITES
+Imipra consta nas bulas Cristália sob registro 1.0298.0023; isso não substitui consulta atual da apresentação no cadastro Anvisa. Tofranil Aspen tem registro cancelado segundo as fontes consultadas; não usar o produto histórico como apresentação ativa. Não presumir disponibilidade brasileira de 10 ou 50 mg pelas bulas estrangeiras. Ficha documental sem cálculo automático: idade limítrofe, dose administrável e escolha do produto exigem conferência individual. [S1–S5]
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[S1] Cristália — Imipra, bula profissional, identificação, indicações, contraindicações, advertências e posologia. https://www.cristalia.com.br/index.php/produto/109/bula-profissional
+[S2] Cristália — Imipra, bula do paciente aprovada em 11/06/2026. https://www.cristalia.com.br/produto/109/bula-paciente
+[S3] Anvisa — exclusão da lista A do Tofranil Aspen 25 mg por cancelamento do registro. https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-excluidos-05022025.pdf/@@download/file#page=23
+[S4] Aspen — comunicado de cancelamento de Tofranil 10 e 25 mg. https://www.aspenpharma.com.br/home/comunicados-de-reativacao-de-comercializacao-desabastecimento-temporario-e-descontinuacao-de-produtos/
+[S5] DailyMed — rotulagem dos EUA, ANDA040903, seções de enurese, segurança e apresentações. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=490263ce-b4d2-428a-87da-fcd07f85499a
+[S6] NICE CG111 — enurese, seção 1.14, tratamento com imipramina. https://www.nice.org.uk/guidance/cg111/resources/bedwetting-in-under-19s-35109384397765#page=28
+[S7] ICCS — atualização de padronização, PMID 32278657. https://pubmed.ncbi.nlm.nih.gov/32278657/
+FICHA 242 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 254
 ```
 
