@@ -11186,43 +11186,36 @@ FICHA 248 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 
 ```text
 249. Insulina Degludeca
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-DM 1: início de
-insulina basal
-≥ 1 ano
-Degludeca SC uma vez/dia no mesmo horário. Em virgem de
-insulina, estimar dose inicial TOTAL de todas as insulinas em 0,2-0,4
-U/kg/dia; atribuir aproximadamente 1/3-1/2 à degludeca e o restante
-às refeições com insulina rápida. Ajustar individualmente; uso
-contínuo. [S1]
-DM 1/DM 2: troca de
-basal prévia
-≥ 1 ano
-Iniciar degludeca em 80% da dose DIÁRIA total anterior de insulina
-basal longa/intermediária, SC uma vez/dia. Rever glicemias;
-aumentos preferencialmente a cada 3-4 dias. [S1]
-DM 2: início de basal
-sem insulina prévia
-Pediatria ≥ 1 ano,
-necessidade individual
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Bula FDA traz 10 U SC uma vez/dia como início em DM 2, mas a
-escolha pediátrica precisa considerar peso, glicemia, cetose e
-tratamento concomitante. Dose fixa não deve ser aplicada
-automaticamente a criança pequena. [S1]
-Evidência pediátrica de DM 2 é extrapolada; endocrinologia ajusta
-início e titulação.
-MONITORIZAÇÃO E PRECAUÇÕES Não administrar EV, em bomba, diluir ou misturar. U100/U200:
-caneta já mostra unidades, sem conversão; nunca aspirar conteúdo da caneta com seringa. Monitorar
-hipoglicemia, função renal/hepática; não usar para cetoacidose.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 34)
-Controle glicêmico basal no diabetes mellitus tipo 1 (a partir de 1 ano) e tipo 2.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] FDA/DailyMed - Tresiba (dailymed.nlm.nih.gov)
-FICHA 249 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+ESQUEMAS POR INDICAÇÃO E POPULAÇÃO
+Pediatria • consulta clínica e farmacêutica • sem cálculo automático
+
+BRASIL — APRESENTAÇÕES DOCUMENTADAS
+Tresiba® 100 U/mL: FlexTouch® é uma caneta preenchida; Penfill® é um carpule para aplicador compatível. Cada 3 mL contém 300 unidades no total, não a dose por aplicação. A caneta FlexTouch 100 U/mL seleciona unidades inteiras de 1 a 80, limite do dispositivo e não teto terapêutico. Não converter em mg, não contar cliques, não aspirar da caneta com seringa e não usar cartucho em dispositivo não confirmado. A bula europeia descreve uma caneta de 200 U/mL, com incrementos de 2 unidades; isto é referência estrangeira, não comprovação de disponibilidade ou registro vigente dessa apresentação no Brasil. Em canetas apropriadas, ler diretamente o número de unidades selecionadas; não duplicar ou reduzir essa leitura com base apenas em U/mL.
+
+DIABETES TIPO 1 — BASAL, NÃO CORREÇÃO
+Degludeca é insulina basal prolongada, por via subcutânea, em geral uma vez ao dia em horário consistente, associada à insulina prandial no DM1. Não substitui o bolus de refeição, a correção com insulina de ação rápida nem a insulina EV prevista no protocolo da cetoacidose. Na bula profissional brasileira consultada, a seção pediátrica descreve uso acima de 1 ano e relata ausência de experiência abaixo de 1 ano. A redação europeia inclui a partir de 1 ano. A fronteira exata não vira autorização automática nesta ficha; confirmar bula vigente da apresentação com a equipe. Não extrapolar para neonatos. O esquema inicial e sua fração basal dependem de idade, fase clínica, glicemias, sensibilidade, ingestão e risco de hipoglicemia. Não adotar um fator único por peso.
+
+TROCA DE BASAL, TITULAÇÃO E DOSE ESQUECIDA
+A VPS brasileira orienta considerar redução de 20% a partir da basal anterior no DM1 (incluindo o componente basal da bomba) e, na seção pediátrica, ajuste individual de basal e bolus para reduzir risco de hipoglicemia. No DM2, descreve condições específicas que podem justificar considerar redução, não uma regra fixa de 80% para todas as trocas. Não usar a dose diária total de basal mais bolus como denominador da troca. Conferir tipo, concentração e horário da última basal, glicemias, hipoglicemias, função renal/hepática e plano de seguimento. O equilíbrio farmacocinético leva alguns dias; evitar titulação reativa a uma medida isolada. O intervalo mínimo de 8 horas descrito para flexibilidade de horário não é orientação rotineira para ajustar o horário de crianças: a bula europeia explicita falta de experiência pediátrica nessa flexibilização. Não duplicar doses; se houver atraso ou esquecimento, seguir o plano individual, contatar a equipe e intensificar a monitorização conforme orientação.
+
+DIABETES TIPO 2 EM JOVENS
+Indicação e necessidade de insulina dependem de gravidade, cetose/acidose, controle glicêmico e terapêutica associada. Os 10 U de início citados na seção geral de DM2 das bulas não são uma dose automática para crianças. Seguir protocolo pediátrico e avaliação especializada. Suspeita de cetoacidose ou estado hiperosmolar exige fluxo hospitalar próprio; não iniciar nem ajustar degludeca como medida de resgate. O PCDT do SUS é referência de acesso/tratamento, não demonstra estoque local ou disponibilidade de uma marca específica.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Não administrar por via EV ou IM, não usar em bomba, não diluir nem misturar a outras insulinas. Conferir glicemias de jejum, tendência no sensor quando disponível, hipoglicemias noturnas e cuidados durante doenças. Intensificar monitorização durante a transferência e em disfunção renal ou hepática. A ação longa pode prolongar recuperação de hipoglicemia; manter plano orientado de reconhecimento e tratamento. Contraindicada em caso de hipersensibilidade. Alternar locais, evitar áreas com lipodistrofia ou amiloidose e não compartilhar dispositivos. Armazenamento, prazo após abertura e inspeção da solução devem seguir a bula da apresentação; não congelar.
+
+INDICAÇÕES DO PDF-BASE (p. 34; registro histórico)
+O documento-base listava DM1 e DM2, com estimativas de início e regra de 80% da basal prévia. Esses dados não são uma dose inicial, teto ou percentual aplicável a toda criança. A revisão diferencia a orientação da VPS brasileira e os limites de extrapolação.
+
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[S1] Novo Nordisk Brasil • VPS Tresiba FlexTouch e Penfill, v2 SmPC 14/10/2024, seção 8: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/Tresiba_Penfill_100U_Bula_do_Profissional.pdf#page=15
+[S2] Novo Nordisk Brasil • VP FlexTouch 100 U/mL: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Tresiba_Flex_Touch_100U_Bula_Paciente.pdf#page=1
+[S3] Novo Nordisk Brasil • VP Penfill 100 U/mL: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Tresiba_Penfill_100U_Bula_Paciente.pdf#page=1
+[S4] EMA • bula europeia, apresentações e limites de flexibilidade pediátrica: https://www.ema.europa.eu/en/documents/product-information/tresiba-epar-product-information_en.pdf#page=3
+[S5] ISPAD 2024 • insulinoterapia em crianças e adolescentes: https://doi.org/10.1159/000543169
+[S6] ISPAD 2024 • DM2 em crianças e adolescentes: https://pmc.ncbi.nlm.nih.gov/articles/PMC11854986/
+[S7] Ministério da Saúde • PCDT do Diabete Melito Tipo 1: https://www.gov.br/saude/pt-br/assuntos/pcdt/d/diabete-melito-tipo-1/view
+FICHA 249 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 261
 ```
 
