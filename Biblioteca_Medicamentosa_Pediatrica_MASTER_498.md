@@ -10764,27 +10764,23 @@ FICHA 238 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026 250
 ```text
 239. Iloprosta
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hipertensão arterial
-pulmonar avançada
-Lactentes, crianças e
-adolescentes
-Iloprosta inalatória: iniciar 2,5 mcg/dose; aumentar a 5 mcg/dose
-conforme resposta/tolerância, 6-9 vezes/dia. Doses referem-se à
-quantidade entregue pelo nebulizador específico. Usual máximo
-correspondente: 45 mcg/dia. Tratamento contínuo; reavaliação
-hemodinâmica especializada. [S1]
-Off-label pediátrico. AEP relata até 100 mcg/dia em literatura, que
-não é teto seguro estabelecido nem recomendação rotineira.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar hipotensão, síncope, hemoptise e broncoespasmo.
-Edema pulmonar pode indicar doença veno-oclusiva; interromper/investigar. Evitar interrupção
-inadvertida na doença grave.
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Hipertensão arterial pulmonar (HAP)
+Uso pediátrico fora da bula consultada, reservado à avaliação de centro especializado. A bula brasileira de Ventavis identifica uso adulto para HAP do grupo 1, classes funcionais III/IV. O registro 1.7056.0076 consta nos dizeres legais da bula do paciente, aprovada em 17/09/2025. Não foi confirmado diretamente o status atual da apresentação no cadastro Anvisa; versão profissional histórica VE0221-CCDS13, sem alegação de ser a vigente. [S1–S3]
+Ventavis, Bayer: solução para inalação pela boca por nebulização, 10 mcg/mL de iloprosta, ampola de 1 mL (10 mcg de iloprosta, equivalentes a 13 mcg do sal trometamol por ampola). Não é via oral por ingestão ou EV. A ampola inteira abastece o nebulizador conforme a bula, não equivale à dose entregue no bocal. Usar ampola nova por sessão; não fracionar a carga com base nos microgramas entregues, não reutilizar sobra nem misturar com outros medicamentos. [S1, S2]
+Referência de adultos, não dose pediátrica: 2,5 mcg entregues inicialmente; conforme tolerância, 5 mcg por sessão, 6 a 9 sessões/dia. O máximo de 45 mcg/dia descrito no PCDT corresponde à massa entregue (5 × 9), não a 45 mcg presentes nas ampolas nem a um teto pediátrico. O PCDT brasileiro descreve um contexto de equipamento diferente do da EMA, que especifica nebulizador dosimétrico. Não presumir equivalência entre equipamentos, interfaces, concentrações ou massas entregues. Verificar modelo e instruções do produto com a equipe responsável. [S1–S4]
+Os estudos pediátricos pequenos não estabelecem um esquema universal: Ivy et al. estudaram 22 pacientes de 4,5 a 17,7 anos e observaram broncoconstrição aguda em parte dos pacientes; outra coorte retrospectiva teve 22 crianças, com mediana de 2,6 anos. Não extrapolar para neonatos, outras formas de hipertensão pulmonar ou ventilação mecânica. O teto de 100 mcg/dia citado historicamente não fica como recomendação. Sem cálculo automático de dose, volume a aspirar ou programação do nebulizador. [S5, S6]
+MONITORIZAÇÃO E PRECAUÇÕES Monitorar pressão arterial, tolerância respiratória e saturação, sobretudo no início ou ajuste. Síncope, broncoespasmo, hemoptise ou edema pulmonar novo exigem reavaliação imediata; investigar doença veno-oclusiva diante de edema. Conferir risco hemorrágico e interação com anticoagulantes, antiagregantes e vasodilatadores. A bula descreve contraindicações como sangramento relevante, doença veno-oclusiva e determinados contextos cardiovasculares; consultar a lista completa. Não aplicar limiar pressórico ou ajustes hepáticos/renais de adultos como regra pediátrica. [S1–S3, S5]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
 Tratamento da hipertensão arterial pulmonar em classes funcionais avançadas.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Iloprosta (aeped.es)
-FICHA 239 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[S1] Bayer: bula brasileira do paciente, 0925-VV-LAB-100425-CCDS13. https://www.bulario.bayer.com.br/bulas/ventavis
+[S2] Bayer: bula brasileira profissional, VE0221-CCDS13 (cópia histórica). https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Ventavis-Profissional-Consulta-Remedios.pdf
+[S3] Ministério da Saúde: PCDT de Hipertensão Pulmonar, §§7.4–8.1. https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hipertensao-pulmonar/view
+[S4] EMA: Ventavis, documentação regulatória europeia. https://www.ema.europa.eu/en/medicines/human/EPAR/ventavis
+[S5] Ivy et al., estudo pediátrico. https://pubmed.ncbi.nlm.nih.gov/18191742/
+[S6] Coorte pediátrica retrospectiva. https://pubmed.ncbi.nlm.nih.gov/24729548/
+FICHA 239 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026 251
 251
 ```
 
