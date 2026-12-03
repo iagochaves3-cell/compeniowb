@@ -10699,35 +10699,28 @@ FICHA 235 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 ```text
 236. Ibuprofeno
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Febre e dor
-leve/moderada
-≥ 6 meses
-5-10 mg/kg/dose VO a cada 6-8 h se necessário; máximo 40
-mg/kg/dia, sem exceder 400 mg/dose para analgesia habitual (bula BR de gotas, <12 anos: máx. 200 mg/dose e 800 mg/dia; doses acima desses limites nessa faixa etária são off label). Usar
-menor duração eficaz, reavaliando febre persistente e causa da dor.
-[S1]
-Fechamento de
-canal arterial
-Prematuros,
-apresentação EV
-neonatal
-Ciclo de 3 doses EV, a cada 24 h: 10 mg/kg na primeira, depois 5
-mg/kg na segunda e terceira. Infundir cada dose em 15 min; iniciar
-após primeiras 6 h de vida quando indicado. Segundo ciclo pode ser
-considerado se persistência/reabertura após reavaliação. [S1]
-Bula BR (Neoprofen): 500-1.000 g e IG ≤30 sem; fora disso, off label. NÃO usar Proinflac (adulto/>12 anos). Não intercambiar mg de ibuprofeno com massa do sal; suspender
-doses subsequentes se oligúria/anúria.
-MONITORIZAÇÃO E PRECAUÇÕES Evitar desidratação, insuficiência renal, sangramento, trombocitopenia/coagulopatia, infecção grave não tratada, hiperbilirrubinemia acentuada, NEC e
-cardiopatia ducto-dependente. Via oral: contraindicado em suspeita de dengue, em hipersensibilidade a AAS/AINE (asma, urticária, angioedema) e em úlcera/sangramento GI ativo. Não associar outros AINE. Monitorar diurese, plaquetas, creatinina e
-ecocardiograma no prematuro.
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Febre e dor leve a moderada • via oral, apresentação específica
+Ibuvix (Geolab, registro de bula 1.5423.0133; VP/VPS V.03 de 12/2024). A suspensão oral de 50 mg/mL em frasco de 30 mL contém 5 mg por gota; a de 100 mg/mL em frasco de 20 mL contém 10 mg por gota. O fabricante informa 10 gotas/mL para esses dois gotejadores; não transferir o fator para outros produtos.
+As bulas trazem “acima de 6 meses” na identificação e “a partir de 6 meses” na posologia. Não aplicar a menores de 6 meses nem resolver automaticamente a redação divergente na idade exata. A suspensão de 50 mg/mL descreve 1 a 2 gotas/kg por administração, com intervalo de 6 a 8 horas. Para menores de 12 anos, a bula limita a 40 gotas (200 mg) por dose e 160 gotas (800 mg) em 24 horas.
+Na suspensão de 100 mg/mL, o texto da VPS descreve 1 gota/kg por administração, a cada 6 a 8 horas, e limite de 20 gotas por dose; o quadro da febre baixa apresenta quantidades menores. A VPS e a VP citam 20 gotas (200 mg) por dose e 80 gotas (800 mg) em 24 horas no trecho para crianças acima de 30 kg. Não usar o teto genérico anterior de 400 mg por dose para estes frascos. Nem o teto nem a temperatura isolada determinam a dose; não automatizar divergências entre texto, quadro e arredondamento de gotas.
+Persistência do canal arterial hemodinamicamente significativa • UTIN
+Pedea (EMA): solução EV de 5 mg/mL; 2 mL contêm 10 mg. A autorização europeia se refere a prematuros com idade gestacional inferior a 34 semanas, monitorizados por neonatologista. Quando indicado, a ficha técnica descreve três doses EV com 24 horas de intervalo, 10 mg/kg na primeira e 5 mg/kg nas duas seguintes, em infusão de 15 minutos. A menção a administrar após as primeiras 6 horas de vida é uma condição da ficha técnica, não uma recomendação de tratamento precoce. Se houver anúria ou oligúria manifesta após dose, adiar a seguinte até normalizar a diurese. Persistência após 48 horas da última infusão ou reabertura exige reavaliação antes de qualquer segundo ciclo.
+NeoProfen (EUA): ibuprofeno lisina 17,1 mg/mL, equivalente a 10 mg/mL de ibuprofeno; a indicação norte-americana se refere a prematuros de 500 a 1.500 g e até 32 semanas quando o manejo clínico usual é ineficaz. Não confundir massa do sal com dose de ibuprofeno nem importar os volumes do Pedea ou as apresentações orais. Registro brasileiro atual das apresentações EV não confirmado nesta revisão.
+Na orientação da AAP (2025), não se recomenda fechamento farmacológico profilático ou fechamento precoce de rotina antes de 14 dias. A escolha de tratamento dirigido depende do ecocardiograma e da avaliação do prematuro; evidência insuficiente para impor uma estratégia depois de duas semanas. No estudo Baby-OSCAR, tratamento seletivo precoce não reduziu o desfecho combinado de morte ou displasia broncopulmonar moderada/grave no grupo estudado. Não generalizar para toda situação tardia ou de resgate.
+MONITORIZAÇÃO E PRECAUÇÕES 
+Oral: não usar na suspeita de dengue. Avaliar desidratação, função renal, história de sangramento/úlcera e hipersensibilidade a AINEs; evitar associação a outro AINE. Investigar piora ou persistência dos sintomas. Neonatal: confirmar repercussão ao ecocardiograma e excluir cardiopatia ducto-dependente; considerar infecção potencialmente fatal, enterocolite necrosante conhecida ou suspeita, hemorragia ativa, trombocitopenia/coagulopatia e insuficiência renal importante. Acompanhar diurese, creatinina, sangramento, plaquetas, tolerância gastrointestinal e bilirrubina no contexto da UTIN. Ficha documental, sem cálculo automático de dose, gotas ou infusão.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
-Febre e dor leve a moderada (gotas e suspensões contraindicadas abaixo de 6 meses); fechamento do
-canal arterial em prematuros (formulação intravenosa neonatal IV).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Ibuprofeno (aeped.es)
-FICHA 236 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Febre e dor leve a moderada; fechamento do canal arterial em prematuros com apresentação neonatal específica.
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[A] Geolab • Ibuvix VPS V.03, composição e posologia https://www.geolab.com.br/wp-content/uploads/2025/11/bula_1767732808906.pdf
+[B] Geolab • Ibuvix VP V.03, orientações e quadros por concentração https://www.geolab.com.br/wp-content/uploads/2025/11/bula_1767732799930.pdf
+[C] EMA • Pedea, ficha técnica §§2 e 4 https://www.ema.europa.eu/pt/documents/product-information/pedea-epar-product-information_pt.pdf
+[D] DailyMed • NeoProfen, informações de prescrição dos EUA https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f5ede6f-b0b7-4fc8-969e-652f60ead047
+[E] AAP • relatório clínico sobre canal arterial em prematuros, 2025 https://publications.aap.org/pediatrics/article/155/5/e2025071425/201674/Patent-Ductus-Arteriosus-in-Preterm-Infants
+[F] Baby-OSCAR • ensaio randomizado de tratamento precoce https://www.nejm.org/doi/full/10.1056/NEJMoa2305582
+[G] Ministério da Saúde • Dengue: diagnóstico e manejo clínico https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view
+FICHA 236 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 248
 ```
 
