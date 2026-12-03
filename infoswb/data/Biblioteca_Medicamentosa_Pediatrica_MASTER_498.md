@@ -10669,42 +10669,27 @@ FICHA 233 / 498 • REVISÃO DOCUMENTAL • PÁGINA 245
 
 ```text
 234. Hidroxizina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Prurido, urticária e
-dermatites
-pruriginosas
-≥ 12 meses conforme
-formulação
-Hidroxizina VO 1-2 mg/kg/DIA divididos em 2-3 tomadas. Máximo 2
-mg/kg/dia se ≤ 40 kg; se > 40 kg, máximo 100 mg/dia. Menor dose e
-duração eficazes; reavaliar sintomas. [S1]
-Sedação/premedicaç
-ão
-Crianças, ambiente
-supervisionado
-0,6 mg/kg VO, dose única cerca de 1 h antes do procedimento; pode
-haver dose de 0,6 mg/kg na noite anterior conforme protocolo.
-Respeitar teto diário por peso. [S1]
-Monitorar sedação e respiração; não é técnica isolada para
-procedimento doloroso.
-Ansiedade
-População pediátrica
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não há esquema pediátrico de tratamento continuado da ansiedade
-estabelecido na fonte consultada; não converter dose de prurido em
-tratamento psiquiátrico sem avaliação. [S1]
-Risco de sedação e QT deve pesar na decisão.
-MONITORIZAÇÃO E PRECAUÇÕES Evitar QT longo, bradicardia relevante,
-hipocalemia/hipomagnesemia e outros fármacos que prolongam QT. Reduzir na insuficiência renal;
-hepatopatia requer redução. Potencializa depressores do SNC.
+REFERÊNCIA DOCUMENTAL • SEM CÁLCULO AUTOMÁTICO
+APRESENTAÇÃO, VIA E POPULAÇÃO
+Hixizine, TheraSkin: dicloridrato de hidroxizina, solução oral 2 mg/mL, frascos de 60 ou 120 mL com adaptador e seringa dosadora. A bula diz uso acima de 6 meses e contraindica abaixo de 6 meses; não resolver automaticamente a fronteira de exatamente 6 meses. Não extrapolar para prematuros ou recém-nascidos. A apresentação comprimido revestido de 25 mg é distinta; não assumir fracionamento ou equivalência de administração. A solução genérica Eurofarma 2 mg/mL vem em frasco de 120 mL com copo dosador; não transferir dispositivo, faixa etária ou restrições entre rótulos. [S1–S2, S5]
+PRURIDO ALÉRGICO • CONTEXTO DA BULA BRASILEIRA
+As bulas consultadas incluem alívio do prurido associado a urticária, dermatite atópica ou de contato e determinadas doenças sistêmicas. A diretriz internacional de urticária recomenda anti-H1 de segunda geração como primeira linha em crianças, considerando idade e formulação; a indicação em bula do anti-H1 sedativo não o torna primeira escolha. [S1–S2, S4–S5]
+CONFLITO POSOLÓGICO • NÃO AUTOMATIZAR
+A seção 8 da bula profissional do Hixizine descreve 0,7 mg/kg por tomada, três vezes ao dia, e na mesma seção estabelece máximo de 2 mg/kg/dia até 40 kg e 100 mg/dia acima de 40 kg. A multiplicação simples produz 2,1 mg/kg/dia e ultrapassa em 5% o teto ponderal quando este se aplica, inclusive a 40 kg. Não usar a tabela volumétrica para ultrapassar o teto; não recalcular automaticamente a tomada, nem combinar o esquema de um fabricante com os limites de outro. Esquema e teto exigem conciliação profissional. A revisão europeia reforça menor dose efetiva pelo menor tempo, com restrição ponderal no próprio contexto regulatório. [S1–S3, S5]
+PREMEDICAÇÃO E ANSIEDADE • CONTEXTO SEPARADO
+A referência histórica mencionava pré-medicação/sedação e ansiedade. As bulas brasileiras consultadas para estas soluções não sustentam extrapolar a posologia do prurido para essas finalidades. Nenhum regime pediátrico de sedação ou ansiedade é liberado nesta ficha. A sedação não substitui analgesia ou protocolo de segurança de procedimentos. [S1–S2, S5]
+MONITORIZAÇÃO E PRECAUÇÕES
+A bula consultada contraindica Hixizine em QT longo congênito ou adquirido, bradicardia, hipocalemia/hipomagnesemia, história familiar de morte súbita e uso concomitante de medicamentos com risco de prolongamento de QT/Torsades de Pointes. Verificar sonolência, efeitos anticolinérgicos e associação com depressores do SNC. Função renal e hepática requerem avaliação; não há ajuste pediátrico automático nesta ficha. A solução é oral, não é injetável. [S1–S3]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 32)
-Prurido alérgico, urticária, dermatite atópica; sedação adjuvante e ansiedade (off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Hidroxizina (aeped.es)
-FICHA 234 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Prurido alérgico, urticária, dermatite atópica; sedação adjuvante e ansiedade (off-label, referência histórica). A redação histórica integral permanece no backup da versão anterior.
+FONTES DO ESQUEMA • CONSULTA EM 02/12/2026 (BRT)
+[S1] TheraSkin Hixizine, bula profissional, seções 1, 4–6 e 8 — https://theraskin.com.br/wp-content/uploads/2025/04/bula_hixizine-profissional.pdf
+[S2] TheraSkin Hixizine, bula paciente da solução oral — https://theraskin.com.br/wp-content/uploads/2022/07/Hixizine_Bula_Paciente.pdf
+[S3] EMA, revisão de farmacovigilância de hidroxizina, 2015 — https://www.ema.europa.eu/en/news/new-restrictions-minimise-risks-effects-heart-rhythm-hydroxyzine-containing-medicines
+[S4] Diretriz internacional de urticária, 2026, seção pediátrica — https://doi.org/10.1111/all.70210
+[S5] Eurofarma, dicloridrato de hidroxizina solução oral, bula profissional VPS V02 — https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-hidroxizina-dicloridrato-de.html
+Acesso direto ao status atual do registro no Bulário não confirmado nesta consulta; as bulas brasileiras acima são as cópias disponibilizadas pelos fabricantes.
+FICHA 234 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 246
 ```
 
