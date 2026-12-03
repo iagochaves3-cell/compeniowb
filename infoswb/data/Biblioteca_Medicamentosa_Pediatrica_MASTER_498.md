@@ -10800,27 +10800,25 @@ FICHA 237 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 ```text
 238. Idursulfase
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Mucopolissacaridose
-II (Hunter)
-Crianças/adolescentes
-0,5 mg/kg EV a cada semana, diluir a dose em 100 mL de SF 0,9%,
-inicialmente em 3 h; reduzir progressivamente até 1 h se tolerado.
-Iniciar 8 mL/h por 15 min; incrementos de 8 mL/h a cada 15 min,
-máximo 100 mL/h, com filtro de 0,2 micrômetro; ajustar ao volume
-efetivo e nunca ultrapassar 8 h de infusão. Tratamento contínuo.
-[S1]
-O tempo final e os mL/h dependem do volume final prescrito, não só
-da massa da enzima.
-MONITORIZAÇÃO E PRECAUÇÕES Risco de anafilaxia e reações infusivas; monitorar PA, FC, FR e
-SpO 2. Maior risco com doença respiratória; considerar adiar durante episódio febril/respiratório
-importante.
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Mucopolissacaridose tipo II
+(Síndrome de Hunter)
+Reposição enzimática intravenosa, em serviço especializado. O PCDT do SUS exige diagnóstico confirmado e ausência de regressão neurológica para esta terapia; são critérios do protocolo, não contraindicações universais de bula. A terapia intravenosa não deve ser apresentada como tratamento comprovado da regressão neurológica. [S1, S4]
+Elaprase: solução concentrada 2 mg/mL, frasco de 3 mL (6 mg), uso único, exclusivamente EV após diluição, sem reconstituição. A bula profissional ELA_1224_0426_VPS e a RE 1.438/2026 identificam a apresentação 1.2627.0001.001-5; não é confirmação de estoque ou disponibilidade local. [S1–S3]
+Referência documental de bula e PCDT: 0,5 mg/kg por semana. Diluir a alíquota em 100 mL de NaCl 0,9%; a fonte não determina completar até 100 mL finais. A farmácia deve confirmar o volume final efetivo para a bomba, sem presumir o conteúdo de uma bolsa nominal. Homogeneizar sem agitar, descartar sobra do frasco e não compartilhar o equipo com outro fármaco. Bomba com filtro de 0,2 µm. [S1, S2, S4]
+Bula: duração inicial de 3 h, com possível redução gradual após sessões toleradas e limite de 8 h. A bula também descreve início a 8 mL/h por 15 min, acréscimos de 8 mL/h a cada 15 min se tolerado e teto de 100 mL/h. Não combinar o alvo de 1 h com essa mesma rampa inicial: por cálculo, a rampa entrega 20 mL na primeira hora (2 + 4 + 6 + 8 mL). Ajustes dependem do protocolo do serviço, do volume efetivo e da tolerância. Sem programação automática de taxa, tempo ou titulação. O PCDT não preconiza a troca para esquema quinzenal. [S1, S2, S4]
+A bula descreve uso pediátrico; o ensaio pivotal incluiu 96 pessoas de 5 a 31 anos. O estudo em 28 meninos de 1,4 a 7,5 anos foi aberto, sem comparador. Essas faixas são dos estudos, não confirmação de uso neonatal nem motivo para impor um corte universal de 5 anos. [S1, S5, S6]
+MONITORIZAÇÃO E PRECAUÇÕES Hipersensibilidade conhecida à idursulfase ou a componente da fórmula é contraindicação de bula. Monitorar reações durante e após a infusão, em local com suporte imediato para anafilaxia; risco elevado se houver comprometimento respiratório. Reavaliar antes de infundir durante doença respiratória aguda ou febril. A reação pode exigir pausa ou interrupção e atendimento imediato, conforme gravidade. Pré-medicação não é rotina no PCDT. [S1, S2, S4]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
-Tratamento de repostos enzimática na mucopolissacaridose tipo II (síndrome de Hunter).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Idursulfase (aeped.es)
-FICHA 238 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Reposição enzimática na mucopolissacaridose tipo II (síndrome de Hunter).
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[S1] Takeda / Elaprase: bula profissional, aprovada em 13/04/2026. https://assets-dam.takeda.com/image/upload/v1784300661/LOC/pt-br/Products/Elaprase/Elaprase_Bula_Profissional_saude.pdf
+[S2] Takeda / Elaprase: bula do paciente. https://assets-dam.takeda.com/image/upload/v1784300660/LOC/pt-br/Products/Elaprase/Elaprase_Bula_Paciente.pdf
+[S3] Anvisa: RE 1.438, de 09/04/2026, transferência de titularidade. https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&codTipo=&cod_menu=8499&cod_modulo=293&desItem=&desItemFim=&link=S&numeroAto=00001438&orgao=RE%2FGGBIO%2FANVISA%2FMS&seqAto=000&tipo=RES&valorAno=2026
+[S4] Ministério da Saúde: PCDT de MPS II, Portaria Conjunta 11/2025, §§4–7. https://www.gov.br/saude/pt-br/assuntos/pcdt/m/mucopolissacaridose-do-tipo-ii/view
+[S5] Muenzer et al., ensaio de fase II/III. https://pubmed.ncbi.nlm.nih.gov/16912578/
+[S6] Giugliani et al., estudo aberto em crianças pequenas. https://pmc.ncbi.nlm.nih.gov/articles/PMC4052427/
+FICHA 238 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026 250
 250
 ```
 
