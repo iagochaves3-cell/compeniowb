@@ -10635,56 +10635,30 @@ FICHA 234 / 498 • REFERÊNCIAS CLICÁVEIS • 02/12/2026
 ```text
 235. Hidroxocobalamina (Vitamina B12)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Intoxicação por
-cianeto
-Todas as idades,
-emergência
-Hidroxocobalamina 70 mg/kg EV, máximo 5 g, em 15 min; se
-necessário repetir 70 mg/kg, máximo 5 g, em 15 min-2 h conforme
-gravidade. Dose total máxima 140 mg/kg ou 10 g. Reconstituir 5 g
-com 200 mL SF = 25 mg/mL. [S1]
-Deficiência clínica de
-vitamina B12
-< 2 anos; crianças
-maiores/adolescentes
-< 2 anos sintomáticos: 1.000 mcg IM/dia por 3 doses; reavaliar e
-manter plano hematológico por ≥ 6 semanas. Maiores: 1.000 mcg IM
-uma vez, seguido de B12 oral 1.000 mcg/dia por 6 dias, depois
-semanal por 6 semanas; confirmar se absorção oral é adequada.
-[S2]
-A fase oral pode utilizar outra forma de B12; não ingerir preparação
-antidótica.
-Deficiência
-irreversível/má
-absorção de B12
-Pediatria, apresentação
-IM apropriada
-Alternativa AEP: 1.000 mcg IM a cada 2-3 dias, total 5 doses; depois
-1.000 mcg IM a cada 3 meses. Manutenção permanente se causa
-irreversível. [S3]
-Acidemia
-metilmalônica
-responsiva
-Pediatria, centro
-metabólico
-Com homocistinúria: 1.000 mcg IM/dia, ajustável a dias alternados;
-casos selecionados até 2.000 mcg/dose ou 200 mcg/kg/dia nos
-pequenos. Sem homocistinúria: 1.000 mcg IM/semana como
-esquema descrito, reavaliando resposta bioquímica. Tratamento
-contínuo se responsivo. [S3]
-MONITORIZAÇÃO E PRECAUÇÕES Doses antidóticas são em mg; reposição/metabólica em mcg.
-Verificar álcool benzílico no produto IM infantil. Monitorar K/hemograma e marcadores metabólicos;
-após antídoto, PA/creatinina e interferência em análises/hemodiálise.
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Intoxicação aguda por cianeto • atendimento hospitalar
+Cyanokit 5 g, pó para infusão EV: o frasco tem capacidade de 250 mL, mas é reconstituído com 200 mL de SF 0,9%, resultando em 25 mg/mL. No protocolo do MS e na ficha técnica espanhola, a primeira dose pediátrica é 70 mg/kg EV em 15 minutos. A ficha espanhola limita a primeira e a eventual segunda dose a 5 g cada e o total a 140 mg/kg, sem exceder 10 g. A segunda dose depende da gravidade e da resposta, e pode ser infundida em 15 minutos a 2 horas. Na avaliação do total, contar o antídoto já administrado antes da chegada. Não substituir a oxigenação, a estabilização e a avaliação toxicológica pelo cálculo. A Anvisa documentou importação excepcional e ausência de registro brasileiro válido para o Cyanokit no processo consultado; isso não confirma a disponibilidade atual.
+Deficiência de vitamina B12 • reposição
+Bedoze (Eurofarma, registro de bula 1.0043.1458, VP/VPS V02): ampola de 1 mL, uso exclusivamente intramuscular. Contém 5,135 mg do cloridrato, equivalentes a 5 mg de hidroxocobalamina por mL. A VPS indica deficiência de B12 e descreve sua posologia de reposição em uma seção adulta; o rótulo de uso pediátrico não torna essa seção um esquema pediátrico. Cronobê (Biolab) tem contraindicação para crianças na bula consultada; não intercambiar.
+Deficiência clínica • referência pediátrica RCH
+Para menores de 2 anos com deficiência clínica, o RCH orienta avaliação urgente com especialista e 1.000 mcg IM diariamente por três doses como esquema inicial hospitalar, com reavaliação após a terceira dose. Para crianças maiores/adolescentes, descreve uma dose IM seguida de fase oral e seguimento, em contexto e formulações próprios. Manifestações neurológicas, má absorção ou suspeita de erro inato requerem avaliação especializada; a fase oral não significa administrar a ampola por boca. Deficiência materna deve ser investigada quando pertinente.
+Acidemias metilmalônicas e defeitos de remetilação • centro metabólico
+Separar acidemia isolada de defeitos combinados com homocistinúria. O teste de responsividade bioquímica em acidemia isolada de Forny e colaboradores não é esquema de manutenção nem protocolo de cblC. A revisão de Olivieri e colaboradores (2026) sustenta hidroxocobalamina parenteral nos defeitos de cobalamina aplicáveis; a bula brasileira Bedoze §8 traz regime próprio. Dose e frequência devem ser definidas pelo centro metabólico conforme genótipo e resposta, sem importar o esquema de outra condição ou transformar faixas documentais em dose inicial universal.
+MONITORIZAÇÃO E PRECAUÇÕES 
+A concentração IM não substitui a solução antidótica EV. Quantidades do antídoto são expressas em mg/g; reposição e esquemas especializados podem usar mg ou mcg, sem perda do fator 1.000. Na suspeita de intoxicação, não aguardar resultado laboratorial para suporte e decisão toxicológica. No protocolo brasileiro consultado, a expressão em micromol/L do limiar de lactato não equivale à expressão em mg/dL; não automatizar esse limiar. Na infusão antidótica, monitorar pressão arterial e função renal; avisar laboratório e diálise sobre interferências da coloração e não misturar outros fármacos na mesma linha sem compatibilidade demonstrada. Na reposição, considerar hipersensibilidade a cobalaminas, cobalto ou excipientes; acompanhar hemograma, reticulócitos e, na anemia megaloblástica grave, potássio. Para lactentes, conferir excipientes do produto real. Ficha de referência, sem prescrição ou cálculo automático.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 32)
-Antídoto específico para intoxicação aguda por cianeto; tratamento de deficiência de vitamina B12 e
-acidemia metilmalônica.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Hidroxocobalamina (outreach.cheo.on.ca)
-[S2] RCH - Vitamin B12 guideline (rch.org.au)
-[S3] AEP - Pediamécum: Hidroxocobalamina (aeped.es)
-FICHA 235 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Antídoto para intoxicação aguda por cianeto; deficiência de vitamina B12; acidemia metilmalônica em subtipos aplicáveis.
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[A] Bedoze • Eurofarma, bula profissional V02 https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-bedoze.html
+[B] Bedoze • Eurofarma, bula paciente V02 https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-bedoze.html
+[C] Cronobê • Biolab, bula consultada https://cdn.biolabfarma.com.br/imagens/7896112424444-Bula.Pdf
+[D] Ministério da Saúde • Portaria SAS 1.115/2015 e protocolo https://www.gov.br/conitec/pt-br/midias/protocolos/protocolo_uso/protocolouso_hidroxocobalamina_2015.pdf
+[E] AEMPS/CIMA • ficha técnica Cyanokit §§2, 4.1–4.4, 6.6 https://cima.aemps.es/cima/dochtml/ft/07420002/FT_07420002.html
+[F] Anvisa • Voto 169/2025, SEI 25351.935409/2025-56 https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos-1/2025/cd-0974-2025-voto.pdf
+[G] RCH • Vitamin B12, manejo e seguimento https://www.rch.org.au/immigranthealth/clinical/Vitamin_B12/
+[H] Forny et al. • acidemias metilmalônica e propiônica, 2021 https://pmc.ncbi.nlm.nih.gov/articles/PMC8252715/
+[I] Olivieri et al. • diretriz de remetilação, revisão 2026 https://pubmed.ncbi.nlm.nih.gov/42231716/
+FICHA 235 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 247
 ```
 
