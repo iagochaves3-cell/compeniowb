@@ -10883,41 +10883,28 @@ FICHA 242 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 ```text
 243. Imunoglobulina Humana Anti-Hepatite B
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Profilaxia neonatal:
-mãe HBsAg positiva
-Recém-nascidos
-Imunoglobulina humana anti-hepatite B 0,5 mL IM, dose única,
-preferencialmente nas primeiras 12 h, junto da vacina em local
-distinto; se atraso, administrar o mais cedo possível, até 7 dias de
-vida. [S1, S2]
-Volume corresponde à apresentação para profilaxia neonatal;
-conferir potência do produto.
-Profilaxia após
-exposição
-percutânea, mucosa
-ou sexual
-Crianças/adolescentes
-suscetíveis conforme
-vacinação/anti-HBs
-0,06 mL/kg IM, geralmente dose única, o mais cedo possível.
-Exposição sexual: até 14 dias; para acidente percutâneo, iniciar
-idealmente em 24 h e avaliar benefício após 7 dias. Não
-respondedores após 2 séries de vacina: 2 doses, intervalo 1 mês,
-quando indicado. [S1]
-Indicação e associação à vacina dependem do status da fonte,
-imunidade e imunodepressão.
-MONITORIZAÇÃO E PRECAUÇÕES Não converter mL em UI sem potência real do lote. Não misturar
-à vacina; documentar vacinação/anti-HBs e organizar seguimento sorológico. Contraindicação
-principal: anafilaxia ao produto prévio.
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Prevenção da transmissão vertical. Recém-nascido de mãe HBsAg positiva: imunoglobulina e primeira dose de vacina hepatite B, por via IM em locais anatômicos distintos, sem esperar a alta. Priorizar a profilaxia nas primeiras 12 horas. O PNI prevê administração excepcional da imunoglobulina até o 7º dia quando atrasada; não interpretar essa janela como prazo para adiar. Aplicar a orientação do PNI quando a sorologia materna for desconhecida, considerando o peso ao nascer e a investigação materna urgente. [S1, S3, S4, S7]
+Grifols no SUS, NT MS 48/2026: para o recém-nascido elegível, 100 UI IM, dose fixa independentemente do peso ou da idade gestacional, preferencialmente nas primeiras 12 a 24 horas conforme a nota específica. Corresponde a uma seringa de 100 UI/0,5 mL. As seringas de 100 UI/0,5 mL e 1.000 UI/5 mL fornecidas no contexto da nota são sem graduação; não usar parte da seringa maior para reproduzir a apresentação neonatal. A bula profissional brasileira de 2024 consultada descreve 40 UI/kg na indicação neonatal: não tratar como fórmula da nota operacional do PNI nem transferir essa dose a outro produto. [S1, S3, S5]
+Profilaxia pós-exposição não neonatal: definir elegibilidade e urgência pelo tipo e horário da exposição, HBsAg da fonte, vacinação, resposta anti-HBs documentada e imunossupressão. Em exposições sexuais elegíveis, o CRIE prevê uso tão cedo quanto possível, até 14 dias nas situações descritas; não aplicar a mesma janela a ferimento percutâneo. O esquema de duas aplicações depende do protocolo e da resposta vacinal, não é rotina para toda exposição. [S3, S4, S5]
+Grifols no SUS, não neonatal: a NT 48/2026 descreve 12 a 24 UI/kg como faixa de referência conforme avaliação clínica, usando apresentações identificadas, sem fracionar seringas não graduadas. A bula profissional de 2024 consultada descreve 12 a 20 UI/kg em cenários específicos. Não unificar as faixas. A Tabela 2 da nota é operacional, não uma calculadora; em algumas linhas, a soma das seringas indicadas não coincide com o total nominal ou o volume informado. Nesses casos, confirmar com CRIE/PNI antes de preparar; não interpolar nem arredondar por conta própria. [S1, S5]
+MONITORIZAÇÃO E PRECAUÇÕES
+Verificar indicação, produto, potência, tipo de seringa e lote. Para os produtos IM desta ficha, não aplicar por via intravenosa. Não misturar com a vacina; registrar produto, lote, horário, sítios e doses, manter suporte para hipersensibilidade e programar seguimento conforme PNI/CRIE. Revisar contraindicações e precauções da bula do produto, inclusive hipersensibilidade prévia e condições que alterem a segurança da aplicação IM. A dose de referência em mL/kg do material histórico não é um conversor genérico entre apresentações. [S1–S5]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
-Profilaxia pós-exposição ao vírus da hepatite B e prevenção da transmissão vertical em recém-nascidos de
-mães HBsAg positivas.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] SES-GO - Guia CRIE 2024 (goias.gov.br)
-[S2] CDC - Perinatal hepatitis B vaccine administration (cdc.gov)
-FICHA 243 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Profilaxia pós-exposição ao vírus da hepatite B e prevenção da transmissão vertical em recém-nascidos de mães HBsAg positivas.
+REGISTRO, APRESENTAÇÃO E LIMITES
+CSL Behring, NT MS 153/2026: seringa preenchida de 1 mL, potência anti-HBs de pelo menos 200 UI/mL, volume extraível de 1 mL. Tanto o bloco preto quanto o espaço transparente da escala correspondem, cada um, a 0,1 mL. A nota trata da leitura e do manuseio dessa seringa; não autoriza transportar o esquema Grifols para a Behring. Não confundir massa proteica com potência biológica em UI. [S2]
+Para Grifols, o Voto Anvisa de 2025 identifica o registro 1.3641.0005 naquela consulta; a vigência atual da apresentação não foi confirmada diretamente. A bula profissional brasileira histórica inclui 600 UI/3 mL, não incluída entre as duas apresentações da NT 48/2026. A bula AEMPS é referência espanhola, não comprova registro, estoque ou oferta no SUS. Ficha documental sem cálculo automático. [S1, S5, S6, S8]
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[S1] Ministério da Saúde — NT 48/2026, §§ 4.1–4.2, Tabelas 1 e 2. https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-48-2026-cgici-dpni-svsa-ms/@@download/file
+[S2] Ministério da Saúde — NT 153/2026, apresentações e graduação da seringa Behring. https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-153.pdf/@@download/file
+[S3] Ministério da Saúde — calendário nacional de vacinação de 2026, seção hepatite B. https://www.gov.br/saude/pt-br/vacinacao/publicacoes/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026.pdf
+[S4] Ministério da Saúde — Manual CRIE, 6ª edição, comunicantes e prevenção pós-exposição. https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2024/manual-dos-centros-de-referencia-para-imunobiologicos-especiais-6a-edicao/@@download/file
+[S5] Grifols Brasil — bula profissional de 23/10/2024, § 8; cópia documental. https://cr-net-public-prod.s3.amazonaws.com/product_leaflet/AFF5E1A794DCA86895C45871345057E9.pdf
+[S6] AEMPS — bula do paciente de Igantibe em seringa preenchida (Espanha). https://cima.aemps.es/cima/dochtml/p/89428/P_89428.html
+[S7] CDC — imunoprofilaxia perinatal, comparação internacional sem combinar protocolos. https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/vaccine-administration.html
+[S8] Anvisa — Voto 600/2025, situação histórica da regularização. https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos-1/2025/cd-0600-2025-voto.pdf/@@download/file
+FICHA 243 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 255
 ```
 
