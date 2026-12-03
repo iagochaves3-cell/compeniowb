@@ -11077,34 +11077,39 @@ FICHA 247 / 498 • REFERÊNCIAS CLICÁVEIS
 
 ```text
 248. Insulina Asparte
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-DM 1 e DM 2:
-cobertura prandial e
-correção de
-hiperglicemia
-≥ 1 ano, esquema
-individual
-Insulina asparte SC imediatamente antes da refeição; em situações
-selecionadas logo após comer. A dose total de TODAS as insulinas
-costuma ser 0,5-1,5 U/kg/dia; aproximadamente 50-70% pode ser
-componente prandial distribuído entre refeições. Não administrar
-essa dose diária inteira como um bolus. Ajustar cada refeição à
-ingestão de carboidrato, glicemia, fator de sensibilidade e insulina
-ativa. Uso contínuo. [S1]
-Não existe dose fixa segura por “hiperglicemia” sem glicemia-alvo,
-sensibilidade, cetonas e doses prévias. Sem máximo absoluto
-universal; valores altos exigem avaliação de resistência/erro.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar glicemia/CGM, hipoglicemia, K e cetonas quando
-indicado. Insuficiência renal/hepática pode reduzir necessidades. Bomba SC é possível com
-formulação autorizada; correção EV exige ambiente monitorizado e diluição validada.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 34)
-Diabetes mellitus tipo 1 e tipo 2: cobertura prandial ultrarrápida e correção de hiperglicemia (a partir de 1
-ano).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Insulina asparte (aeped.es)
-FICHA 248 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+ESQUEMAS POR INDICAÇÃO E POPULAÇÃO
+Pediatria • consulta clínica e farmacêutica • sem cálculo automático
+
+BRASIL — APRESENTAÇÕES E UNIDADES
+NovoRapid® (insulina asparte convencional; registro informado 1.1766.0016) e Fiasp® (asparte com nicotinamida; registro informado 1.1766.0035) têm apresentações de 100 unidades/mL: caneta preenchida de 3 mL, carpule de 3 mL e frasco-ampola de 10 mL, conforme as bulas consultadas. O conteúdo total é 300 unidades nos 3 mL ou 1.000 unidades nos 10 mL, não a dose por aplicação. Prescrever em “unidades”; não converter para mg nem usar cliques como escala. Conferir marca, concentração, dispositivo e embalagem exata antes de aplicar. NovoRapid FlexPen e Fiasp FlexTouch graduam em unidades inteiras; seus limites mecânicos de 60 e 80 unidades não são tetos terapêuticos. Nos usos que exigem fração de unidade, selecionar dispositivo apropriado com a equipe, sem arredondar automaticamente.
+
+DIABETES TIPO 1 — ESQUEMA PRANDIAL INDIVIDUALIZADO
+NovoRapid: uso SC geralmente imediatamente antes da refeição; a bula admite logo depois quando necessário. No Fiasp, a bula profissional descreve 0–2 min antes da refeição e permite até 20 min após o início quando a ingestão é incerta. Não aplicar a janela de um produto ao outro. NovoRapid: a seção pediátrica e a bula ao paciente incluem a partir de 1 ano e contraindicam menores de 1 ano. Fiasp: a seção profissional admite a partir de 1 ano, mas o documento também declara falta de experiência em menores de 2 anos; a redação do folheto ao paciente não é uniforme com a seção profissional no limite de 1 ano. Não usar essa fronteira como regra automática, nem extrapolar a neonatos.
+
+DOSE TOTAL, AJUSTE E DIABETES TIPO 2
+Os 0,5–1,0 unidade/kg/dia descritos nas duas bulas são referência de necessidade total de insulina, não uma dose de asparte por aplicação, dose inicial universal ou teto. Em basal-bolus, a bula do NovoRapid descreve 50–70% da necessidade como prandial, enquanto Fiasp descreve aproximadamente 50%; nenhuma proporção substitui avaliação individual. Dose da refeição e eventual correção dependem do plano prescrito: carboidratos, glicemia e tendência, meta individual, sensibilidade, insulina ativa, exercício, doença e risco de hipoglicemia. Não repetir correção sem conferir insulina ativa. Em jovens com diabetes tipo 2, terapia inicial e eventual asparte dependem de gravidade e resposta ao tratamento, não apenas de idade; a VPS Fiasp informa ausência de avaliação específica em crianças com DM2. Referências do SUS não garantem marca, apresentação fornecida ou estoque local.
+
+BOMBA SUBCUTÂNEA, VIA EV E CETOACIDOSE
+Bomba SC: utilizar produto, reservatório e equipo compatíveis com as respectivas instruções; não misturar insulinas no reservatório. Manter plano alternativo por injeção para falha de bomba. EV é via profissional e monitorizada, distinta de bomba SC. A VPS Fiasp informa falta de dados pediátricos para a via EV; não transferir concentração, estabilidade ou compatibilidade EV entre formulações. Na cetoacidose pediátrica, seguir protocolo hospitalar com insulina regular EV como referência. A diretriz ISPAD descreve asparte/lispro SC como alternativa restrita para casos leves a moderados, não complicados, quando a infusão EV contínua não é possível e a perfusão periférica está preservada. Não é tratamento domiciliar, nem se aplica à cetoacidose grave, choque ou estado hiperosmolar.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Monitorar glicemia (capilar ou sensor conforme o plano), hipoglicemia, ingestão e insulina ativa; na doença intercorrente e suspeita de falha de bomba, conferir cetonas conforme plano de contingência. Em infusão hospitalar, acompanhar glicemia e potássio conforme indicação e protocolo. Doença renal ou hepática exige vigilância e ajuste individual, não fator fixo. Não usar em caso de hipersensibilidade ao produto e não administrar correção durante hipoglicemia. Alternar locais, evitar áreas de lipodistrofia e não compartilhar canetas ou carpules.
+Não congelar. O armazenamento após abertura é específico: nestas VPS, Penfill de ambos fica à temperatura ambiente nas condições da bula; o frasco NovoRapid não deve ser refrigerado depois de aberto, enquanto o frasco Fiasp admite refrigeração nessas condições. O prazo pós-abertura do frasco não é o prazo do reservatório de bomba. Conferir os itens de conservação da apresentação utilizada.
+
+INDICAÇÕES DO PDF-BASE (p. 34; registro histórico)
+O documento-base agrupava DM1 e DM2 a partir de 1 ano e descrevia cobertura prandial e correção. A revisão acima separa as duas formulações e contextualiza DM2 pediátrico; não reutilizar o agrupamento como regra automática.
+
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[S1] Novo Nordisk Brasil • VPS NovoRapid, CCDS v20 v3 (aprovação informada 17/04/2026), seções 4, 7 e 8: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/NovoRapid_FlexPen_Bula_do_Profissional.pdf#page=6
+[S2] Novo Nordisk Brasil • VP NovoRapid FlexPen, indicação, idade e uso: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/NovoRapid%20FlexPen%20x1%20e%20x5_Bula%20Paciente.pdf#page=1
+[S3] Novo Nordisk Brasil • VPS Fiasp, CCDS v10 v3 (aprovação informada 17/04/2026), seções 4, 7 e 8: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/Fiasp_Vial_Bula_profissional_clean.pdf#page=18
+[S4] Novo Nordisk Brasil • VP Fiasp Penfill, CCDS v9 v3, via, idade e refeições: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Fiasp_Penfill_bula_do_paciente_clean.pdf#page=4
+[S5] Ministério da Saúde • PCDT do Diabete Melito Tipo 1, anexo atualizado em 19/05/2023: https://www.gov.br/saude/pt-br/assuntos/pcdt/d/diabete-melito-tipo-1/view
+[S6] ISPAD 2024 • insulinoterapia em crianças e adolescentes: https://doi.org/10.1159/000543169
+[S7] ISPAD 2024 • tecnologia e bombas de insulina: https://pmc.ncbi.nlm.nih.gov/articles/PMC11854989/
+[S8] ISPAD 2024 • diabetes tipo 2 em crianças e adolescentes: https://pmc.ncbi.nlm.nih.gov/articles/PMC11854986/
+[S9] ISPAD 2022 • cetoacidose pediátrica e estado hiperosmolar: https://www.ispad.org/static/6dd62eae-c8cb-4b4a-84e1efc768505746/Ch11PediatricDiabetes.pdf
+FICHA 248 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 260
 ```
 
