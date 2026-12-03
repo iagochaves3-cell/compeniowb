@@ -10822,32 +10822,25 @@ FICHA 240 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 ```text
 241. Imipenem + Cilastatina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Infecções
-intra-abdominais
-graves, sepse e
-infecções polimicrob
-ianas/ESBL
-suscetíveis
-≥ 3 meses
-Dose pelo componente IMIPENEM: 15-25 mg/kg/dose EV de 6/6 h
-(=60-100 mg/kg/dia); máximo 4 g/dia. Diluir para 2,5-5 mg/mL.
-Doses ≤ 500 mg: infusão 15-30 min; > 500 mg: 40-60 min. Duração
-exige foco, controle de fonte e microbiologia; reavaliar diariamente
-para descalonamento. [S1]
-Cilastatina acompanha na proporção da formulação; não somar os
-componentes para calcular mg/kg. Não é escolha para meningite
-pediátrica.
-MONITORIZAÇÃO E PRECAUÇÕES Ajustar na disfunção renal; neurotoxicidade/convulsões.
-Interação importante com valproato e ganciclovir. Não usar diluente de formulação IM contendo
-lidocaína por via EV.
+Infecção suscetível fora do SNC • bula brasileira Fresenius Kabi
+A bula profissional estabelece 15 mg/kg/dose EV a cada 6 h (60 mg/kg/dia), sem exceder 2 g/dia, para crianças com 3 meses ou mais e peso <40 kg. A partir de 40 kg, remete ao esquema de adultos do produto, que depende do foco, da gravidade, do peso e da função renal; não continuar automaticamente o esquema ponderal pediátrico. A identificação da bula usa “acima de 3 meses”; a seção 8 explicita “3 meses de idade ou mais”. Abaixo de 3 meses, a referência brasileira não estabelece esquema; não importar regimes neonatais de outra jurisdição. A bula profissional não estabelece esquema pediátrico na insuficiência renal; não aplicar a tabela de adultos. [S1, S2]
+Infecção invasiva por enterobactéria produtora de ESBL • terapia dirigida
+A IDSA inclui imipenem-cilastatina entre as opções para infecção extraurinária por enterobactérias produtoras de ESBL. A escolha exige considerar foco, susceptibilidade, gravidade, controle de foco e protocolo local. A recomendação não seleciona o antibiótico para toda sepse nem define a dose pediátrica brasileira. Em septicemia pediátrica, a bula brasileira admite o uso quando não há suspeita de meningite; não recomenda o produto para meningite. [S1, S5]
+Referências internacionais • não equivalentes à bula brasileira
+PRIMAXIN EV (EUA) descreve, para infecções não meníngeas a partir de 3 meses, 15–25 mg/kg/dose a cada 6 h, com máximo de 4 g/dia. O CHEO cita 60–100 mg/kg/dia divididos de 6/6 h e teto de 4 g/dia. São referências distintas da bula brasileira para <40 kg. Não extrapolar para terapia neonatal, insuficiência renal pediátrica ou preparo de outra apresentação. [S1, S3, S4]
+MONITORIZAÇÃO E PRECAUÇÕES
+Apresentação brasileira documentada: Fresenius Kabi, pó para infusão EV, 500 mg de imipeném anidro equivalente + 500 mg de cilastatina base equivalente por frasco; a dose ponderal é de imipeném, não da soma. A Tabela 3 descreve 100 mL de diluente e concentração média aproximada de 5 mg/mL de imipeném, após o preparo completo; não é concentração do pó ou de suspensão intermediária. A bula indica 20–30 minutos para doses até 500 mg, inclusive, e 40–60 minutos para doses acima de 500 mg. Não usar diluente com lidocaína na preparação EV; a formulação IM citada pelo CHEO não é este produto. Conferir diluente, preparo e estabilidade na bula e com a farmácia do serviço. [S1–S4]
+Acompanhar função renal, resposta clínica e microbiologia; vigiar mioclonias/convulsões, hipersensibilidade e diarreia importante. Evitar associação com valproato/divalproato pela queda de exposição anticonvulsivante, e com ganciclovir pelo risco de convulsões, salvo avaliação especializada de benefício e risco. Nunca copiar automaticamente um esquema entre focos, apresentações ou vias. [S1, S4, S5]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 33)
-Infecções intra-abdominais graves, sepse, infecções polimicrobianas por bactérias produtoras de ESBL
-(aprovado a partir de 3 meses).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CHEO - Imipenem/cilastatina (outreach.cheo.on.ca)
-FICHA 241 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Infecção intra-abdominal grave, sepse e infecções polimicrobianas por patógenos suscetíveis. O PDF-base cita ESBL e faixa a partir de 3 meses; a elegibilidade e o limite são descritos separadamente acima por jurisdição, produto e contexto. Referência profissional, sem cálculo automático.
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[S1] Fresenius Kabi Brasil, bula profissional, Reg. MS 1.0041.0218, §§ 5, 6 e 8; o número identifica a bula consultada, não comprova situação cadastral atual: https://www.fresenius-kabi.com/br/documents/BulaImipenemCilastatina.PS.pdf
+[S2] Fresenius Kabi Brasil, bula do paciente: https://www.fresenius-kabi.com/br/documents/BulaImipenemCilastatina.PA.pdf
+[S3] DailyMed, PRIMAXIN IV, §§ 2.2 e 8.4 (EUA): https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f41d8abd-7792-4918-1b93-bd83ea01955e
+[S4] CHEO, manual parenteral, imipenem/cilastatina: https://outreach.cheo.on.ca/manual/1611
+[S5] IDSA, diretriz de resistência antimicrobiana, seção ESBL-E (seleção, não posologia pediátrica): https://www.idsociety.org/practice-guideline/amr-guidance/
+[S6] Anvisa, Bulário Eletrônico. Vigência específica da apresentação não confirmada diretamente no cadastro neste ciclo: https://consultas.anvisa.gov.br/#/bulario/
+FICHA 241 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 253
 ```
 
