@@ -11190,36 +11190,26 @@ FICHA 249 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 ```text
 250. Insulina Glargina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-DM 1 - insulina basal
-Glargina U100 ≥2
-anos; U300 ≥6 anos
-SC 1 vez/dia, no mesmo horário. Estimar inicialmente a necessidade
-TOTAL de insulina em 0,4-1 U/kg/dia; aproximadamente 30-50%
-como basal e restante prandial. Titular pelas glicemias de
-jejum/noturnas; não aplicar a dose total como glargina. Tratamento
-contínuo, sem máximo universal. [S1, S2, S3]
-Remissão parcial e crianças pequenas podem precisar de doses
-menores; puberdade pode exigir maiores.
-DM 2 - controle basal
-≥6 anos para U300;
-demais apresentações
-conforme registro
-U300: iniciar 0,2 U/kg SC 1 vez/dia e titular conforme glicemia. U100:
-individualizar basal segundo necessidade; a bula não fixa dose inicial
-pediátrica única. Tratamento contínuo. [S2, S3]
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar glicemia/CGM, hipoglicemia e K+. Insuficiência
-renal/hepática pode reduzir necessidade. U100 e U300 não são bioequivalentes: U300→U100 iniciar
-cerca de 80% da dose. Não EV, não em bomba, não misturar nem diluir.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 34)
-Diabetes mellitus tipos 1 e 2: controle glicêmico basal prolongado (formulação basal 100 UI/mL a partir de 2
-anos; formulação basal 300 UI/mL a partir de 6 anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] SBD 2026 - insulinoterapia no DM 1 (diretriz.diabetes.org.br)
-[S2] Bula regulatória Lantus U100 (medicines.org.uk)
-[S3] Bula regulatória Toujeo U300 (medicines.org.uk)
-FICHA 250 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+DM1, manutenção basal subcutânea • Lantus U100 e Toujeo U300
+Lantus (100 U/mL; Anvisa 1.8326.0348): a seção de indicações da bula brasileira contempla DM1 a partir de 2 anos; o cabeçalho usa “acima de 2 anos”. A seção pediátrica também registra 2 anos ou mais, sem estudo abaixo de 2. Confirmar o produto e observar essa diferença de redação na idade limítrofe; não extrapolar a outros fabricantes. Para DM2, a bula de Lantus indica uso em adultos. [S1]
+Toujeo (300 U/mL; Anvisa 1.8326.0334): a bula brasileira contempla DM1 e DM2 a partir de 6 anos quando é necessária insulina basal. No DM1, a basal é parte do esquema, junto à insulina prandial; necessidade total diária não é dose de glargina. EDITION JUNIOR mostrou não inferioridade para HbA1c em DM1 entre 6 e 17 anos, com titulação individual. Não avaliou DM2 pediátrico nem demonstrou equivalência de dose. [S2–S5]
+DM2 pediátrico • não aplicar regra inicial de forma automática
+A seção de posologia de Toujeo traz 0,2 U/kg ao dia para início no DM2, seguida de ajuste individual; essa linha não estratifica crianças e não substitui o protocolo de DM2 juvenil nem define indicação de início por idade isolada. Cetose, cetoacidose e hiperosmolaridade requerem avaliação e protocolos próprios; glargina não substitui a insulina do manejo agudo. [S2, S6]
+APRESENTAÇÕES • não confundir dose, concentração e conteúdo total
+Lantus U100: refil ou caneta SoloStar de 3 mL = 300 unidades no recipiente; frasco-ampola de 10 mL = 1.000 unidades. Toujeo U300: caneta SoloStar de 1,5 mL = 450 unidades no recipiente. O contador da caneta mostra unidades da dose, não volume; não multiplicar nem dividir a leitura por três. O limite de 80 unidades por injeção na SoloStar é do dispositivo, não um teto clínico. Não aspirar insulina da caneta Toujeo com seringa. [S1, S2]
+MONITORIZAÇÃO E PRECAUÇÕES
+U100 e U300 não são bioequivalentes. A bula descreve ajustes direcionais sob supervisão: a troca de U300 para U100 pode requerer reduzir aproximadamente 20%; na troca inversa, a dose pode precisar de titulação. A troca a partir de uma basal em duas aplicações é outro cenário. Em crianças que passam para Toujeo, revisar basal e bolus individualmente. Não usar 80% como fator universal. Monitorar glicose mais de perto durante a mudança e nas primeiras semanas, revisar hipoglicemia e técnica de aplicação; não administrar EV, misturar ou diluir, nem usar glargina em bomba. [S1, S2]
+SUS: a Nota Técnica Conjunta 169/2026 trata da transição de NPH para glargina na APS, com público pediátrico de 2 a 17 anos com DM1, conforme critérios e fluxos. Não equivale a autorização de Toujeo, troca automática ou indicação pediátrica de DM2. [S7]
+Consulta documental sem cálculo automático de início, troca ou ajuste de dose.
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[S1] Sanofi Brasil — Lantus, bulas do paciente e do profissional aprovadas em 28/09/2026: https://sm.far.br/amv
+[S2] Sanofi Brasil — Toujeo, bulas do paciente e do profissional aprovadas em 28/09/2026: https://sm.far.br/alp
+[S3] Danne et al., EDITION JUNIOR, Diabetes Care 2020: https://pubmed.ncbi.nlm.nih.gov/32430458/
+[S4] Sociedade Brasileira de Diabetes, insulinoterapia no DM1, edição 2026: https://diretriz.diabetes.org.br/insulinoterapia-no-diabetes-mellitus-tipo-1-dm1/
+[S5] ISPAD 2024, insulina e tratamentos adjuvantes: https://pubmed.ncbi.nlm.nih.gov/39884261/
+[S6] ISPAD 2024, DM2 em crianças e adolescentes: https://pubmed.ncbi.nlm.nih.gov/39675348/
+[S7] Ministério da Saúde, Nota Técnica Conjunta 169/2026: https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-169-2026-dafsctie-deprossaps-daetsaes-ms.pdf/view
+FICHA 250 / 498 • REFERÊNCIAS CLICÁVEIS • 03/12/2026
 262
 ```
 
