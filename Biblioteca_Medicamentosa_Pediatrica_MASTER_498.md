@@ -11033,35 +11033,40 @@ FICHA 246 / 498 • REFERÊNCIAS CLICÁVEIS
 
 ```text
 247. Indometacina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Inflamações
-articulares e febre
-inflamatória
-> 2 anos
-1-4 mg/kg/dia VO em 2-4 tomadas; máximo 200 mg/dia. > 14 anos:
-25-50 mg 2-3 vezes/dia; máximo 200 mg/dia. Menor dose e duração
-eficaz; uso crônico exige reavaliação reumatológica. [S1]
-Não é antitérmico pediátrico rotineiro.
-Fechamento do
-canal arterial
-RN prematuros
-EV: primeira dose 0,2 mg/kg; duas doses adicionais de 12-24 h
-conforme idade na primeira dose: < 48 h, 0,1 mg/kg; 2-7 dias, 0,2
-mg/kg; > 7 dias, 0,25 mg/kg. Infundir em 20-30 min. Diurese > 1
-mL/kg/h: intervalo 12 h; 0,6-1: 24 h; < 0,6: suspender. Segundo ciclo
-somente após reavaliação. [S1]
-Usar formulação neonatal e diluente sem conservante.
-MONITORIZAÇÃO E PRECAUÇÕES Evitar em NEC, sangramento, trombocitopenia, insuficiência
-renal e cardiopatia ducto-dependente. Monitorar diurese/creatinina, plaquetas, perfusão intestinal e
-eco.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 34)
-Tratamento de inflamações articulares e febre (acima de 2 anos); fechamento do canal arterial em
-recém-nascidos prematuros.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP - Pediamécum: Indometacina (aeped.es)
-FICHA 247 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+ESQUEMAS POR INDICAÇÃO E POPULAÇÃO
+Pediatria • consulta clínica e farmacêutica • sem cálculo automático
+
+BRASIL — INDOCID ORAL (ASPEN)
+As cópias de bula consultadas descrevem cápsulas orais de 25 mg e 50 mg, com 30 unidades (registro MS informado 1.3764.0119). São apresentações sólidas: não abrir, partir ou mastigar. Não há equivalência com o frasco para uso intravenoso neonatal. Confirme o registro da apresentação e a disponibilidade em fonte regulatória e na farmácia; a cópia da bula não comprova estoque ou situação atual de todos os registros. [B1, B2, A1]
+
+ARTRITE IDIOPÁTICA JUVENIL — USO SINTOMÁTICO ESPECIALIZADO
+A seção pediátrica da bula profissional, sob a denominação artrite reumatoide juvenil, descreve início de 2 mg/kg/dia por via oral, repartidos em 2–3 tomadas, com possível aumento semanal até o menor limite entre 4 mg/kg/dia e 200 mg/dia. Os limites referem-se ao total diário, não a cada tomada. O cabeçalho diz “acima de 2 anos”, mas a posologia diz “dois anos ou mais”; não inferir elegibilidade automática no aniversário de 2 anos. Não arredondar para forçar as cápsulas disponíveis. Reavaliar estratégia, benefício e toxicidade com reumatologia; não utilizar como antitérmico pediátrico de rotina nem transportar a faixa adulta para crianças. [B1, B2]
+
+PERSISTÊNCIA DO CANAL ARTERIAL — ESTRATÉGIA EM UTIN
+A AAP não recomenda fechamento profilático ou tratamento precoce rotineiro nas primeiras duas semanas. A indicação em canal persistente hemodinamicamente significativo após esse período depende de avaliação clínica e ecocardiográfica; não há estratégia única comprovada. Não usar a presença de canal ou a idade, isoladamente, como ordem de tratamento. Em ensaio posterior com prematuros de 22–28 semanas sem comprometimento cardiopulmonar, o manejo expectante não reduziu o desfecho combinado morte ou displasia broncopulmonar; houve menos mortes no grupo expectante, um desfecho secundário. O estudo comparou estratégias (três fármacos possíveis no grupo ativo), não isolou o efeito da indometacina e não responde ao caso instável. [N1, N4]
+
+REFERÊNCIA REGULATÓRIA DOS EUA — NÃO É REGISTRO BRASILEIRO
+A bula da Fresenius Kabi descreve frasco unitário de pó EV equivalente a 1 mg de indometacina para prematuros selecionados, 500–1.750 g, com canal hemodinamicamente significativo após manejo usual ineficaz. Em três administrações a cada 12–24 h, conforme idade pós-natal na primeira dose: antes de 48 h, 0,2 + 0,1 + 0,1 mg/kg; de 2 a 7 dias, 0,2 + 0,2 + 0,2 mg/kg; acima de 7 dias, 0,2 + 0,25 + 0,25 mg/kg. A bula retém a segunda/terceira dose diante de anúria ou diurese abaixo de 0,6 mL/kg/h, até normalização da função renal. Não usar o limiar como autorização automática para administrar. A bula prevê somente diluentes sem conservante e não recomenda diluição adicional, conforme este produto. [N2]
+
+REFERÊNCIA ANMF — NÃO MISTURAR COM A BULA DOS EUA
+O protocolo ANMF usa três administrações diárias, separa início antes de 48 h de início a partir de 48 h e, neste último ramo, registra 0,2 mg/kg nas três administrações (total 0,6 mg/kg). Não transferir a faixa acima de 7 dias, o critério renal dos EUA ou seu preparo para o ANMF. O ANMF usa diurese abaixo de 1 mL/kg/h nas 8 h anteriores como critério de disfunção renal, além de parâmetros laboratoriais, e apresenta outro preparo para suas formulações. Nenhuma regra de volume ou velocidade foi liberada. [N3]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+UCIN/UTIN: avaliar infecção não tratada, sangramento, plaquetas, coagulação, suspeita de enterocolite necrosante/perfuração, função renal e cardiopatia ducto-dependente; monitorar diurese, função renal e sinais de sangramento, e reavaliar indicação com ecocardiografia. No uso oral, conferir risco gastrointestinal, renal, hepático e interações; não extrapolar contraindicações neonatais para definir posologia oral. [B2, N2, N3]
+
+INDICAÇÕES DOCUMENTAIS DO PDF-BASE
+Inflamações articulares e febre, e fechamento do canal arterial no prematuro. A regra histórica “diurese 0,6–1: a cada 24 h” não deve ser usada como regra geral; os protocolos acima têm critérios distintos.
+
+FONTES DO ESQUEMA • CONSULTA EM 03/12/2026
+[B1] Aspen · Indocid, paciente, reprodução da bula: https://bula-anvisa.s3.sa-east-1.amazonaws.com/137640119_paciente.pdf#page=2
+[B2] Aspen · Indocid, profissional, posologia, reprodução da bula: https://pill-dev-site-pro-bula-pro.s3.us-east-2.amazonaws.com/7895858005962.pdf#page=14
+[A1] Titular · ligação com o Bulário: https://www.aspenpharma.com.br/produtos/
+[N1] AAP · persistência do canal arterial, 2025: https://doi.org/10.1542/peds.2025-071425
+[N2] DailyMed · bula dos EUA, Fresenius Kabi: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=dd5caa3f-3c09-4034-bf43-2df80c61c07b
+[N3] ANMF · monografia neonatal: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Indometacin_ANMFv3.1_20260416.pdf#page=1
+[N4] Ensaio randomizado da rede neonatal NICHD, JAMA 2026: https://doi.org/10.1001/jama.2025.23330
+
+FICHA 247 / 498 • REFERÊNCIAS CLICÁVEIS
 259
 ```
 
