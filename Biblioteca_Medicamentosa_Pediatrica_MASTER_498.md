@@ -11580,53 +11580,40 @@ FICHA 260 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 ```text
 261. Ivermectina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Estrongiloidíase
-≥15 kg; respeitar
-restrição de idade da
-bula BR
-200 mcg/kg VO 24/24 h por 1-2 dias; se hiperinfecção/disseminação,
-200 mcg/kg/dia até exames de fezes/escarro negativos por 2
-semanas. [S1]
-Escabiose
-≥15 kg
-200 mcg/kg VO, repetir em 7-14 dias. Crostosa: associar tratamento
-tópico; 200 mcg/kg nos dias 1,2,8; ou 1,2,8,9,15; ou 1,2,8,9,15,22,29
-segundo gravidade. [S2]
-Pediculose
-≥15 kg
-200 mcg/kg OU 400 mcg/kg VO, repetir a mesma dose em 9-10 dias;
-usar esquema sistêmico em casos selecionados/refratários. [S3]
-Oncocercose
-≥15 kg
-Ivermectina 150 mcg/kg VO em dose única a cada 6 meses
-enquanto houver evidência de infecção; fora de área endêmica
-pode-se considerar 3/3 meses por especialista. Programa de controle
-pode usar periodicidade anual. [S5]
-Não mata verme adulto; não aumentar dose para compensar
-persistência. Avaliar exposição a Loa loa.
-Rosácea - creme
-tópico
-Menores de 18 anos
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Posologia pediátrica não estabelecida; creme 1% tem indicação
-adulta. Não usar automaticamente esquema adulto em criança. [S6]
-MONITORIZAÇÃO E PRECAUÇÕES Descartar risco de Loa loa antes do uso em expostos, sobretudo
-alta microfilaremia; risco de encefalopatia. ≥15 kg não elimina restrições etárias específicas da bula
-brasileira.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 35)
-Estrongiloidíase, escabiose, oncocercose e pediculose (via oral; restrições para menores de 5 anos ou $<
-15\text{ kg}$ na bula de referência); rosácea (creme tópico).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] CDC - estrongiloidíase (cdc.gov)
-[S2] CDC - escabiose (cdc.gov)
-[S3] CDC 2025 - pediculose (cdc.gov)
-[S4] AEP/Pediamécum - ivermectina (aeped.es)
-[S5] CDC - oncocercose (cdc.gov)
-[S6] SmPC Soolantra 2024 - ivermectina tópica (medicines.org.uk)
-FICHA 261 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Referência documental, não prescrição • Não gerar cálculo ou receituário desta ficha.
+
+APRESENTAÇÃO ORAL BRASILEIRA • Revectina (Abbott)
+Comprimido de 6 mg por via oral, caixas com 2 ou 4. Registro impresso nas bulas BU 15: 1.0553.0351. Bula profissional aprovada em 17/04/2019; os documentos consultados não confirmam vigência comercial ou estoque. A capa usa redação alternativa de idade/peso, mas a contraindicação no corpo de AMBAS as bulas abrange menos de 5 anos OU menos de 15 kg. Assim, atingir apenas um critério não elimina a restrição do outro; não liberar automaticamente nas fronteiras exatas sem reconciliar capa, contraindicações e apresentação. [S1, S2]
+A Tabela 1 da bula profissional agrupa estrongiloidíase, filariose, ascaridíase, escabiose e pediculose em dose oral única aproximada de 200 mcg/kg, por faixas. Uma dose de tabela não é necessariamente igual ao valor ponderal; não interpolar faixas de peso fracionário nem transferir o fracionamento a outra apresentação. A tabela de oncocercose é outra, com aproximadamente 150 mcg/kg. [S1]
+
+ESTRONGILOIDÍASE • Tratamento individual, não campanha
+O CDC descreve 200 mcg/kg por via oral, diariamente, por 1–2 dias no quadro não complicado. Para hiperinfecção ou disseminação, trata-se de outro cenário: abordagem especializada e diária até exames de fezes e/ou escarro negativos durante duas semanas. Suspeita de Loa loa, peso abaixo de 15 kg e gestação ou lactação são restrições relativas no quadro de tratamento do CDC; não substituem a bula brasileira. [S1, S3]
+
+ESCABIOSE • Clássica não é crostosa
+Na escabiose clássica, orientação do CDC para ivermectina oral selecionada: 200 mcg/kg por dose, duas doses com intervalo de 7–14 dias; não confundir com a dose única da bula brasileira e reavaliação posterior. Na forma crostosa, o CDC recomenda associação a tratamento tópico e descreve esquemas de múltiplas doses conforme gravidade (dias 1, 2 e 8; ou 1, 2, 8, 9 e 15; ou acrescentando 22 e 29). São referências de manejo especializado, sem aplicação automática. Segurança oral não estabelecida em gestantes e pacientes com menos de 15 kg nessa orientação. Não replicar um esquema entre familiares sem avaliar individualmente. [S1, S2, S4]
+
+PEDICULOSE DO COURO CABELUDO • Via oral somente quando selecionada
+CDC descreve 200 ou 400 mcg/kg via oral, com repetição em 9–10 dias, como opções não aprovadas pela FDA para esse uso; não equivale à Tabela 1 brasileira. O CDC exclui gestantes e crianças abaixo de 15 kg dessa opção oral; a restrição etária brasileira da apresentação também deve ser conferida. Não extrapolar formulações tópicas estrangeiras para produtos nacionais. [S1, S5]
+
+ONCOCERCOSE • Tratamento especializado
+CDC: cerca de 150 mcg/kg por via oral por dose a cada 6 meses enquanto houver evidência de infecção; intervalos podem variar por cenário individual ou estratégia de saúde pública. Não é dose diária. Não elimina os vermes adultos. Coinfecção por Loa loa exige avaliação especializada pelo risco de encefalopatia grave ou fatal. [S1, S6]
+
+ROSÁCEA • Creme brasileiro, via dermatológica
+Soolantra (Galderma), registro impresso 1.2916.0205, creme de 10 mg/g em bisnaga de 30 g, bulas do paciente e do profissional no mesmo PDF. Indicação para lesões inflamatórias de rosácea em adultos; contraindicado abaixo de 18 anos segundo a bula brasileira. Não equivale a 10 mg/mL nem ao comprimido de 6 mg, nem à loção capilar de outra jurisdição. [S7]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Confirmar indicação, forma, via, idade, peso e exposição epidemiológica. Não generalizar as orientações de ingestão em relação às refeições de fontes distintas. Não usar produtos veterinários em humanos. Conteúdo só para consulta profissional, sem habilitar cálculo. [S1–S8]
+
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Abbott • Revectina bula profissional BU 15, seções 4, 5 e 8 https://dam.abbott.com/pt-br/documents/pdfs/nossas-bulas/r/BU%2015_Revectina_Bula_do_profissional.pdf
+[S2] Abbott • Revectina bula paciente BU 15, itens 3, 4 e 6 https://dam.abbott.com/pt-br/documents/pdfs/nossas-bulas/r/BU-15-Revectina-bula-paciente-final.pdf
+[S3] CDC • Clinical Care of Strongyloides https://www.cdc.gov/strongyloides/hcp/clinical-care/index.html
+[S4] CDC • Clinical Care of Scabies https://www.cdc.gov/scabies/hcp/clinical-care/
+[S5] CDC • Clinical Care of Head Lice https://www.cdc.gov/lice/hcp/clinical-care/
+[S6] CDC • Clinical Treatment of Onchocerciasis https://www.cdc.gov/filarial-worms/hcp/clinical-care/onchocerciasis.html
+[S7] Galderma Brasil • Soolantra, bula aprovada em 31/01/2025 https://www.galderma.com/sites/default/files/2026-08/Bula_Soolantra.pdf
+[S8] Anvisa • Medicamentos veterinários: uso inadequado por humanos https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2019/medicamentos-veterinarios-uso-inadequado-por-humanos
 273
 ```
 
