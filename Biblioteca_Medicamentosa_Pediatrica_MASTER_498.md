@@ -11976,36 +11976,28 @@ FICHA 272 / 498 • CONSULTA DOCUMENTAL • 04/12/2026
 
 ```text
 273. Levomepromazina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Agitação
-psicomotora em
-psicose
->3 anos
-0,5-2 mg/kg/DIA VO, divididos em 2-3 tomadas; máximo 40 mg/dia.
-Iniciar baixo e titular à resposta. Tratamento contínuo somente
-enquanto indicação persistir. [S1]
-Cuidados paliativos -
-delirium, dor e
-sedação refratários
-1-11 anos; ≥12 anos
-1-11 anos: 350 mcg/kg/DIA (0,35 mg/kg/dia), máximo inicial 12,5
-mg/dia; titular até 3 mg/kg/dia. ≥12 anos: 12,5 mg/dia inicial, até
-200 mg/dia. Infusão contínua EV/SC por 24 h; alternativamente
-dividir total em 1-2 bolus EV/SC. Reavaliar diariamente. [S2]
-Insônia no original refere-se à sedação paliativa refratária; não a
-insônia comum. Corrigida faixa de 1m para 1 ANO e retirada
-extrapolaçãoVO.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar sedação, FR, PA, QT e sintomas extrapiramidais.
-Começar menor e 1 vez/dia na insuficiência renal grave; risco de hipotensão e anticolinergia.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 36)
-Agitação psicomotora em quadros psicóticos; adjuvante em cuidados paliativos para delírio, dor e insônia
-refratária.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - levomepromazina (aeped.es)
-[S2] APPM 2024 - levomepromazina (appm.org.uk)
-FICHA 273 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+ESQUEMAS POR INDICAÇÃO • REVISÃO DOCUMENTAL EM 04/12/2026
+LEVOZINE 4% E NEOZINE 4% — SOLUÇÕES ORAIS
+Levozine 4% (Cristália): 40 mg de levomepromazina base/mL correspondem a 44,436 mg de cloridrato/mL. O frasco usa 40 gotas/mL. As seções de composição e modo de uso não nomeiam de forma uniforme os 1 mg/gota; a equivalência aritmética é 1 mg de base/gota, não 1 mg de sal. Não habilitar conversão automática a partir da redação conflitante. [S1–S2]
+Neozine 4% (Blanver, registro 1.1524.0021): 40 mg de levomepromazina base/mL correspondem a 44,80 mg de cloridrato/mL nessa bula. O frasco conta 40 gotas/mL e a bula identifica 1 mg de levomepromazina/gota. Não transferir massa de sal, fator de gotejamento ou excipientes para outro produto. As soluções são exclusivamente orais. [S3–S4]
+PEDIATRIA — POPULAÇÃO E FINALIDADE
+A identificação das duas soluções consultadas diz uso pediátrico acima de 2 anos. A bula profissional de Levozine reserva a administração abaixo dos 6 anos a situações excepcionais e desaconselha abaixo dos 2 anos; a contraindicação abaixo de 1 ano não significa autorização a partir de 1 ano. Idade exatamente igual a 2 anos não é tratada como elegível nesta ficha. Os ramos de bula são sedação em pacientes psicóticos e adjuvância para sintomas associados à dor terminal, não insônia comum ou agitação inespecífica de pronto atendimento. Não transpor a faixa do PDF-base para esses produtos. [S1–S4]
+COMPRIMIDOS — MALEATO, APRESENTAÇÕES ADULTAS
+As bulas consultadas para Levozine e Neozine comprimidos identificam via oral e uso adulto. Para essas apresentações, 33,8 mg de maleato correspondem a 25 mg de levomepromazina e 135 mg de maleato correspondem a 100 mg de levomepromazina. Não aplicar o limite etário das gotas aos comprimidos, não inferir divisão do comprimido nem converter em volume sem apresentação apropriada. [S3–S5]
+PALIATIVOS — REFERÊNCIA ESTRANGEIRA
+O formulário britânico APPM distingue dois ramos: náusea/vômito refratário e sedação/confusão/dor refratária; a idade mínima e as faixas não são intercambiáveis. Os esquemas históricos EV/SC referem-se à formulação injetável do formulário estrangeiro, que não confirma registro, disponibilidade ou preparo no Brasil. Não injetar a solução oral; não calcular taxa de bomba nem aplicar a instrução de ajuste renal estrangeira ao produto oral brasileiro. [S6]
+MONITORIZAÇÃO E PRECAUÇÕES
+Avaliar sedação, ventilação, pressão arterial, manifestações extrapiramidais, risco de prolongamento do QT e interações com depressores do SNC, fármacos que prolongam QT e dopaminérgicos. A bula oral consultada recomenda evitar o uso na disfunção hepática ou renal; não pressupor ajuste ponderal. Conferir excipientes, inclusive sacarose e álcool, na apresentação exata. [S1–S4]
+INDICAÇÕES DOCUMENTAIS DO PDF-BASE
+Agitação em psicose e sintomas refratários em cuidados paliativos ficam documentados como contexto histórico. O texto histórico íntegro foi preservado; não libera dose, preparo, via de administração ou prescrição. Nenhum cálculo automático.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Cristália, Levozine solução oral, bula profissional https://www.cristalia.com.br/produto/442/bula-profissional
+[S2] Cristália, Levozine solução oral, bula do paciente https://www.cristalia.com.br/produto/442/bula-paciente
+[S3] Blanver, Neozine solução e comprimidos, bula do paciente https://www.blanver.com.br/wp-content/uploads/2025/06/01_Neozine_Bula_Paciente.pdf
+[S4] Anvisa, dados abertos de medicamentos; recorte de 20/11/2026, registro 1.1524.0021 associado à Blanver. A bula profissional dessa apresentação não foi autenticada nesta revisão https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/
+[S5] Cristália, Levozine comprimidos, bula do paciente https://www.cristalia.com.br/produto/119/bula-paciente
+[S6] APPM, formulário britânico 2024, Levomepromazine, pp. 126–127 https://www.appm.org.uk/_webedit/uploaded-files/All%20Files/Formulary/Formulary%202024/APPM%20formulary%206th%20edition%202024%20Final%202023-10-26.pdf#page=128
+[S7] Anvisa, índice documental do Bulário https://dados.anvisa.gov.br/dados/CONSULTAS/DOCUMENTOS/
 285
 ```
 
