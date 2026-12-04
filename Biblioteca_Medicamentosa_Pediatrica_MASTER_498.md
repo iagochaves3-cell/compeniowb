@@ -11716,61 +11716,20 @@ FICHA 264 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 ```text
 265. Lamotrigina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Epilepsias
-focais/generalizadas;
-Lennox-Gastaut - com
-valproato
-2-12 anos
-VO: semanas 1-2 0,15 mg/kg/DIA; semanas 3-4 0,3 mg/kg/DIA; depois
-aumentar ≤0,3 mg/kg/dia a cada 1-2 semanas. Manutenção 1-5
-mg/kg/dia, em 1-2 tomadas; teto 200 mg/dia. Contínuo. [S1]
-Mesmas epilepsias -
-sem valproato e sem
-indutor
-2-12 anos
-VO: semanas 1-2 0,3 mg/kg/DIA; semanas 3-4 0,6 mg/kg/DIA; subir
-≤0,6 mg/kg/dia a cada 1-2 semanas. Manutenção 1-10 mg/kg/dia em
-1-2 tomadas, teto 200 mg/dia. Contínuo. [S2]
-Mesmas epilepsias -
-indutor enzimático,
-sem valproato
-2-12 anos
-VO: semanas 1-2 0,6 mg/kg/DIA; semanas 3-4 1,2 mg/kg/DIA, dividir
-12/12 h; subir ≤1,2 mg/kg/dia a cada 1-2 semanas. Manutenção 5-15
-mg/kg/dia, teto 400 mg/dia. Contínuo. [S1]
-Mesmas epilepsias -
-adolescentes
-≥13 anos
-VO: sem interações 25 mg/dia por 2 semanas,50 mg/dia por 2
-semanas, depois +50-100 mg/dia a cada 1-2 semanas; usual 100-200
-mg/dia. Com valproato 25 mg em dias alternados por 2 semanas,25
-mg/dia por 2 semanas, depois +25-50 mg/dia a cada 1-2 semanas;
-usual 100-200 mg/dia. Com indutor sem valproato 50 mg/dia por 2
-semanas,50 mg 12/12 h por 2 semanas, depois +100 mg/dia a cada
-1-2 semanas; usual 200-400 mg/dia em 2 tomadas. [S2]
-Doses maiores são exceções de especialista; não acelerar titulação.
-Prevenção de
-episódios
-depressivos no
-transtorno bipolar
-<18 anos
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não recomendada pela bula regulatória consultada: estudo pediátrico
-não demonstrou eficácia e registrou maior relato de suicidalidade. Não
-aplicar esquema de epilepsia como posologia bipolar. [S2]
-MONITORIZAÇÃO E PRECAUÇÕES Risco de Stevens-Johnson/NET/DRESS: rash exige avaliação
-imediata. Valproato inibe depuração; carbamazepina, fenitoína, fenobarbital e primidona induzem.
-Retomar titulação após interrupção prolongada; reduzir em hepatopatia.
+Epilepsia — comparar a bula da forma prescrita. A bula brasileira de Lamictal comprimidos dispersíveis inclui terapia adjuvante pediátrica e traz tabela própria de 2 a 12 anos; a capa indica uso acima de 2 anos. Conferir com o prescritor na fronteira de 2 anos; não extrapolar para menores. A bula de Lamictal comprimidos convencionais identifica uso acima de 12 anos. Em ambas, monoterapia e terapia combinada não são instruções intercambiáveis; verificar a indicação, a síndrome e a forma específica. Não transferir essas faixas a outros produtos sem consultar sua bula. [S1, S2, S3]
+Lamictal dispersível: 5, 25, 50, 100 e 200 mg por comprimido nas bulas consultadas. A concentração de uma suspensão oral não decorre desses valores: dispersar o comprimido não autoriza retirar uma fração, e não se deve partir ou fracionar o comprimido dispersível. Se a menor unidade não permitir a dose, consultar a orientação específica da bula e a equipe; não arredondar para cima por conta própria. O cadastro e a disponibilidade de cada embalagem não foram confirmados nesta revisão. [S1]
+As tabelas de epilepsia separam uso concomitante de valproato, indutores sem valproato e ausência de interação relevante. A presença de valproato não é neutralizada automaticamente por outro antiepiléptico. Separar dose diária total de dose por tomada, fase de titulação e manutenção; não transpor limites entre as tabelas, nem aumentar ou retomar a dose por conta própria. Conferir a tabela brasileira da apresentação e o protocolo aplicável. [S1, S2, S3]
+Transtorno bipolar — a bula brasileira não indica Lamictal para menores de 18 anos. Não reutilizar a titulação de epilepsia para a indicação psiquiátrica. [S1, S2]
+MONITORIZAÇÃO E PRECAUÇÕES
+Exantema novo exige avaliação imediata, sobretudo nas primeiras semanas ou após aumento da dose. Lesões em mucosas, bolhas, febre ou sinais sistêmicos podem acompanhar reações graves, como síndrome de Stevens-Johnson, necrólise epidérmica tóxica ou DRESS. Valproato, dose inicial excessiva e escalonamento rápido aumentam o risco de exantema. Após interrupção, não retomar diretamente a dose anterior: a bula indica reavaliar o escalonamento, em especial quando o intervalo supera cinco meias-vidas. A meia-vida depende das interações e do contexto clínico; não converter a regra em um número fixo de dias. Uso interrompido por exantema requer decisão especializada. [S1, S2]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 36)
-Epilepsias focais e generalizadas (incluindo Lennox-Gastaut); prevenção de episódios depressivos no transtorno
-bipolar.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] IWK - lamotrigine (dir.iwk.nshealth.ca)
-[S2] GSK - Lamictal dispersível, SmPC (medicines.org.uk)
-FICHA 265 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Epilepsias focais e generalizadas, incluindo Lennox–Gastaut, e prevenção de episódios depressivos no transtorno bipolar. O texto anterior permanece no histórico; esta ficha não gera cálculo ou prescrição.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] GSK Brasil — Lamictal dispersível, bulas profissional e do paciente, 08/05/2026: https://br.gsk.com/media/3vzebm45/lamictal-comprimidos-dispers%C3%ADveis.pdf
+[S2] GSK Brasil — Lamictal comprimidos convencionais, bulas profissional e do paciente, 08/05/2026: https://br.gsk.com/media/od0j15hy/lamictal.pdf
+[S3] Ministério da Saúde — PCDT Epilepsia, anexo alterado em 05/05/2026: https://www.gov.br/saude/pt-br/assuntos/pcdt/e/epilepsia/view
+[S4] Anvisa — consulta oficial de bulas: https://consultas.anvisa.gov.br/#/bulario/
+FICHA 265 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 277
 ```
 
