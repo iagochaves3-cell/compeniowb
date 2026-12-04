@@ -11663,43 +11663,22 @@ FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
 
 ```text
 263. Lacosamida
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Crises focais -
-adjuvância
-≥2 anos e ≥10 kg; <16
-anos off-label frente à
-bula BR do original
-VO 1 mg/kg/dose 12/12 h; após 1 semana 2 mg/kg/dose 12/12 h;
-aumentar 1 mg/kg/dose por semana. Tetos por dose: 10-<20 kg 6
-mg/kg; 20-<30 kg 5 mg/kg; 30-<50 kg 4 mg/kg. ≥50 kg: 50 mg
-12/12 h, aumentando 50 mg/dose/semana até 200 mg 12/12 h.
-Contínuo. [S1]
-Crises
-tônico-clônicas
-generalizadas -
-adjuvância
-≥4 anos e ≥10 kg;
-adjuvância para crises
-tônico-clônicas
-generalizadas
-VO 1 mg/kg/dose 12/12 h; após 1 semana 2 mg/kg/dose 12/12 h;
-aumentar 1 mg/kg/dose por semana. Tetos por dose: 10-<20 kg 6
-mg/kg; 20-<30 kg 5 mg/kg; 30-<50 kg 4 mg/kg. ≥50 kg: 50 mg
-12/12 h, aumentando 50 mg/dose/semana até 200 mg 12/12 h.
-Contínuo. [S1]
-Fonte EMA sustenta indicação internacional; não altera registro BR
-automaticamente.
-MONITORIZAÇÃO E PRECAUÇÕES ECG/intervalo PR; contraindicado bloqueio AV 2º/3º grau. CrCl
-≤30: <50 kg reduzir teto 25%; ≥50 kg teto 250 mg/dia. Hepatopatia leve/moderada: <50 kg reduzir
-teto 25%; ≥50 kg teto 300 mg/dia. Desmame gradual.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 35)
-Tratamento adjuvante de crises epilépticas focais a partir de 16 anos nas bulas brasileiras (uso abaixo de
-16 anos ou em generalizadas, off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] EMA - Vimpat, informação do produto (ema.europa.eu)
-FICHA 263 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+INDICAÇÕES POR APRESENTAÇÃO • CONSULTA DOCUMENTAL
+Brasil — Vimpat, UCB, registro 1.2361.0081 [S1–S3]. O texto profissional reproduzido da revisão R20_Julho/2026 distingue comprimidos revestidos e solução para infusão: a seção Indicações descreve, a partir de 4 anos, monoterapia ou adjuvância para crises focais e adjuvância para crises tônico-clônicas de início generalizado na epilepsia idiopática generalizada. Não estender essa leitura à solução oral.
+Solução oral brasileira de Vimpat 10 mg/mL, frasco de 200 mL: a seção Indicações da revisão R19_Dezembro/2025 reproduzida descreve as indicações correspondentes a partir de 16 anos. A bula brasileira mais antiga, preservada no histórico, também descrevia 16 anos. Antes de usar, confirmar no Bulário a revisão vigente para o produto e a apresentação; a reprodução consultada não substitui essa checagem.
+APRESENTAÇÕES E UNIDADES
+Comprimidos revestidos orais: 50, 100, 150 e 200 mg por comprimido. Não presumir fracionamento. Solução oral: 10 mg/mL; 200 mL contêm 2.000 mg no frasco. Solução para infusão intravenosa: 10 mg/mL; 20 mL contêm 200 mg no frasco. A concentração nominal igual não torna as vias intercambiáveis. O conteúdo do frasco não é uma dose.
+JURISDIÇÕES E ESQUEMAS NÃO INTERCAMBIÁVEIS
+EMA [S4]: crises focais, mono ou adjuvância a partir de 2 anos; crises tônico-clônicas primárias generalizadas, apenas adjuvância a partir de 4 anos na epilepsia generalizada idiopática. DailyMed [S5] descreve outro limite para crises focais nos Estados Unidos. Nenhum desses rótulos substitui a bula brasileira da apresentação. As faixas de peso e os limites da monoterapia e da adjuvância são diferentes; não usar um esquema como substituto do outro. A ficha original preservada em backup descrevia esquemas europeus; não usar seus números como posologia brasileira ou como esquema de resgate.
+MONITORIZAÇÃO E PRECAUÇÕES
+A bula brasileira descreve contraindicação em hipersensibilidade e bloqueio atrioventricular de segundo ou terceiro grau. Considerar risco de prolongamento do PR, cardiopatia, fármacos que afetam condução e necessidade de avaliação eletrocardiográfica conforme a situação. Função renal e hepática, peso, via, indicação e demais antiepilépticos precisam de avaliação específica. Não liberar dose, titulação, conversão de via, volume individual ou prescrição automática a partir desta ficha.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Bulário Eletrônico da Anvisa https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+[S2] UCB — bula profissional reproduzida, seções por apresentação https://dosario.com.br/medicamentos/lacosamida/bula/
+[S3] UCB — bula do paciente, versão histórica em PDF https://bula-anvisa.s3.sa-east-1.amazonaws.com/123610081_paciente.pdf
+[S4] EMA — informação oficial do produto https://www.ema.europa.eu/pt/documents/product-information/vimpat-epar-product-information_pt.pdf
+[S5] DailyMed — bula UCB para os Estados Unidos https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e79b42c-38a3-4b2c-a196-a5a1948250e2
+[S6] Anvisa — lista de medicamentos de referência https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
 275
 ```
 
