@@ -11778,64 +11778,29 @@ FICHA 265 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 ```text
 266. Lansoprazol
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-DRGE com esofagite
-1-11 anos
-≤30 kg: 15 mg VO 24/24 h; >30 kg: 30 mg VO 24/24 h, até 12
-semanas; administrar 30 min antes de comer. Reavaliar resposta.
-[S1, S2]
-Se persistência documentada apesar de técnica/adesão, IWK admite
-aumento especializado, até 3 mg/kg/dia ou 60 mg/dia, o menor, em
-1-2 tomadas.
-DRGE/esofagite;
-úlcera péptica
-≥12 anos
-DRGE sem erosão 15 mg/dia até 8 semanas; esofagite 30 mg/dia por
-8 semanas, podendo prolongar 8 se não curada. Úlcera duodenal 15
-mg/dia por 4 semanas; úlcera gástrica 30 mg/dia até 8 semanas. VO.
-[S2]
-Erradicação de
-H.pylori
-Crianças ≥15 kg;
-off-label conforme
-formulação
-VO por 14 dias: 15-24 kg, 15 mg 12/12 h; 25-34 kg, 30 mg 12/12 h;
->35 kg, 30 mg 12/12 h, podendo 8/8 h em esquema especializado.
-Em ≥12 anos, AEP admite 30 mg 12/12 h ou 8/8 h conforme regime
-combinado. Aos 35 kg e <12 anos, confirmar o limite impreciso da
-tabela UCSF com gastroenterologia. [S3, S4, S2]
-Dose específica de lansoprazol; não intercambiável com dose de
-omeprazol. Não usar monoterapia.
-DRGE com esofagite
-comprovada no
-lactente - uso
-excepcional
-28 dias-<1 ano;
-off-label,
-gastroenterologia
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-AEP: 28 dias-<10 semanas, 0,2-0,3 mg/kg VO 24/24 h; ≥10
-semanas, 1-2 mg/kg VO 24/24 h. Alternativa institucional IWK em 28
-dias-<1 ano: 1-2 mg/kg 24/24 h OU 0,5-1 mg/kg 12/12 h. Doses
-maiores no lactente jovem exigem gastroenterologia. Curso curto,
-conforme doença documentada e resposta. [S1, S2]
-As fontes divergem no lactente jovem; não escolher
-automaticamente o extremo superior. Eficácia para refluxo
-inespecífico <1 ano não demonstrada; não tratar regurgitação
-fisiológica.
-MONITORIZAÇÃO E PRECAUÇÕES Não esmagar grânulos gastrorresistentes. Na hepatopatia
-moderada/grave reduzir 50%; não requer ajuste renal. <1 ano: não usar para regurgitação fisiológica;
-eficácia não demonstrada.
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+DRGE sintomática ou esofagite erosiva • 1 a 11 anos
+Referência dos Estados Unidos (Prevacid/Prevacid SoluTab, §2.2): até 30 kg inclusive, 15 mg VO uma vez ao dia; acima de 30 kg, 30 mg VO uma vez ao dia. Limite de duração dessa bula: 12 semanas, não uma duração obrigatória. Distinguir indicação clínica da adequação da formulação no Brasil. [S3, S4]
+DRGE sintomática ou esofagite erosiva • 12 a 17 anos
+A mesma referência americana distingue DRGE não erosiva (15 mg VO uma vez ao dia) de esofagite erosiva (30 mg VO uma vez ao dia), até 8 semanas. As doses de úlcera péptica da seção adulta dessa bula não são esquemas pediátricos autorizados aos 12 anos. [S3]
+Lactentes menores de 1 ano e neonatos
+Não usar para regurgitação fisiológica ou irritabilidade isolada em lactentes saudáveis. A bula americana não recomenda o produto antes de 1 ano: o ensaio não demonstrou benefício para DRGE sintomática nessa população e há sinal de segurança não clínico. Suspeita de esofagite ou doença complicada exige avaliação especializada; sem dose neonatal ou de lactente nesta ficha. [S3, S4]
+Helicobacter pylori • crianças e adolescentes
+A diretriz conjunta ESPGHAN/NASPGHAN orienta escolha do esquema combinado conforme sensibilidade antimicrobiana, evitando claritromicina empírica quando não conhecida. Não usar lansoprazol isoladamente para erradicar. A tabela da diretriz não sustenta importar a antiga tabela institucional de lansoprazol como regra universal ou substituir outro IBP na mesma quantidade em mg. Confirmar erradicação 6–8 semanas após o tratamento com teste validado para essa finalidade. [S5]
+MONITORIZAÇÃO E PRECAUÇÕES
+Produto brasileiro conferido: Lanzopept, Geolab, registro 1.5423.0016, cápsula dura oral de liberação retardada, 30 mg por cápsula, embalagens de 14 ou 28. Bulas do paciente e profissional V.05 (08/2026) rotulam uso adulto; a bula profissional informa que segurança e eficácia em crianças não foram estabelecidas para o produto. O índice Anvisa de 19/11/2026 vincula o produto ao expediente 0775474/26-6. Isso não confirma disponibilidade nem registro ativo de todas as apresentações de lansoprazol. [S1, S2, S6]
+O fabricante brasileiro orienta engolir essa cápsula intacta: não partir, abrir ou mastigar. As instruções americanas para dispersar ou administrar por sonda dizem respeito às formulações especificadas na bula estrangeira, não a esta cápsula. Não inferir concentração em mg/mL ou obter 15 mg fracionando a cápsula de 30 mg. [S1, S2, S3]
+Não aplicar redução de 50% como regra universal na hepatopatia: o Lanzopept adulto não exige ajuste inicial na disfunção leve a moderada, enquanto a referência americana distingue insuficiência hepática grave. Individualizar pela bula do produto confirmado. Checar hipersensibilidade e interações antes do uso; revisar a indicação e o tempo de supressão ácida. Nenhum cálculo ou prescrição foi habilitado. [S1, S2, S3, S4]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 36)
-Tratamento da DRGE com esofagite, úlcera péptica e erradicação de *H. pylori*.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] IWK - lansoprazole (dir.iwk.nshealth.ca)
-[S2] AEP/Pediamécum - lansoprazol (aeped.es)
-[S3] UCSF - IBP para H.pylori em pediatria (idmp.ucsf.edu)
-[S4] ESPGHAN/NASPGHAN 2024 - H.pylori (espghan.org)
-FICHA 266 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+DRGE com esofagite, úlcera péptica e erradicação de H. pylori. O registro histórico não estabelece indicação pediátrica brasileira.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Geolab • Lanzopept • bula profissional V.05, §§4–8. https://www.geolab.com.br/wp-content/uploads/2021/05/bula_1793994285413.pdf
+[S2] Geolab • Lanzopept • bula do paciente V.05, apresentação e modo de usar. https://www.geolab.com.br/wp-content/uploads/2021/05/bula_1793994278023.pdf
+[S3] DailyMed • Prevacid/Prevacid SoluTab • EUA, §§2.1, 2.2, 2.3, 2.4, 5.12 e 8.4. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71ba78cb-7e46-43eb-9425-fa130f537f84
+[S4] NASPGHAN/ESPGHAN • diretriz de DRGE pediátrica, recomendações 5.2–5.6. https://doi.org/10.1097/MPG.0000000000001889
+[S5] ESPGHAN/NASPGHAN • H. pylori em crianças e adolescentes, 2024, recomendações 12, 14, 17 e 18. https://doi.org/10.1002/jpn3.12314
+[S6] Anvisa • índice do Bulário e Sistema de Consultas, processo 25351.008511/2003-71. https://consultas.anvisa.gov.br/#/bulario/
+FICHA 266 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 278
 ```
 
