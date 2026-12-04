@@ -11943,21 +11943,29 @@ FICHA 270 / 498 • CONSULTA DOCUMENTAL • REVISÃO 04/12/2026
 ```text
 271. Levodropropizina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Tosse seca/irritativa
->2 anos
-1 mg/kg/dose VO até 3 vezes/dia (máximo 3 mg/kg/dia); intervalo
-mínimo 6 h. >12 anos 60 mg/dose até 3 vezes/dia, máximo 180
-mg/dia. Suspender quando cessar tosse; reavaliar se persistente
-após 4-5 dias. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Evitar em tosse produtiva com hipersecreção, depuração
-mucociliar reduzida e hepatopatia grave. Cautela renal grave/sedativos; contraindicado <2 anos.
+CONSULTA DOCUMENTAL • SEM CÁLCULO OU PRESCRIÇÃO AUTOMÁTICA
+Tosse seca, irritativa e sem expectoração: supressão sintomática não trata a causa e não é uma indicação automática para tosse viral, bronquiolite, asma ou pneumonia.
+APRESENTAÇÕES • NÃO INTERCAMBIAR
+Percof (Eurofarma, 1.0043.0645) é levodropropizina, não dropropizina nem associação. O rótulo brasileiro Anvisa 1.0043.0645.003-6 identifica xarope oral 6 mg/mL, frasco de 120 mL [S1]. A cópia da VPS V03 de 2026 é consultiva; o par VP/VPS vigente do Percof não foi recuperado diretamente no portal [S2].
+Antux (Aché, 1.0573.0205): xarope oral 6 mg/mL [S3–S4]; solução oral em gotas 30 mg/mL, com 30 gotas/mL e 1 mg/gota apenas no gotejador desse produto [S5–S6]. As concentrações diferem cinco vezes; não transportar mL, gotas, excipientes ou regras entre apresentações. As bulas consultadas das gotas divergem no teor de álcool (VP BU06c: 14,3%; VPS BU04: 16,3%); confirmar a versão vigente e o rótulo antes de quantificar exposição.
+IDADE E POSOLOGIA DOCUMENTAL • XAROPE
+VPS do Antux, §8: acima de 2 anos, referência ponderal de 1 mg/kg por administração, até três administrações/dia (3 mg/kg/dia nesse regime). A seção de adultos e crianças acima de 12 anos descreve 10 mL, três vezes/dia, com intervalo mínimo de 6 h. A bula também menciona limite diário de 30 mL do xarope (180 mg), não um teto pediátrico independente do peso. As faixas aproximadas em mL não são equivalentes a 1 mg/kg em todos os pesos; não automatizar arredondamento ou interpolações. O texto de indicação usa “acima de 2”, enquanto a contraindicação abrange menores de 2; não inferir elegibilidade no dia em que completa 2 anos. Exige avaliação se a tosse não melhorar após 4–5 dias ou se surgirem outros sintomas [S3–S4]. Não derivar um esquema em gotas da referência do xarope.
+MONITORIZAÇÃO E PRECAUÇÕES
+Evitar supressão da tosse com hipersecreção ou depuração mucociliar comprometida. Respeitar hipersensibilidade e contraindicação abaixo de 2 anos; considerar insuficiência hepática grave, insuficiência renal grave, sonolência, sedativos e excipientes (álcool/açúcares conforme produto). A cópia da VPS V03 do Percof e a VP BU06c de Antux gotas alertam para hepatotoxicidade e controles laboratoriais; confirmar as orientações na bula da apresentação exata [S2–S6].
+EVIDÊNCIA E LIMITES
+Ensaio pediátrico antigo comparou levodropropizina com dropropizina, sem placebo, em curso curto; a dose estudada não substitui a bula brasileira. Série retrospectiva de tosse pós-viral não estabelece benefício causal sobre a resolução espontânea. Nenhum desses achados sustenta esquema rotineiro [S7–S8].
 INDICAÇÕES DO PDF-BASE (registro documental, p. 36)
-Alívio sintomático da tosse seca e irritativa em crianças acima de 2 anos e adultos.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Eurofarma - bula profissional Percof (uploads.consultaremedios.com.br)
-FICHA 271 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Tosse seca e irritativa; confirmar o produto, a idade e o quadro clínico antes de considerar tratamento sintomático.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Anvisa, rótulo aprovado do Percof, apresentação 003-6. https://consultas.anvisa.gov.br/api/consulta/medicamento/1/250000026909811/rotulo/P/37403007?Authorization=Guest
+[S2] Eurofarma, cópia documental da VPS V03 do Percof, §§ 4–8, em repositório secundário. https://dosario.com.br/medicamentos/dropropizina-levodropropizina/bula/
+[S3] Aché, Antux xarope, VPS BU04, §§ 4–8. https://www.ache.com.br/wp-content/uploads/ANTUX-VPS-XAROPE-SITE-1.pdf
+[S4] Aché, Antux xarope, VP BU06c. https://www.ache.com.br/wp-content/uploads/application/pdf/bula-paciente-antux-xarope.pdf
+[S5] Aché, Antux gotas, VPS BU04, composição. https://www.ache.com.br/wp-content/uploads/ANTUX-VPS-GOTAS-SITE-3.pdf
+[S6] Aché, Antux gotas, VP BU06c, composição. https://www.ache.com.br/arquivos/bula-paciente-antux-gotas.pdf
+[S7] Banderali et al., ensaio comparativo. https://pubmed.ncbi.nlm.nih.gov/7649341/
+[S8] Estudo retrospectivo de tosse pós-viral. https://pubmed.ncbi.nlm.nih.gov/39480163/
+FICHA 271 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 283
 ```
 
