@@ -11478,30 +11478,28 @@ FICHA 258 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 ```text
 259. Isossorbida (Dinitrato / Mononitrato)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Angina; insuficiência
-cardíaca crônica
-descompensada
-População pediátrica
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Mononitrato: dose pediátrica não estabelecida na bula. Dinitrato:
-AEMPS não recomenda em crianças/adolescentes por falta de dados
-de segurança/eficácia. Não extrapolar doses adultas nem trocar um
-sal pelo outro. [S1, S2]
-Indicações adultas do original preservadas. Uso excepcional
-pediátrico requer definição do sal e protocolo cardiológico com fonte
-própria.
-MONITORIZAÇÃO E PRECAUÇÕES Contraindicado com inibidores de PDE 5/riociguate e em
-hipotensão importante. Monitorar PA, cefaleia, tolerância aos nitratos e metemoglobinemia.
+Angina e insuficiência cardíaca — as apresentações brasileiras abaixo são de uso adulto. As bulas consultadas não dão um esquema pediátrico ou neonatal aplicável a essas indicações. Não converter uma dose adulta por peso, não usar a associação dinitrato/hidralazina de adultos como se fosse protocolo pediátrico e não substituir um nitrato pelo outro. Se houver indicação excepcional, a escolha depende de avaliação cardiológica e protocolo específico para diagnóstico, hemodinâmica, via e produto. [S1, S2, S3, S4, S5, S8]
+
+APRESENTAÇÕES
+Dinitrato de isossorbida — Isordil®, EMS Sigma Pharma, registro indicado nas bulas 1.3569.0015: 10 mg em comprimido oral e 5 mg em comprimido sublingual, ambas apresentações adultas. A bula profissional diferencia prevenção com o comprimido oral de tratamento da crise com a apresentação sublingual; isso não é indicação pediátrica. Na composição da revisão de 17/03/2026, 40 mg da mistura a 25% correspondem a 10 mg do princípio ativo, e 20 mg da mistura correspondem a 5 mg. Não usar 40 mg ou 20 mg como força do comprimido. Embalagem fracionável e sulco não autorizam fracionar a dose: a bula consultada orienta não partir nem mastigar. [S1, S2]
+
+Mononitrato de isossorbida — genérico Aché, registro indicado na bula 1.0573.0581: comprimidos orais de 20 mg ou 40 mg, de uso adulto. A equivalência de composição declarada é 15,3 mg ou 30,6 mg de isossorbida, respectivamente; não equivale à mesma quantidade de dinitrato. Coronar® 20 mg oral é uma apresentação distinta; a documentação brasileira também descreve mononitrato injetável, distinto dos comprimidos por via e unidade. Não inferir apresentação ativa, estoque, equivalência entre marcas ou indicação atual da nota histórica do Ministério da Saúde. [S3, S4, S6]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Não associar a inibidores da PDE5, inclusive quando usados para hipertensão pulmonar: pode haver hipotensão importante. A associação de nitratos com riociguate é contraindicada conforme a rotulagem regulatória consultada. Conferir pressão arterial, perfusão e demais vasodilatadores; cefaleia, hipotensão ortostática, síncope e tolerância a nitratos são riscos descritos. Considerar metemoglobinemia em suspeita de toxicidade, não como exigência de dosagem seriada para todo usuário. A referência espanhola Iso-Lacer consta revogada e com comercialização suspensa: serve apenas como comparação histórica e não informa status brasileiro. [S1, S2, S3, S5, S7]
+
 INDICAÇÕES DO PDF-BASE (registro documental, p. 35)
-Profilaxia e tratamento da angina; insuficiência cardíaca crônica descompensada (uso adulto
-predominante).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Biolab - bula profissional Coronar, mononitrato (uploads.consultaremedios.com.br)
-[S2] AEMPS - Iso-Lacer, dinitrato de isossorbida (cima.aemps.es)
-FICHA 259 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Prevenção e tratamento de angina e insuficiência cardíaca crônica descompensada, em contexto adulto no acervo. Sem cálculo automático nesta ficha.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] EMS Sigma Pharma, Isordil — bula profissional, reprodução do PDF do Bulário: https://dadosmedicamentos.com.br/bulas-pdf/135690015/profissional
+[S2] EMS Sigma Pharma, Isordil — bula do paciente, reprodução do PDF do Bulário: https://dadosmedicamentos.com.br/bulas-pdf/135690015/paciente
+[S3] Aché — mononitrato, bula do paciente e acesso à versão profissional: https://www.ache.com.br/produto/genericos-sob-prescricao/mononitrato-de-isossorbida/
+[S4] Biolab, Coronar 20 mg — bula profissional: https://www.biolabstudio.com.br/_arquivos/produtos/bulas/2019-08-19-14h43m21s-2699-CORONAR_%20Comprimidos_Bula_%20Profissional.pdf
+[S5] DailyMed — dinitrato de isossorbida, rótulo dos EUA; pediatria e interações: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6df6a2fa-c56c-4eb6-a485-c16585420eb0
+[S6] Ministério da Saúde — Nota Técnica nº 339/2013, referência histórica: https://www.gov.br/saude/pt-br/composicao/conjur/demandas-judiciais/notas-tecnicas/notas-tecnicas-medicamentos/m/mononitrato-e-dinitrato-de-isossorbida.pdf/view
+[S7] AEMPS — Iso-Lacer, ficha técnica histórica: https://cima.aemps.es/cima/dochtml/ft/49679/FichaTecnica_49679.html
+[S8] ISHLT — diretriz de insuficiência cardíaca pediátrica, 2025: https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-management-of-pediatric-heart-failure
+FICHA 259 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 271
 ```
 
