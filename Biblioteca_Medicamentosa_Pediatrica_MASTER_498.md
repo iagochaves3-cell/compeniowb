@@ -11323,59 +11323,35 @@ FICHA 253 / 498 • REVISÃO DOCUMENTAL • SEM CÁLCULO AUTOMÁTICO
 ```text
 254. Insulina Regular (Humana)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Cetoacidose
-diabética
-Crianças e
-adolescentes
-Iniciar EV contínua após 1 h de fluidos: 0,05 U/kg/h em <5 anos, se
-glicemia <270 mg/dL no início da infusão após fluidos, ou durante
-transporte com monitorização bioquímica limitada; 0,1 U/kg/h nos
-demais. Sem bolus inicial. Manter até resolver cetose/acidemia e
-tolerar alimentação, com sobreposição de 30-60 min após insulina
-rápida SC. Preparar 50 U + SF 0,9% q.s.p. 50 mL = 1 U/mL; mL/h =
-U/kg/h × peso ÷ 1. [S1]
-Corrigir K+ <3 mmol/L antes da insulina; acrescentar glicose para
-manter insulina até resolução.
-Controle glicêmico
-habitual
-Crianças e
-adolescentes
-Regular SC 30 minutos antes das refeições; dose bolus total diária
-repartida nas refeições e ajustada pela glicemia e carboidratos. Não
-há U/kg/dose universal. Tratamento contínuo. [S2]
-Hipercalemia grave
-Crianças e
-adolescentes
-Regular 0,1 U/kg EV (máx. 10 U) associada a glicose 0,5 g/kg EV =
-SG 10% 5 mL/kg. Reavaliar K+/glicemia; se persistência, infusão 0,1
-U/kg/h com oferta de glicose titulada. Diluição 1 U/mL; para infusão
-mL/h = 0,1 × peso. [S3]
-Não repetir automaticamente bolus. Glicemia a cada 30-60 min e
-vigilância após efeito. SG 10% isolado conforme RCH na ausência de
-hiponatremia; se hiponatremia, adequar solução e aporte de sódio
-ao protocolo, preservando a dose de glicose.
-Cetoacidose leve -
-alternativa
-subcutânea
-Crianças selecionadas
-pela endocrinologia
-Regular 0,1 U/kg SC inicialmente, depois 0,1 U/kg SC a cada 2 h.
-Após corrigir acidose, 0,1 U/kg a cada 4-6 h, até transição ao regime
-habitual. [S1]
-Alternativa institucional para CAD leve, com reavaliação frequente;
-não substituir infusão EV em CAD grave/choque.
-MONITORIZAÇÃO E PRECAUÇÕES Dupla checagem U versus mU, solução 100 U/mL versus final.
-ECG, glicemia, K+, Na+, gasometria; considerar adsorção ao equipo no preparo institucional.
+Controle glicêmico habitual: insulina humana solúvel de ação curta. A dose subcutânea prandial é individualizada pela equipe (glicemia, carboidratos, atividade, sensibilidade e esquema basal). A bula do Novolin R relaciona a administração à refeição com carboidrato nos 30 minutos seguintes. Não adotar uma dose ponderal universal nem substituir NPH ou análogo rápido pelo mesmo esquema. [1–10]
+APRESENTAÇÕES BRASILEIRAS • CONFIRMAR PRODUTO, RÓTULO E VIA
+Humulin R, Lilly, registro 1.1260.0181: 100 UI/mL; frasco de 10 mL contém 1.000 UI; refil de 3 mL contém 300 UI. Cabeçalho das bulas profissionais: uso pediátrico acima de 3 anos; não converter para limiar inclusivo. As bulas citam outras vias para a solução, mas o refil foi concebido para caneta compatível e a via não se deduz do teor. Para protocolos hospitalares preferir apresentação de frasco e verificar instruções específicas do produto. [1–4]
+Novolin R, Novo Nordisk, registro 1.1766.0003: frasco de 10 mL (1.000 UI), Penfill de 3 mL (300 UI) e FlexPen de 3 mL (300 UI), todos 100 UI/mL. As bulas de 17/04/2026 identificam uso pediátrico, sem estabelecer no cabeçalho uma regra neonatal. Frasco e canetas não são utensílios intercambiáveis. Para uso EV de caneta/carpule, as bulas Novolin R reservam exceção profissional se não houver frasco, sem uso da caneta como dispositivo EV. Não generalizar essa exceção a outras insulinas. [5–10]
+CETOACIDOSE DIABÉTICA PEDIÁTRICA • PROTOCOLOS SEPARADOS
+RCH: insulina EV contínua após a primeira hora de reposição hídrica, sem bolus inicial. Considera 0,05 UI/kg/h em menores de 5 anos, transferência com monitorização bioquímica limitada ou glicemia inferior a 15 mmol/L no início; 0,1 UI/kg/h nos demais dentro desse protocolo. Se K inferior a 3,0 mmol/L, corrige-se antes de iniciar. A alternativa subcutânea na CAD leve exige decisão especializada e, no RCH, refere-se a Actrapid ou NovoRapid, não a qualquer insulina regular nem à CAD grave. [11]
+ISPAD: a faixa 0,05–0,1 UI/kg/h para insulina regular solúvel continua vinculada à gravidade e resposta; o critério de pH superior a 7,15 para considerar 0,05 UI/kg/h não é o mesmo conjunto de critérios do RCH. Insulina e glicose são ajustadas conforme evolução da cetose e acidose, não se interrompe a infusão só por normalizar glicemia. As etapas de hidratação, K, monitorização e transição seguem o mesmo protocolo escolhido. [12]
+HIPERCALEMIA • NÃO CONFUNDIR COM A CAD
+RCH: o esquema para hipercalemia grave permite insulina de ação curta com glicose EV, em emergência monitorizada e com reavaliação; já o esquema de infusão da forma moderada tem veículo e contexto próprios. Eles não são repetição automática. A perfusão de glicose, o sódio da solução e o ajuste pelo estado glicêmico exigem avaliação clínica. Não copiar a regra de bolus da hipercalemia para a CAD, nem usar a taxa de CAD como dose de bolus. [13]
+CONFERÊNCIA DE UNIDADES E SEGURANÇA
+100 UI/mL é a concentração comercial. 1 UI/mL, quando previsto pelo protocolo institucional, é concentração final distinta. Exemplo apenas dimensional: 50 UI correspondem a 0,5 mL da apresentação de 100 UI/mL; 50 UI em 50 mL finais correspondem a 1 UI/mL e não a 50 mL de diluente mais o volume aspirado. Não converter UI em mg nem usar mL/h como UI/h. Hipoglicemia, hipocalemia e erros de concentração exigem monitorização e dupla checagem profissional independente. Não compartilhar dispositivos; confirmar via, compatibilidade e rótulo. Nenhum dispositivo de prescrição ou cálculo foi habilitado. [1–14]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 34)
-Tratamento da cetoacidose diabética; controle glicêmico e tratamento de urgência da hipercalemia grave
-associada à glicose.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] RCH 2025 - cetoacidose pediátrica (rch.org.au)
-[S2] SBD - insulina regular (diretriz.diabetes.org.br)
-[S3] RCH - hipercalemia (rch.org.au)
-FICHA 254 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Cetoacidose diabética, controle glicêmico habitual e hipercalemia grave associada à glicose. A fonte documental não equivale a indicação pediátrica aprovada na bula para cada apresentação nem autoriza automação.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[1] Humulin R frasco, VP: https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:e7b721d7-104d-4568-89c9-6c5537a78952/renditions/original/as/Humulin%C2%AE_R_Frasco-ampola_Bula_Paciente.pdf?assetname=Humulin%C2%AE_R_Frasco-ampola_Bula_Paciente.pdf_NEW_TAB
+[2] Humulin R frasco, VPS: https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:cd56ba80-1c61-4f6a-a4b6-93118e653922/renditions/original/as/Humulin%C2%AE-R-Frasco-ampola_Bula_HCP.pdf?assetname=Humulin%C2%AE+R+Frasco-ampola_Bula_HCP.pdf_NEW_TAB
+[3] Humulin R refil, VP: https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:4a5e66df-6c87-473f-b719-dd53622322ba/renditions/original/as/Humulin%C2%AE_R_Refil_Bula_Paciente.pdf?assetname=Humulin%C2%AE_R_Refil_Bula_Paciente.pdf_NEW_TAB
+[4] Humulin R refil, VPS: https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f6436935-2b21-4ad0-9eca-463c3ac79c35/renditions/original/as/Humulin%C2%AE_R_Refil_Bula_HCP.pdf?assetname=Humulin%C2%AE_R_Refil_Bula_HCP.pdf_NEW_TAB
+[5] Novolin R frasco, VP: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Novolin%20R%20Frasco%20-%20Bula%20Paciente.pdf
+[6] Novolin R frasco, VPS: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/Novolin%20R%20Frasco%20-%20Bula%20Profissional.pdf
+[7] Novolin R Penfill, VP: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Novolin%20R%20Penfill%20-%20Bula%20Paciente.pdf
+[8] Novolin R Penfill, VPS: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/Novolin%20R%20Penfill%20-%20Bula%20Profissional.pdf
+[9] Novolin R FlexPen, VP: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Novolin%20R%20FlexPen%20-%20Bula%20Paciente.pdf
+[10] Novolin R FlexPen, VPS: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/Novolin%20R%20FlexPen%20-%20Bula%20Profissional%20de%20Sa%C3%BAde.pdf
+[11] RCH: cetoacidose diabética pediátrica: https://www.rch.org.au/clinicalguide/guideline_index/Diabetic_Ketoacidosis/
+[12] ISPAD: cetoacidose e estado hiperosmolar: https://doi.org/10.1111/pedi.13406
+[13] RCH: hipercalemia pediátrica: https://www.rch.org.au/clinicalguide/guideline_index/Hyperkalaemia/
+[14] Anvisa: Bulário Eletrônico: https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+FICHA 254 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 266
 ```
 
