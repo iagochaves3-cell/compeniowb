@@ -11910,36 +11910,33 @@ FICHA 271 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 
 ```text
 272. Levofloxacino
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Pneumonia, sinusite
-ou pielonefrite grave
-por agente
-suscetível
->6 meses, uso
-selecionado/off-label
-6 meses-<5 anos 10 mg/kg/dose VO/EV 12/12 h; ≥5 anos 10
-mg/kg/dose 24/24 h; máximo 750 mg/dia. Duração 7-14 dias,
-dirigida ao foco, cultura e resposta. [S1]
-Alternativa quando resistência/alergia impede opções preferenciais;
-não usar rotineiramente em sinusite viral.
-Tuberculose
-drogarresistente
-Crianças
-15-20 mg/kg/dose VO 24/24 h (máximo 1000 mg/dia), em associação
-a esquema antituberculose definido por suscetibilidade. Duração
-corresponde ao regime de TB resistente, não 7-14 dias. [S1]
-Não usar monoterapia; esquema total exige classificação da
-resistência.
-MONITORIZAÇÃO E PRECAUÇÕES Ajustar em insuficiência renal. Monitorar QT, tendão, neuropatia,
-glicemia e SNC. Separar VO de ferro/cálcio/antiácidos; não misturar EV com bicarbonato/heparina.
+ESQUEMAS POR INDICAÇÃO • REVISÃO DOCUMENTAL EM 04/12/2026
+USO SISTÊMICO — VIA ORAL E INFUSÃO IV NÃO SÃO INTERCAMBIÁVEIS
+Eurofarma VO (registro 1.0043.1176): comprimido revestido de 500 mg de levofloxacino base; a bula declara 512,5 mg do hemi-hidrato por comprimido. Uso adulto. Não tratar a massa do hemi-hidrato como dose em base nem inferir fracionamento pelo vinco. [S1–S2]
+Eurofarma IV (registro 1.0043.1262): bolsa de 150 mL, 750 mg de base (5 mg/mL); a bula declara 5,125 mg/mL do hemi-hidrato. Uso adulto, infusão intravenosa, sistema fechado. [S3–S4]
+Levotac IV (Cristália): bolsa de 100 mL, 500 mg de base (5 mg/mL), em glicose 5%; a bula declara 5,12 mg/mL do hemi-hidrato. O rótulo Anvisa do genérico Halex Istar 1.0311.0153.002-7 confirma bolsa de 100 mL, 5 mg/mL de base, com cloreto de sódio. A concentração em base coincide, mas volume, excipientes e massa por bolsa têm de ser confirmados no produto. Não usar em bolus e não reutilizar tempo de infusão de outra apresentação. [S5–S7]
+PEDIATRIA — INDICAÇÃO E PROTOCOLO
+As bulas sistêmicas brasileiras examinadas identificam uso adulto. Os esquemas históricos do compêndio para pneumonia, sinusite e pielonefrite não comprovam indicação pediátrica aprovada na Anvisa. Não transpor doses, intervalos, limites ou ajuste renal de adultos ou de outra indicação.
+Tuberculose drogarresistente: a Nota Informativa 2/2026 do Ministério da Saúde inclui levofloxacino entre as opções de esquemas longos individualizados e traz seção para crianças. É uma decisão de serviço de referência, com histórico de exposição, padrão de resistência, teste de sensibilidade e combinação de fármacos. Não é monoterapia, não equivale ao esquema BPaLM, que contém moxifloxacino, e não autoriza aplicação da dose histórica a qualquer criança. [S8]
+USO LOCAL — REFERÊNCIAS ESTRANGEIRAS E LACUNAS
+As rotulagens dos EUA consultadas distinguem solução oftálmica 0,5% (5 mg/mL), para conjuntivite bacteriana, de 1,5% (15 mg/mL), para úlcera de córnea. Estas referências não estabelecem registro brasileiro, equivalência entre produtos ou via otológica. Não aplicar solução IV nos olhos ou ouvidos. Não há nesta ficha confirmação de apresentação oftálmica ou otológica brasileira; não há cálculo em gotas. [S9–S10]
+MONITORIZAÇÃO E PRECAUÇÕES
+Considerar, no uso sistêmico, risco de tendinopatia/ruptura, neuropatia, alterações do SNC, QT e glicemia. Conferir função renal e interações, especialmente outros fármacos que prolongam QT e agentes com cátions que reduzem a absorção oral. Avaliar fatores de risco vascular conforme bula e alerta; não pressupor compatibilidade IV nem taxa de bomba. [S1, S3, S5, S11]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 36)
-Infecções bacterianas graves por agentes suscetíveis (pneumonia, sinusite, pielonefrite); tuberculose
-drogarresistente (off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - levofloxacino (aeped.es)
-FICHA 272 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Pneumonia, sinusite, pielonefrite e TB drogarresistente constavam no acervo histórico. O texto original está preservado no histórico para rastreabilidade; esta revisão não o habilita para prescrição. Nenhum cálculo automático.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Eurofarma, comprimido 500 mg, bula profissional https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-levofloxacino.pdf
+[S2] Eurofarma, comprimido 500 mg, bula do paciente https://eurofarma.com.br/produtos/bulas/patient/pt/bula-levofloxacino.pdf
+[S3] Eurofarma, bolsa IV 150 mL, bula profissional https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-levofloxacino-iv.html
+[S4] Eurofarma, bolsa IV 150 mL, bula do paciente https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-levofloxacino-iv.html
+[S5] Cristália, Levotac 5 mg/mL, bula profissional https://www.cristalia.com.br/produto/263/bula-profissional
+[S6] Cristália, Levotac 5 mg/mL, bula do paciente https://www.cristalia.com.br/produto/263/bula-paciente
+[S7] Anvisa, rótulo IV Halex Istar 1.0311.0153.002-7 https://consultas.anvisa.gov.br/api/consulta/medicamento/1/25351171078201896/rotulo/P/26528983?Authorization=Guest
+[S8] Ministério da Saúde, Nota Informativa 2/2026, seção 2 e Quadro 5 https://www.gov.br/aids/pt-br/central-de-conteudo/notas-informativas/2026/nota-informativa-no-2_2026_cgtm_dathi_svsa_ms.pdf/@@display-file/file
+[S9] DailyMed EUA, solução oftálmica 0,5% https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f2eb9444-333d-4b05-8cf3-2e6690a2bf99
+[S10] DailyMed EUA, solução oftálmica 1,5% https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6d9740b-2f9d-4f1c-bc9b-4c2150b22f10
+[S11] Anvisa, carta de segurança de Levaquin https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/cartas-aos-profissionais-de-saude/2019/levaquin-r-levofloxacino-novas-informacoes-de-seguranca-janssen-cilag-farmaceutica-ltda-23-de-abril-de-2019
+FICHA 272 / 498 • CONSULTA DOCUMENTAL • 04/12/2026
 284
 ```
 
