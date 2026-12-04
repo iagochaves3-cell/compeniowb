@@ -11845,35 +11845,27 @@ FICHA 269 / 498 • CONSULTA DOCUMENTAL • Nenhum cálculo automático habilita
 ```text
 270. Levodopa + Benserazida / Carbidopa
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Distonia responsiva
-à dopa/síndrome de
-Segawa
-Crianças
-Dose expressa em LEVODOPA: <6 anos 1-10 mg/kg/DIA VO divididos
-em 2-3 tomadas, iniciar no limite inferior e subir lentamente. ≥6
-anos 25-50 mg de levodopa 1-3 vezes/dia. Geralmente controle com
-<300-400 mg/dia. Associar inibidor periférico de descarboxilase;
-duração contínua. [S1]
-Não somar massa de carbidopa/benserazida à dose de levodopa;
-off-label pediátrico.
-Doença de Parkinson
-Pediatria
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Indicação adulta do original. Parkinsonismo juvenil requer
-diagnóstico etiológico; não copiar posologia adulta em criança. O
-esquema de distonia se aplica à distonia responsiva à dopa, não a
-qualquer Parkinson. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar discinesia, náusea, hipotensão e resposta funcional.
-Não interromper subitamente; ajustar combinações pela proporção do produto.
+DISTONIA RESPONSIVA À DOPA POR DEFICIÊNCIA DE GTPCH1 (GCH1/SEGAWA) — CONSULTA ESPECIALIZADA
+A Tabela 4 do GeneReviews descreve um teste terapêutico oral com levodopa associada a inibidor periférico da descarboxilase. A quantidade se refere somente à levodopa, não à soma dos componentes. Em menores de 6 anos, a fonte descreve 1–10 mg/kg/dia em múltiplas administrações, sem fixar 2–3 tomadas para essa faixa. A partir de 6 anos, descreve 25–50 mg por administração, 1–3 vezes ao dia, com ajustes pequenos e graduais. Trata-se de referência para neurologia pediátrica, não de autorização regulatória, dose neonatal, esquema para qualquer distonia ou regra para iniciar por conta própria. A faixa diária citada para benefício habitual não define teto pediátrico. Não converter em fração de comprimido, mL ou receita. [S1]
+PARKINSON E PARKINSONISMO JUVENIL
+O PCDT brasileiro de doença de Parkinson orienta o tratamento do contexto que define. Parkinsonismo juvenil requer investigação etiológica; não transportar o protocolo adulto nem o esquema de GCH1 para quadros de outra causa. [S1, S2]
+APRESENTAÇÕES E LIMITES REGULATÓRIOS
+Prolopa (Roche, 1.0100.0064): a bula brasileira contraindica o produto em menores de 25 anos. As denominações comerciais 125 mg e 250 mg da família Prolopa correspondem, respectivamente, a 100 mg e 200 mg de levodopa, associados a 25 mg e 50 mg de benserazida, equivalentes a 28,5 mg e 57 mg do cloridrato. BD, dispersível, DR e HBS não são automaticamente intercambiáveis; não inferir concentração de uma dispersão. [S3, S4]
+Parkidopa (Cristália, 1.0298.0107): comprimido de 250 mg de levodopa + 25 mg de carbidopa, uso adulto. A bula profissional afirma que a segurança não foi estabelecida em menores de 18 anos. Não tratar essa ressalva como a mesma contraindicação etária do Prolopa, nem como aprovação pediátrica. O índice do Bulário de novembro de 2026 identifica os produtos; não confirma, sozinho, os textos integrais de cada expediente nem disponibilidade. [S5, S6, S8]
+MONITORIZAÇÃO E PRECAUÇÕES
+Acompanhar resposta motora e funcional, discinesias, sintomas gastrointestinais e sinais de hipotensão; não interromper abruptamente sem orientação. A Anvisa alertou para deficiência de vitamina B6 e possível associação com convulsões em pacientes em uso de carbidopa/levodopa. Para Carbidol, determinou incluir a avaliação de B6 antes do tratamento e periodicamente durante o uso. A bula de Parkidopa também orienta monitorização. Não extrapolar o alerta de carbidopa para equivalência entre formulações. [S1, S3, S5, S7]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 36)
-Tratamento da doença de Parkinson (uso adulto); distonia responsiva à dopa / síndrome de Segawa
-(off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] GeneReviews - GTPCH 1: distonia responsiva à dopa (ncbi.nlm.nih.gov)
-FICHA 270 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Doença de Parkinson (uso adulto); distonia responsiva à dopa/síndrome de Segawa (uso especializado fora da indicação de bula, com restrição por produto).
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] GeneReviews, Tabela 4 — https://www.ncbi.nlm.nih.gov/books/NBK1508/table/drd.T.treatment_of_manifestations_in_ind/
+[S2] Ministério da Saúde, PCDT da Doença de Parkinson — https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-parkinson/view
+[S3] Roche, Prolopa, bula profissional — https://dialogoroche.com.br/content/dam/roche-dialogo/dialogo-brazil-assets/downloadable-assets/produtos/bulas/prolopa/prolopa-bula-para-profissionais.pdf
+[S4] Roche, Prolopa, bula do paciente — https://dialogoroche.com.br/content/dam/roche-dialogo/dialogo-brazil-assets/downloadable-assets/produtos/bulas/prolopa/prolopa-bula-para-pacientes.pdf
+[S5] Cristália, Parkidopa, bula profissional — https://www.cristalia.com.br/index.php/produto/269/bula-profissional
+[S6] Cristália, Parkidopa, bula do paciente — https://www.cristalia.com.br/index.php/produto/269/bula-paciente
+[S7] Anvisa, alerta de 15/09/2026 sobre vitamina B6 com carbidopa/levodopa — https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-alerta-sobre-risco-de-deficiencia-de-vitamina-b6-com-uso-de-carbidopa-levodopa
+[S8] Anvisa, Bulário Eletrônico — https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+FICHA 270 / 498 • CONSULTA DOCUMENTAL • REVISÃO 04/12/2026
 282
 ```
 
