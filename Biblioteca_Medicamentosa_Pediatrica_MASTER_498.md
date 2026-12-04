@@ -11596,27 +11596,34 @@ FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
 ```text
 262. L-Ornitina L-Aspartato
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hiperamonemia em
-hepatopatia
-aguda/crônica;
-encefalopatia
-hepática
-População pediátrica
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-A bula profissional é de uso adulto e não estabelece dose segura
-pediátrica. Não converter doses adultas em mg/kg nem substituir
-terapias de hiperamonemia de erros inatos por
-L-ornitina-L-aspartato. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Contraindicado em insuficiência renal grave. Hiperamonemia
-pediátrica aguda exige definir causa e não aguardar resposta a adjuvante sem dose estabelecida.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 35)
-Tratamento da hiperamonemia em hepatopatias agudas ou crônicas e encefalopatia hepática (uso adulto).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Biolab - bula profissional Hepa-Merz (uploads.consultaremedios.com.br)
-FICHA 262 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+RESTRIÇÃO / CONTEXTO ESPECÍFICO
+Aspartato de ornitina (LOLA) não tem esquema pediátrico estabelecido nas bulas brasileiras consultadas. Não derivar doses por kg a partir da posologia adulta. O registro documental abaixo não habilita cálculo, preparo automático nem receituário. [S1, S2]
+
+APRESENTAÇÕES DOCUMENTADAS • Hepa-Merz, Biolab Sanus
+Granulado, via oral: 0,6 g de princípio ativo por g de granulado. Envelope com 5 g de granulado contém 3 g de aspartato de ornitina, não 5 g de princípio ativo. Não expressar em mg/mL sem um volume final medido. A lista CMED consultada documenta a apresentação oral; não comprova estoque nem vigência atual da apresentação intravenosa. [S1–S3]
+Solução injetável para infusão IV: 0,5 g/mL na ampola de 10 mL, equivalente a 5 g de princípio ativo por ampola. Não usar por via oral nem substituir o granulado por volume equivalente. A ampola contém solução concentrada, não solução pronta para infundir. As bulas consultadas identificam uso adulto; confirmar a bula vigente e o registro da apresentação exata antes do uso. [S1, S2]
+
+CONFERÊNCIA DIMENSIONAL • Referência adulta, sem instrução de preparo
+Na bula da solução injetável, o termo “concentração final” aparece associado a 5 g/h: pela unidade, trata-se de limite de taxa de massa, não de concentração. O texto também traz, separadamente, uma referência de tolerância venosa em mg/mL. Não converter 5 g/h diretamente em mL/h sem conhecer a concentração final, nem tratar o volume nominal da bolsa como volume final verificado. Não aplicar esses valores a crianças ou neonatos. [S1, S2]
+
+HEPATOPATIA E ENCEFALOPATIA HEPÁTICA • Uso adulto
+As bulas documentam hiperamonemia de origem hepática, incluindo encefalopatia hepática. Não usar a amônia isolada para atribuir alteração neurológica à encefalopatia hepática. A diretriz ACG discute LOLA como opção de segunda linha em cenários adultos selecionados, não como substituição universal de tratamento convencional nem como evidência pediátrica. A Portaria SCTIE/MS nº 34/2017 registrou não incorporação ao SUS na indicação avaliada; não é ato de cancelamento de registro. [S1, S2, S4, S5]
+
+HIPERAMONEMIA PEDIÁTRICA E NEONATAL • Urgência dependente da causa
+Considerar erros do ciclo da ureia, acidemias orgânicas, insuficiência hepática e causas relacionadas a medicamentos. Hiperamonemia aguda significativa, especialmente com alteração neurológica, exige avaliação e manejo imediato com especialistas. Não aguardar resposta a LOLA nem usá-lo para substituir terapias específicas ou avaliação para terapia renal substitutiva. Distinguir hiperamonemia metabólica pediátrica da encefalopatia da cirrose em adultos. [S6, S7]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+As bulas consultadas contraindicam em hipersensibilidade e insuficiência renal grave. A referência de creatinina da bula adulta não define corte pediátrico nem exclui disfunção renal abaixo dele. Conferir função renal, quadro neurológico e causa da hiperamonemia. Sem dose pediátrica, em neonatologia ou tolerância de diluição extrapolada. [S1, S2, S6, S7]
+
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Biolab • Bula profissional, granulado e injetável, cópia documental https://d2nzgau6ffmz63.cloudfront.net/_arquivos/produtos/bulas/2019-08-12-16h00m45s-9155-HEPA-MERZ_Bula_Profissional.pdf
+[S2] Biolab • Bula do paciente, granulado e injetável, cópia documental https://institucional.anossadrogaria.com.br/bula/950813.pdf
+[S3] Anvisa/CMED • Lista de preços, apresentação oral, recorte histórico https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/pdf_conformidade_gov_20250311_173150789.pdf#page=120
+[S4] ACG • Diretriz de encefalopatia hepática https://doi.org/10.14309/AJG.0000000000003899
+[S5] Conitec • Relatório 279 e Portaria SCTIE/MS nº 34/2017 https://www.gov.br/conitec/pt-br/midias/relatorios/2017/relatorio_ornitina_hiperamonemia_279_2017_final.pdf#page=39
+[S6] PCRRT • Consenso sobre hiperamonemia pediátrica e terapia renal substitutiva https://pmc.ncbi.nlm.nih.gov/articles/PMC7366888/
+[S7] Especialistas • Manejo da hiperamonemia em pediatria e adultos https://pmc.ncbi.nlm.nih.gov/articles/PMC9269083/
 274
 ```
 
