@@ -11287,28 +11287,31 @@ FICHA 252 / 498 • REVISÃO DOCUMENTAL • SEM CÁLCULO AUTOMÁTICO
 ```text
 253. Insulina NPH (Humana)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-DM 1 e DM 2 - basal
-intermediária
-Crianças e
-adolescentes
-NPH SC em 2-3 aplicações/dia; em situações selecionadas 4. No DM
-1, iniciar a parcela basal abaixo de 50% da dose TOTAL diária de
-insulina e titular por glicemias. Dose noturna ao deitar
-(aproximadamente 22 h). No DM 2, necessidade individual; não há
-dose fixa pediátrica universal. Tratamento contínuo. [S1, S2]
-Não somar automaticamente a NPH à dose total preexistente;
-reconstruir basal+bolus.
-MONITORIZAÇÃO E PRECAUÇÕES NPH tem pico e risco de hipoglicemia noturna. Ressuspender
-suavemente; nunca EV nem em bomba. Reduzir necessidade estimada em insuficiência
-renal/hepática e baixa ingestão.
+Diabetes mellitus: insulina humana isofana, suspensão de ação intermediária para cobertura basal por via subcutânea. No DM1, planejar a cobertura basal e a prandial no mesmo esquema. No DM2 pediátrico, indicação e necessidade de insulina dependem do quadro e do plano de tratamento. As doses, horários e número de aplicações variam por paciente; não aplicar uma fração fixa da dose diária, um horário universal ou o esquema de um adulto a uma criança. Não somar a NPH à insulina basal anterior por padrão. [1–12]
+APRESENTAÇÕES BRASILEIRAS • NÃO INTERCAMBIAR INSTRUÇÕES DE USO
+Humulin N (Lilly, registro 1.1260.0057): suspensão 100 UI/mL. Frasco 10 mL = 1.000 UI; refil 3 mL = 300 UI para caneta reutilizável compatível. As bulas de 13/11/2025 assinalam uso adulto e pediátrico acima de 3 anos; não inferir autorização para a idade exata de 3 anos ou para lactentes. Em uso, frasco: até 28 dias a 2–8 °C ou, se não for possível refrigerar, a 15–30 °C. Refil: até 28 dias a 15–30 °C. [1–4]
+Novolin N (Novo Nordisk, registro 1.1766.0004): suspensão 100 UI/mL. Frasco 10 mL = 1.000 UI; Penfill 3 mL = 300 UI por refil; FlexPen 3 mL = 300 UI por caneta preenchida. Bulas de 17/04/2026 trazem indicação adulta e pediátrica; o cabeçalho não estabelece um limite etário numérico e não permite inferir esquema neonatal. Em uso: frasco até quatro semanas a 15–30 °C; Penfill, até seis semanas a 15–30 °C; FlexPen, até seis semanas a 15–30 °C ou a 2–8 °C, conforme a sua bula. Não aplicar os prazos entre apresentações, ainda que a concentração seja igual. [5–10]
+SUS • NOTA TÉCNICA CONJUNTA Nº 169/2026
+A expansão gradual na atenção primária da estratégia de glargina inclui pacientes com DM1 com idade de 2 anos completos a menos de 18 anos. Exige prescrição válida, avaliação e fluxo local; quem já está no Componente Especializado mantém seu acompanhamento vigente. Não comprova estoque na unidade, não determina conversão automática e não é a faixa etária da bula de NPH. Reavaliar o esquema e reforçar monitorização com qualquer transição. [11–12]
+MONITORIZAÇÃO E PRECAUÇÕES
+Usar somente por via subcutânea: não administrar NPH por via intravenosa nem em bomba de infusão. Não confundir suspensão NPH com insulina regular, prandial de ação rápida ou mistura pronta. Ressuspender suavemente segundo o procedimento da apresentação até aspecto uniforme; não usar se houver grumos persistentes ou se tiver congelado. Conferir rótulo, dispositivo e unidade antes de aplicar. Não usar durante hipoglicemia ou em caso de hipersensibilidade aos componentes. Alternar locais e evitar áreas de lipodistrofia ou amiloidose cutânea. Rever risco de hipoglicemia, inclusive noturna, com mudanças alimentares, atividade, função renal/hepática ou troca de formulação. Nenhum dispositivo, conversão, dose ou esquema é calculado automaticamente nesta ficha. [1–12]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 34)
 Controle glicêmico basal intermediário no diabetes mellitus tipos 1 e 2.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] SBD 2026 - NPH no SUS (diretriz.diabetes.org.br)
-[S2] IWK - insulina humana NPH (dir.iwk.nshealth.ca)
-FICHA 253 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+FONTES DO ESQUEMA • CONFERÊNCIA 04/12/2026
+[1] Humulin N frasco, bula do paciente. https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:eb8cd132-2fef-49f7-99e2-cda9bef27a64/renditions/original/as/Humulin_N_Frasco-ampola_LIT_PAT_13NOV2025.pdf?assetname=Humulin_N_Frasco-ampola_LIT_PAT_13NOV2025.pdf_NEW_TAB
+[2] Humulin N frasco, bula profissional. https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:4237cc42-a3fd-4663-9ffa-79df054237e5/renditions/original/as/Humulin_N_Frasco-ampola_LIT_HCP_13NOV2025.pdf?assetname=Humulin_N_Frasco-ampola_LIT_HCP_13NOV2025.pdf_NEW_TAB
+[3] Humulin N refil, bula do paciente. https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:82088486-b302-4b8a-8f50-febfe5bfe513/renditions/original/as/Humulin%C2%AE-N-Refil_Bula_Paciente.pdf?assetname=Humulin%C2%AE+N+Refil_Bula_Paciente.pdf_NEW_TAB
+[4] Humulin N refil, bula profissional. https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:c7e05b9f-18d3-4fe2-b311-1f25509b0261/renditions/original/as/Humulin%C2%AE-N-Refil_Bula_HCP.pdf?assetname=Humulin%C2%AE+N+Refil_Bula_HCP.pdf_NEW_TAB
+[5] Novolin N frasco, bula do paciente. https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Novolin_N_Frasco_Bula_Paciente.pdf
+[6] Novolin N Penfill, bula do paciente. https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Novolin_N_Penfill_Bula_Paciente.pdf
+[7] Novolin N FlexPen, bula do paciente. https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Novolin_N_FlexPen_Bula_Paciente.pdf
+[8] Novolin N frasco, bula profissional. https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/Novolin_N_Frasco_Bula_Profissional.pdf
+[9] Novolin N Penfill, bula profissional. https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/Novolin_N_Penfill_Bula_Profissional.pdf
+[10] Novolin N FlexPen, bula profissional. https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/Novolin_N_FlexPen_Bula_Profissional.pdf
+[11] Ministério da Saúde, Nota Técnica Conjunta 169/2026. https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-169-2026-dafsctie-deprossaps-daetsaes-ms.pdf
+[12] Sociedade Brasileira de Diabetes, peculiaridades do tratamento da criança com DM1. https://diretriz.diabetes.org.br/peculiaridades-do-tratamento-da-crianca-com-dm1/
+[13] Anvisa, Bulário Eletrônico: conferir registro e apresentação efetivamente disponível. https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+FICHA 253 / 498 • REVISÃO DOCUMENTAL • SEM CÁLCULO AUTOMÁTICO
 265
 ```
 
