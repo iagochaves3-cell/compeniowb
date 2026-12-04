@@ -11979,33 +11979,30 @@ FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
 
 ```text
 274. Levosimendana
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Insuficiência
-cardíaca
-descompensada
-grave; baixo débito
-pós-cirurgia cardíaca
-Pediatria em UTI;
-off-label
-EV contínua 0,1 mcg/kg/min; avaliar em 30-60 min: reduzir para 0,05
-se hipotensão/taquicardia ou subir até 0,2 se necessário/tolerado.
-Usual 24 h, sem bolus de rotina. Diluir em SG 5% para 50-100
-mcg/mL. mL/h = dose × peso × 60 ÷ concentração final. [S1, S2]
-Ensaios pediátricos estudaram 0,05 mcg/kg/min por 48 h; benefício e
-seleção dependem do contexto. Não usar automaticamente duração
-de ensaio em todo paciente.
-MONITORIZAÇÃO E PRECAUÇÕES Corrigir hipovolemia/hipocalemia; ECG/PA invasiva/diurese. Não
-usar se CrCl <30, hepatopatia grave, obstrução mecânica ventricular ou torsades prévia. Metabólitos
-prolongam efeito por dias.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 37)
-Insuficiência cardíaca descompensada grave com necessidade de inotrópico; baixo débito pós-cirurgia
-cardíaca pediátrica (off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - levosimendan (aeped.es)
-[S2] Wang et al. - ensaio pediátrico de levosimendana (doi.org)
-FICHA 274 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+IDENTIFICAÇÃO E APRESENTAÇÃO
+Simdax (Biolab), registro MS 1.0974.0246: concentrado intravenoso hospitalar de 2,5 mg/mL, frasco-ampola de 5 mL (12,5 mg por frasco). O concentrado contém etanol; a bula do paciente de 05/2024 declara 3.925 mg por frasco. Não administrar o concentrado sem diluição. O cadastro oficial de 20/11/2026 identifica o registro Biolab como ativo e os registros históricos Abbott/AbbVie como inativos. O índice oficial vincula documento de março de 2026; sua íntegra não foi autenticada nesta revisão. As versões lidas são a bula profissional publicada pela Biolab (aprovação indicada em 17/12/2021) e a bula do paciente de 05/2024. Não presumir vigência de cada apresentação pela existência do registro. [S1, S2, S3, S4]
+
+INDICAÇÃO EM BULA — ADULTOS
+Uso hospitalar de curto prazo na descompensação aguda da insuficiência cardíaca crônica grave, quando a terapia convencional não basta e o suporte inotrópico é indicado. As bulas consultadas orientam não administrar a menores de 18 anos. Não extrapolar para crianças nem aplicar como esquema padrão no choque cardiogênico. [S1, S2]
+
+EVIDÊNCIA PEDIÁTRICA — CONTEXTOS DISTINTOS, NÃO PRESCRITIVOS
+Em prevenção de síndrome de baixo débito pós-cirurgia de cardiopatia congênita, Wang et al. estudaram 187 crianças de até 48 meses; infusão de 0,05 mcg/kg/min por 48 horas após a cirurgia, com terapias de base. O desfecho principal não diferiu significativamente de placebo (10,6% vs 19,4%; p=0,090). A revisão em rede Cochrane encontrou redução desse desfecho versus placebo (RR 0,45; IC95% 0,24–0,83) na população perioperatória. Prevenção estudada não equivale a resgate de baixo débito já estabelecido, tratamento geral da insuficiência cardíaca aguda ou indicação neonatal. Não utilizar a intervenção do ensaio como posologia padrão. As diretrizes de insuficiência cardíaca pediátrica organizam o suporte conforme o contexto hemodinâmico; não são autorização brasileira de uso do produto. [S5, S6, S7, S8]
+
+PREPARO E LIMITE DA APRESENTAÇÃO
+A bula profissional do Simdax especifica somente SG 5% para as preparações descritas e alerta para opalescência ou precipitação acima de 0,05 mg/mL (50 mcg/mL). A faixa histórica de 50 a 100 mcg/mL não deve ser utilizada para esse produto. A bula denomina as preparações de 25 e 50 mcg/mL, mas declara volumes finais de 505 mL e 510 mL, respectivamente. Considerando a massa total informada e esses volumes finais (sem assumir sobre-enchimento), as concentrações aritméticas são cerca de 24,75 e 49,02 mcg/mL. Não usar o valor nominal como concentração exata nem alterar a receita de preparo por conta própria. Qualquer preparo e velocidade exigem a bula vinculada ao produto e conferência farmacêutica do volume final real. Nenhum cálculo automático, prescrição ou taxa de bomba é liberado nesta ficha. [S1, S2]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+As bulas consultadas contraindicam, entre outras condições, hipersensibilidade, hipotensão grave, taquicardia (ver advertências da bula), obstrução mecânica ventricular importante, histórico de torsades de pointes e insuficiência renal ou hepática grave. O ponto de corte descrito para função renal grave é depuração de creatinina menor que 30 mL/min em adultos; não é uma regra pediátrica. Monitorizar ECG, pressão arterial, frequência cardíaca, diurese e potássio. Hipovolemia grave e hipocalemia exigem avaliação e correção antes da infusão. Metabólitos ativos prolongam os efeitos hemodinâmicos após a suspensão; não programar repetição automática nem presumir compatibilidade de mistura. [S1, S2]
+
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Biolab, Simdax, bula profissional, seções 1 e 4–8 https://cdn.biolabfarma.com.br/imagens/7896112400615-Bula.Pdf
+[S2] Biolab, Simdax, bula do paciente 05/2024, apresentação e itens 3–4 e 6 https://bula-anvisa.s3.sa-east-1.amazonaws.com/109740246_paciente.pdf
+[S3] Anvisa, cadastro de medicamentos, recorte de 20/11/2026 https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/
+[S4] Anvisa, índice de documentos do Bulário (doc. 34830279, 0213766264) https://dados.anvisa.gov.br/dados/CONSULTAS/DOCUMENTOS/
+[S5] Wang et al., Critical Care 2019, ensaio aleatorizado, DOI 10.1186/s13054-019-2704-2 https://link.springer.com/article/10.1186/s13054-019-2704-2
+[S6] Cochrane, CD013707, revisão em rede sobre prevenção pós-operatória em cirurgia pediátrica https://www.cochrane.org/evidence/CD013707_do-drugs-enhance-beating-force-heart-prevent-low-cardiac-output-syndrome-and-death-children
+[S7] ISHLT, diretriz pediátrica 2025, insuficiência cardíaca aguda https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-management-of-pediatric-heart-failure
+[S8] CCS/CPCA, diretriz de insuficiência cardíaca aguda em crianças, 2026 https://pubmed.ncbi.nlm.nih.gov/41951283/
 286
 ```
 
