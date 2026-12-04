@@ -11880,25 +11880,26 @@ FICHA 268 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 ## Ficha 269: Levocetirizina — página 281
 
 ```text
-269. Levocetirizina
+269. Levocetirizina (dicloridrato)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Rinite alérgica;
-urticária crônica
-≥2 anos
-2-<6 anos: 1,25 mg VO 12/12 h (máximo 2,5 mg/dia). ≥6 anos: 5 mg
-VO 24/24 h (máximo 5 mg/dia). Manter durante exposição/sintomas;
-reavaliar periodicamente em doença crônica. [S1]
-A dose de ≥6 anos segue SmPC europeu; não aplicar dose reduzida
-de bula norte-americana como se idêntica à brasileira.
-MONITORIZAÇÃO E PRECAUÇÕES Sonolência possível. Ajustar em disfunção renal pela
-depuração/peso; não usar em insuficiência renal terminal. Hepatopatia isolada sem ajuste.
+Rinite alérgica sazonal/perene e urticária crônica idiopática: tratamento sintomático por via oral. As faixas abaixo são documentais, para a apresentação indicada e função renal preservada; não são uma regra universal ou uma prescrição.
+Zyxem gotas (UCB; MS 1.2361.0088.008-7): solução oral 5 mg/mL em frasco de 20 mL. O gotejador dessa apresentação fornece 20 gotas/mL, equivalentes a 0,25 mg de dicloridrato por gota; não extrapolar a outros frascos. [S1–S3]
+Na bula consultada, a faixa descrita como “2 a 6 anos” usa 1,25 mg (5 gotas = 0,25 mL) a cada 12 h, total de 2,5 mg/dia; a faixa “6 a 12 anos” e adolescentes a partir de 12 anos usam 5 mg (20 gotas = 1 mL) a cada 24 h, total de 5 mg/dia. O cabeçalho diz “acima de 2 anos” e as duas faixas citam 6 anos; confirmar limites exatos para o produto, sem converter a redação em regra automática. Não extrapolar para menores de 2 anos. [S2–S3]
+Zina comprimido revestido (Eurofarma): 5 mg por comprimido, via oral. O item de posologia descreve 5 mg a cada 24 h para a faixa escolar de 6 a 12 anos e acima; o cabeçalho usa “acima de 6 anos”. Conferir a apresentação e o limite no aniversário; não partir ou mastigar o comprimido para obter dose menor. Não substituir pela forma orodispersível sem conferir sua bula própria. [S4–S5]
+MONITORIZAÇÃO E PRECAUÇÕES
+Hipersensibilidade à substância, cetirizina, hidroxizina, derivados piperazínicos ou componentes da formulação contraindica o produto conforme a bula. Insuficiência renal terminal com depuração de creatinina inferior a 10 mL/min ou diálise: contraindicação conforme a bula brasileira. Em pediatria com disfunção renal, individualizar pelo peso e função renal; não aplicar o esquema renal do adulto. Hepatopatia isolada não exige ajuste por si só na bula. Sonolência pode ocorrer; verificar sedativos concomitantes. Duração conforme curso da condição e reavaliação. [S2–S5]
+REFERÊNCIA INTERNACIONAL • NÃO TRANSPOR PARA A APRESENTAÇÃO BRASILEIRA
+A solução norte-americana de Xyzal tem 0,5 mg/mL, dez vezes menos concentrada que Zyxem gotas 5 mg/mL. Faixas, doses por idade, indicações e restrições renais não são intercambiáveis. Não reutilizar o volume de uma solução na outra. [S6]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 36)
-Tratamento da rinite alérgica e urticária crônica (gotas a partir de 2 anos; comprimidos a partir de 6 anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Bula regulatória Xyzal solução (medicines.org.uk)
-FICHA 269 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Rinite alérgica e urticária crônica; o original distingue gotas e comprimidos por faixa etária. As fronteiras ambíguas ficam explícitas nesta revisão. O índice Anvisa de 19/11/2026 identifica a UCB e o expediente 1825221/25-5; a íntegra da VPS desse expediente não foi confirmada.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Anvisa — rótulo oficial UCB, composição, conta-gotas e registro. https://consultas.anvisa.gov.br/api/consulta/medicamento/1/25351339403201798/rotulo/P/34811434?Authorization=Guest#page=5
+[S2] Bula do paciente UCB, cópia documental — composição, contraindicações e modo de uso. https://devstatic.visaogrupo.com.br/bulas/5413787037797.pdf#page=7
+[S3] Chiesi — bula profissional histórica de Zyxem gotas, referência para os itens 4, 5 e 8; não confundir com o ato de registro da UCB. https://www.chiesi.com.br/img/prodotti/documenti/9_zyxem_sol_or_100580105_vps6.pdf
+[S4] Eurofarma — bula profissional Zina, itens 1, 4, 5 e 8. https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-zina.html
+[S5] Eurofarma — bula do paciente Zina. https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-zina.html
+[S6] DailyMed — rótulo norte-americano de Xyzal, comparação dimensional e regulatória. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1673f7ff-0c7c-4403-86cf-c05eb1475222
+FICHA 269 / 498 • CONSULTA DOCUMENTAL • Nenhum cálculo automático habilitado.
 281
 ```
 
