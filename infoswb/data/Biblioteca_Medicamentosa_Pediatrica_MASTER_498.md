@@ -11511,55 +11511,28 @@ FICHA 257 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 ```text
 258. Isoniazida
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Tuberculose ativa -
-esquema combinado
-Crianças
-Isoniazida 10-15 mg/kg VO 24/24 h (máx. 300 mg/dia), integrada ao
-esquema multidroga. Não usar monoterapia. Duração usual do
-esquema básico 6 meses, podendo exigir extensão em
-meningite/ostearticular. [S1]
-A fonte internacional também descreve 20-30 mg/kg, máximo 900
-mg, 3 vezes/semana; não transferir esta alternativa
-automaticamente para o esquema brasileiro.
-Infecção latente -
-isoniazida isolada
-Crianças
-10 mg/kg VO 24/24 h (faixa 7-15; máximo 300 mg/dia), 180 doses
-em 6 meses ou 270 doses em 9 meses. Escolher 9 meses quando
-indicado em HIV/interações com rifamicinas. [S1, S2]
-Excluir doença ativa antes de iniciar.
-Infecção latente -
-combinação 3RH
-<10 anos e 4-<25 kg
-Isoniazida/rifampicina VO diariamente por 90 doses: 4-7 kg H50
-mg+R75 mg; 8-11 kg H100+R150; 12-15 kg H150+R225; 16-24 kg
-H200+R300. [S2]
-3HP semanal com rifapentina é outra alternativa documentada, mas
-sua dose deve seguir tabela específica por idade/peso; não usar a
-dose do esquema diário 3RH.
-Infecção latente -
-combinação 3HP
-≥2 anos; elegibilidade
-e interações verificadas
-Isoniazida VO 1 vez/SEMANA por 12 doses: 2-11 anos 25
-mg/kg/dose; ≥12 anos 15 mg/kg/dose; máximo 900 mg/dose.
-Associar rifapentina semanal por peso: 10-14 kg 300 mg; >14-25 kg
-450 mg; >25-32 kg 600 mg; >32-<50 kg 750 mg; ≥50 kg 900 mg.
-Não administrar diariamente. [S3]
-Escolher um regime preventivo completo; excluir TB ativa. Criança
-<10 kg requer especialista/tabela própria.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar hepatotoxicidade e neuropatia; piridoxina em grupos
-de risco. Evitar monoterapia na TB ativa. Interações com anticonvulsivantes e hepatotóxicos.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 35)
-Tratamento da tuberculose ativa (esquema combinado) e profilaxia da infecção latente pelo
-*Mycobacterium tuberculosis*.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] IWK - isoniazid (dir.iwk.nshealth.ca)
-[S2] MS - Nota Informativa 6/2024, ILTB pediátrica (gov.br)
-[S3] CDC - tratamento da infecção latente (cdc.gov)
-FICHA 258 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Tratamento da tuberculose ativa sensível — a isoniazida (H) é um componente de esquema multidroga; a apresentação isolada não é uma monoterapia para doença ativa. Selecionar o esquema brasileiro pela idade, peso, gravidade, sítio e sensibilidade. A Nota Informativa nº 5/2024 admite quatro meses para casos pediátricos e adolescentes elegíveis com TB sensível não grave: dois meses de fase intensiva e dois de manutenção, com a combinação prevista para a faixa etária. Os demais casos seguem o esquema indicado no protocolo; não encurtar automaticamente em doença grave, meningoencefálica, osteoarticular ou suspeita de resistência. O quadro da nota exclui crianças com idade ≤3 meses ou peso <4 kg do esquema encurtado e orienta doses individualizadas. Não aplicar ao Brasil os esquemas intermitentes estrangeiros da ficha anterior. [S1, S2, S3]
+
+Infecção latente (ILTB) — afastar TB ativa antes da profilaxia. Considerar sensibilidade do caso-fonte, idade, risco, apresentação disponível, função hepática e interações. Para Farmanguinhos isoniazida, a bula brasileira especifica 10 mg/kg/dia, máximo 300 mg/dia, em crianças menores de 10 anos; o intervalo geral de 5–10 mg/kg/dia na mesma bula não substitui essa seção pediátrica. 6H e 9H correspondem a 180 e 270 doses diárias; distinguir total de doses de tempo calendário, e reservar esses regimes ao contexto aplicável quando as alternativas não forem adequadas. A preferência por 9H em crianças vivendo com HIV que usam antirretrovirais com interações relevantes não é indicação indiscriminada. [S3, S4, S5, S6]
+
+3RH — referência brasileira para menores de 10 anos, 4 a <25 kg, que não conseguem deglutir comprimidos convencionais, com RH dispersível: rifampicina 75 mg + isoniazida 50 mg por comprimido. Nota nº 6/2024, Quadro 3: 4–7 kg: 1; 8–11 kg: 2; 12–15 kg: 3; 16–24 kg: 4 comprimidos por dose diária; 90 doses, com janela de 3 a 5 meses. O título e o Quadro 3 excluem 25 kg, embora a redação de alguns parágrafos use “a 25 kg”. Não interpolar pesos fracionários entre linhas, não liberar aos 25 kg por inferência e não trocar por apresentação revestida. A água de dispersão não constitui uma concentração comercial: a nota orienta administrar o total imediatamente e descartar a dispersão não utilizada. Contraindicações do ramo incluem hepatopatia, reação grave/alergia aos componentes e contato com monorresistência a um dos fármacos. [S5]
+
+3HP — rifapentina (P) mais isoniazida (H), semanal, 12 doses; não confundir com 3RH diário. A elegibilidade e a tabela brasileiras são específicas da apresentação e do protocolo. Não usar a tabela estrangeira anterior como equivalente, nem derivar frações ou doses a partir de listagem de estoque ou da apresentação adulta. O recém-nascido contato domiciliar de caso bacilífero tem fluxo próprio na Nota nº 6/2024, com preferência por rifampicina na quimioprofilaxia primária; não aplicar automaticamente 3RH, 3HP ou 6H/9H. [S5, S6]
+
+APRESENTAÇÕES — Farmanguinhos isoniazida isolada: comprimidos orais de 100 mg e de 300 mg, 500 comprimidos por embalagem nas bulas consultadas. Não são mg/mL. Sulco não autoriza automaticamente uma dose fracionária. A associação Farmanguinhos H 150 mg + R 300 mg revestida é distinta de RH 75/50 dispersível. A disponibilidade local e a situação regulatória da apresentação específica devem ser conferidas no Bulário/Consulta Anvisa; a presença de bula não confirma estoque nem substituição. [S3, S4, S7, S8]
+MONITORIZAÇÃO E PRECAUÇÕES — Avaliar hepatotoxicidade e sintomas de neuropatia; revisar medicações concomitantes, incluindo anticonvulsivantes. Considerar piridoxina nos grupos de risco segundo protocolo aplicável, sem extrapolar uma dose única. Suspeita de evento grave, doença resistente ou divergência de apresentação deve ser avaliada pela equipe responsável de TB. [S1, S3, S5]
+INDICAÇÕES DO PDF-BASE (registro documental, p. 35) — tratamento combinado da TB ativa e prevenção na infecção latente.
+STATUS — Referência documental; nenhuma emissão automática. Peso fracionário não descrito no Quadro 3, seleção do esquema encurtado, interações com rifamicinas, elegibilidade e apresentação do 3HP não são inferidos pelo sistema.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Ministério da Saúde — esquemas para tratamento da TB em crianças: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/t/tuberculose/publicacoes/tratamento-da-tb-em-criancas.pdf/view
+[S2] Nota Informativa MS nº 5/2024, cópia oficial SES-MG: https://www.saude.mg.gov.br/wp-content/uploads/2025/01/2-NOTA-INFORMATIVA-No-5-2024-CGTM.pdf
+[S3] Farmanguinhos isoniazida — bula profissional: https://www.far.fiocruz.br/wp-content/uploads/2021/03/Farmanguinhos-Isoniazida-_Bula-_Profissional.pdf
+[S4] Farmanguinhos isoniazida — bula paciente: https://www.far.fiocruz.br/wp-content/uploads/2021/03/Farmanguinhos-Isoniazida_Bula-_Paciente.pdf
+[S5] Nota Informativa MS nº 6/2024 — ILTB pediátrica e Quadro 3: https://www.gov.br/aids/pt-br/central-de-conteudo/notas-informativas/2024/nota-informativa-6-2024-dispersiveis-rifampicina-e-isoniazida.pdf
+[S6] Ministério da Saúde — Nota Informativa nº 4/2024: https://www.gov.br/aids/pt-br/central-de-conteudo/notas-informativas/2024/nota-informativa-no-42024-cgtm-dathisvsa.pdf
+[S7] Farmanguinhos isoniazida 150 mg + rifampicina 300 mg — bula profissional: https://www.far.fiocruz.br/wp-content/uploads/2024/03/Farmanguinhos-isoniazida-rifampicina_Bula_Profissional-de-saude.pdf
+[S8] Anvisa — Bulário Eletrônico: https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico
+FICHA 258 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 270
 ```
 
