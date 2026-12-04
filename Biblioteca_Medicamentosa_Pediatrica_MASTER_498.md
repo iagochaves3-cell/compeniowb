@@ -12043,48 +12043,25 @@ FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
 ```text
 275. Levotiroxina Sódica
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hipotireoidismo
-congênito neonatal
-RN, iniciar idealmente
-até 14 dias de vida
-Levotiroxina VO 1 vez/dia: forma grave(T4L <5 pmol/L ) 10-15
-mcg/kg/dia; leve(T4L >10 pmol/L) aproximadamente 10 mcg/kg/dia;
-se T4L normal,5-10 mcg/kg/dia. Reavaliar T4L/TSH em 1-2 semanas
-e ajustar. Tratamento contínuo. [S3]
-Não aguardar titulação lenta do adulto; investigar insuficiência
-adrenal quando pertinente.
-Hipotireoidismo
-congênito/adquirido
-Lactentes, crianças,
-adolescentes
-Levotiroxina VO 24/24 h: 1-3 meses 10-15 mcg/kg/dia; 3-6 meses
-8-10; 6-12 meses 6-8; 1-5 anos 5-6; 6-12 anos 4-5; >12 anos 2-3;
-puberdade/crescimento completos 1,7 mcg/kg/dia. Ajustar por
-T4L/TSH, sem teto universal. Tratamento contínuo. [S1, S2]
-Supressão de TSH no
-câncer diferenciado
-da tireoide
-Crianças sob endocrino
-logia/oncologia
-Titular levotiroxina VO 24/24 h pela TSH: risco baixo 0,5-1 mUI/L;
-intermediário 0,1-0,5; alto <0,1. Não há dose ponderal única de
-supressão. Duração contínua e metas flexibilizadas com
-resposta/remissão. [S4]
-Evitar tireotoxicose clínica; monitorar crescimento, coração e saúde
-óssea.
-MONITORIZAÇÃO E PRECAUÇÕES Administrar consistentemente em jejum; separar ferro/cálcio.
-Corrigir insuficiência adrenal antes. Hipotireoidismo congênito não deve aguardar titulação lenta de
-adulto; seguir faixa neonatal acima.
+Hipotireoidismo congênito primário neonatal — PCDT brasileiro (§§8–9): começar logo após coleta confirmatória, idealmente nos primeiros 14 dias de vida. A referência inicial usual é 10–15 mcg/kg/dia VO, uma vez ao dia; titular por TSH e T4 livre (T4L), com avaliação clínica. As médias por população descritas no PCDT não constituem dose fixa por idade gestacional. [S1]
+Consenso ENDO-ERN 2020–2021 — esquema separado: na forma primária grave com T4L pré-tratamento <5 pmol/L e TSH elevado para idade, usar a faixa inicial de 10–15 mcg/kg/dia; forma leve com T4L >10 pmol/L e TSH elevado, em torno de 10 mcg/kg/dia; com T4L na faixa de referência para a idade, o consenso admite considerar 5–10 mcg/kg/dia conforme o quadro. Não usar os pontos de corte isoladamente para diagnosticar ou indicar tratamento. Controle inicial em 1–2 semanas, mais cedo conforme gravidade e dose. [S2]
+Hipotireoidismo central — não titular por normalização isolada do TSH: o T4L é central na avaliação. Se insuficiência adrenal ainda não puder ser excluída, iniciar cobertura glicocorticoide adequada antes da levotiroxina, sob avaliação especializada. Prematuridade, hipotiroxinemia isolada e triagem tardia não acionam automaticamente a regra de hipotireoidismo primário a termo. [S1, S2]
+Reposição pediátrica — Synthroid, bula profissional §8, tabela 3: em mcg/kg/dia, 0–3 meses 10–15; 3–6 meses 8–10; 6–12 meses 6–8; 1–5 anos 5–6; 6–12 anos 4–5; acima de 12 anos com puberdade/crescimento incompletos 2–3; completados 1,7. Faixas documentais do produto, não algoritmo com fronteiras. Não usar como regra indistinta para início neonatal, hipotireoidismo adquirido grave/crônico, doença cardíaca ou quadro subclínico. Não há teto universal. [S3]
+Supressão pós-operatória no câncer papilífero pediátrico — alvos INICIAIS de TSH da ATA 2015, tabela 6: baixo risco 0,5–1,0; risco intermediário 0,1–0,5; alto risco <0,1 mUI/L. A equipe ajusta pela persistência da doença e pela resposta, sem dose ponderal única. A ETA 2022 usa abordagem própria baseada na remissão; não combinar metas. [S4, S5]
+MONITORIZAÇÃO E PRECAUÇÕES
+Apresentações: Synthroid Abbott, registro 1.0553.0329, comprimidos VO de 25, 50, 75, 88, 100, 112, 125, 137, 150, 175 e 200 mcg na bula consultada. O PCDT lista 12,5; 25; 37,5; 50 e 100 mcg no SUS, sem atribuir as duas menores dosagens à marca. A lista de bula ou do SUS não confirma estoque. Cadastro Anvisa consultado na extração de 20/11/2026; vigência do PDF diretamente no Bulário não confirmada neste ciclo. [S1, S3, S6, S7]
+Conferir mcg por comprimido (1 mg = 1.000 mcg) e a marca efetivamente dispensada; não presumir fracionamento, teor por mL, equivalência de excipientes ou troca automática. Em lactentes o PCDT orienta a administração imediata de comprimido triturado em pequeno volume de água ou leite materno, não em mamadeira cheia; isso não cria solução padronizada. A bula do Synthroid prefere antes do café e intervalo de pelo menos 4 h de interferentes aplicáveis; o consenso pediátrico admite administrar com alimento de forma consistente, evitando soja e fibra vegetal. Separar ferro/cálcio conforme produto, conferir biotina antes de interpretar exames e reavaliar após troca de formulação. Monitorar crescimento, desenvolvimento e sinais de excesso ou deficiência; central e primário têm critérios laboratoriais distintos. Sem nova calculadora ou emissão de prescrição. [S1–S3, S6]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 37)
 Tratamento do hipotireoidismo congênito e adquirido; supressão de TSH no câncer diferenciado da tireoide.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] IWK - levothyroxine (dir.iwk.nshealth.ca)
-[S2] AEP/Pediamécum - levotiroxina-sodica (aeped.es)
-[S3] ENDO-ERN 2020-2021 - hipotireoidismo congênito (seep.es)
-[S4] NCI - câncer de tireoide pediátrico (cancer.gov)
-FICHA 275 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Ministério da Saúde — PCDT Hipotireoidismo Congênito, Portaria Conjunta 5/2021 §§8–9 | https://www.gov.br/conitec/pt-br/midias/protocolos/20210426_portaria_conjunta_pcdt_hipotireoidismo_congenito.pdf#page=7
+[S2] ENDO-ERN/ESPE/ESE — consenso de hipotireoidismo congênito, §§3.1–3.3 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8001676/
+[S3] Abbott — Synthroid, bula profissional, espelho documental, §§4–8 | https://dadosmedicamentos.com.br/bulas-pdf/105530329/profissional
+[S4] ATA pediátrica — câncer papilífero, tabela 6 e recomendação 27 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4854274/
+[S5] ETA 2022 — câncer diferenciado pediátrico, acompanhamento TSH/T4L | https://pubmed.ncbi.nlm.nih.gov/36228315/
+[S6] Abbott Brasil — Synthroid, bula do paciente | https://www.abbottbrasil.com.br/nossas-bulas/synthroid.html
+[S7] Anvisa — consulta de medicamentos, processo 25351134832200754 | https://consultas.anvisa.gov.br/#/medicamentos/25351134832200754
+FICHA 275 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 287
 ```
 
