@@ -11812,30 +11812,28 @@ FICHA 266 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 ```text
 267. Laronidase
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-MPS I -
-manifestações não
-neurológicas
-Crianças de todas as
-idades sob centro
-especializado
-Laronidase 100 U/kg =0,58 mg/kg EV 1 vez/semana, continuamente.
-Diluir em SF 0,9% até volume FINAL 100 mL se ≤20 kg ou 250 mL se
->20 kg. Infundir em 3-4 h; começar 2 U/kg/h, aumentar a cada 15
-min se tolerado até 43 U/kg/h. mL/h = U/kg/h × peso ÷ concentração
-FINAL(U/mL). [S1]
-Unidades de atividade da laronidase não são UI de outras enzimas;
-não aumentar a dose para sintomas neurológicos.
-MONITORIZAÇÃO E PRECAUÇÕES Pré-medicação anti-histamínica/antitérmica cerca de 60 min
-antes conforme histórico. Vigilância de anafilaxia/obstrução de via aérea; interromper reação grave.
-Ajuste renal/hepático não estabelecido.
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Mucopolissacaridose tipo I (MPS I) confirmada • terapia de reposição enzimática
+Referência brasileira: PCDT do Ministério da Saúde, Portaria Conjunta SAES/SECTICS/MS nº 6/2025. Laronidase 0,58 mg/kg, por infusão intravenosa, uma vez por semana, em cerca de 3–4 h, sob equipe especializada. O esquema quinzenal não é preconizado pelo PCDT. A terapia trata manifestações somáticas; não substituir a avaliação especializada para transplante de células-tronco hematopoiéticas nem aumentar a dose para tratar sintomas neurológicos. Não inferir um protocolo neonatal de uma faixa de peso. [S1]
+Apresentação e preparo • Brasil
+Aldurazyme, Sanofi Medley, MS 1.8326.0344: 0,58 mg/mL, 2,9 mg por frasco de 5 mL, solução para diluir, não pó para reconstituir. O índice Anvisa de 19/11/2026 vincula o produto ao expediente 1017838/24-1, de 25/07/2024. As duas cópias brasileiras consultadas abaixo exibem versão IB080922, anterior à entrada do índice; não foram confirmadas byte a byte como a versão vigente. Consultar a bula vigente antes do preparo e da dispensação. [S1, S2, S3, S6, S7]
+No esquema documental brasileiro, dilui-se em SF 0,9%; os 100 mL (até 20 kg inclusive) e 250 mL (acima de 20 kg) são volumes finais, não volumes adicionais de diluente. Na preparação, retirar da bolsa um volume de SF igual ao volume a adicionar de laronidase. Validar capacidade real, técnica asséptica, filtro e condições de conservação conforme produto e protocolo do serviço. No PCDT a referência começa em 10 mcg/kg/h e permite escalonamento conforme tolerância, até 200 mcg/kg/h. Não converter tabela estrangeira em programação de bomba. [S1, S2]
+Referências regulatórias estrangeiras • não intercambiáveis
+União Europeia: 100 U/kg semanal; o esquema em unidades de atividade começa em 2 U/kg/h e tem máximo de 43 U/kg/h. A força nominal de Aldurazyme nesse documento é 100 U/mL (aproximadamente 0,58 mg/mL), 500 U por frasco. O limite europeu não é o limite brasileiro expresso em outra unidade. Não misturar U da laronidase com UI de outros produtos. [S4]
+Estados Unidos: a bula prevê, em tabela própria, 50 mL finais para peso de 2 a menos de 4 kg; 100 mL de 4 a 20 kg inclusive; 250 mL acima de 20 kg, com possibilidade de ajuste sob supervisão por comprometimento cardiorrespiratório. Não importar o volume de 50 mL ao PCDT brasileiro nem presumir elegibilidade clínica com base no peso. [S5]
+MONITORIZAÇÃO E PRECAUÇÕES
+Avaliar risco de reação à infusão, anafilaxia, comprometimento respiratório ou sobrecarga de volume. Usar ambiente assistencial preparado para reanimação e monitorização; interromper imediatamente a administração se houver reação grave e instituir atendimento apropriado. Pré-medicação é decisão individual do médico assistente; não impede anafilaxia. Não inferir ajuste renal/hepático nem compatibilidade em Y. A ficha é consultiva e não habilita dose, preparo ou vazão automáticos. [S1, S2, S4, S5]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 36)
-Terapia de reposição enzimática para manifestações não neurológicas da mucopolissacaridose tipo I (Hurler
-e Scheie).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] EMA - Aldurazyme (ema.europa.eu)
-FICHA 267 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Reposição enzimática na MPS I para manifestações não neurológicas. O PDF-base não resolve elegibilidade individual ou equivalência de protocolos.
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026
+[S1] Ministério da Saúde • PCDT MPS I (2025), §§4–7, sobretudo §§6.6–6.7. https://www.gov.br/saude/pt-br/assuntos/pcdt/m/mucopolissacaridose-do-tipo-i/@@download/file
+[S2] Sanofi Medley • cópia brasileira de bula profissional IB080922, §8. https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Aldurazyme-Profissional-Consulta-Remedios.pdf
+[S3] Sanofi Medley • cópia brasileira de bula do paciente IB080922, como usar. https://uploads.consultaremedios.com.br/drug_leaflet/Bula-Aldurazyme-Paciente-Consulta-Remedios.pdf
+[S4] EMA • Aldurazyme, informação europeia, §§2, 4.1–4.4 e 6.6. https://www.ema.europa.eu/pt/documents/product-information/aldurazyme-epar-product-information_pt.pdf
+[S5] DailyMed • Aldurazyme, bula EUA, §§2.2–2.6, 5 e 8.4. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a80ac249-cae4-41f3-88bb-344088b20e60
+[S6] Anvisa • Bulário Eletrônico, registro 183260344, processo 25351.190077/2019-21. https://consultas.anvisa.gov.br/#/bulario/
+[S7] Sanofi Brasil • índice de bulas do fabricante, entrada Aldurazyme. https://www.sanofi.com.br/pt/sua-saude/suporte-ao-profissional-de-saude/bulas
+FICHA 267 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 279
 ```
 
