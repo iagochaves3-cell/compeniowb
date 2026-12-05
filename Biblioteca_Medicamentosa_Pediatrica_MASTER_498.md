@@ -12456,35 +12456,24 @@ FICHA 287 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 ```text
 288. Meloxicam
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Artrite idiopática
-juvenil
-Crianças; off-label
-segundo bula BR citada
-0,125 mg/kg VO 24/24 h, máximo 7,5 mg/dia. Uso continuado
-conforme atividade da doença e reavaliação de toxicidade. [S1]
-Osteoartrite/artrite
-reumatoide
-Adolescentes ≥16 anos
-e porte adulto; não
-extrapolar a >12
-automaticamente
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-7,5 mg VO 24/24 h; se necessário até 15 mg/dia. Menor dose pelo
-menor período eficaz, com reavaliação. [S1]
-Original menciona “acima de 12 anos”; fonte pediátrica aberta
-sustenta regime adulto a partir de 16 anos. Em 13-15 anos não
-presumir teto 15 mg.
-MONITORIZAÇÃO E PRECAUÇÕES Não associar outros AINEs. Vigiar sangramento GI, PA e rim;
-contraindicado na insuficiência renal grave sem diálise e hepática grave. Evitar desidratação.
+Artrite reumatoide e osteoartrite — comprimidos Eurofarma 7,5 mg e 15 mg, VO, registro 1.0043.0039. A bula brasileira usa “acima de 12 anos” na identificação, contraindica em menores de 12 anos e descreve para 12 a 18 anos teto de 0,25 mg/kg/dia, sem exceder 15 mg/dia. Teto não é dose inicial. A bula não é uniforme para exatamente 12 anos; não liberar nessa fronteira nem arredondar para cima quando a apresentação não comportar a dose. Não aplicar automaticamente a dose fixa de adulto a adolescentes. A idade de 16 anos do PDF-base não é o limite dessa bula. [S1–S2]
+Artrite idiopática juvenil (AIJ) — nos EUA, a suspensão oral de meloxicam 7,5 mg/5 mL tem indicação específica na forma pauciarticular/poliarticular a partir dos 2 anos; referência documental de 0,125 mg/kg uma vez ao dia, máximo 7,5 mg/dia. Comprimido Mobic FDA é apresentação distinta: AIJ apenas a partir de 60 kg, com 7,5 mg/dia, sem benefício demonstrado com aumento no ensaio citado. Não transpor rótulos estrangeiros para produtos brasileiros; a indicação AIJ não consta das bulas brasileiras Eurofarma examinadas. A suspensão estrangeira não é apresentação brasileira confirmada. [S1,S5–S7]
+Solução injetável Eurofarma 15 mg/1,5 mL (10 mg/mL), registro 1.0043.0037: via IM profunda, não IV. Contraindicada em menores de 18 anos na bula examinada. Não converter o esquema oral em volume injetável. [S3–S4]
+MONITORIZAÇÃO E PRECAUÇÕES
+AINE: não associar a outro AINE. Conferir desidratação, função renal, sangramento/úlcera gastrointestinal, alergia a AINEs, comorbidades e interações. Na AIJ, um teste inicial com AINE pode ser breve; não substitui tratamento modificador de doença quando indicado. A orientação de reumatologia e o produto exato devem ser conferidos. [S1–S4,S8]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 38)
-Tratamento da osteoartrite e artrite reumatoide (uso oral adulto acima de 12 anos; AIJ em pediatria,
-off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - meloxicam (aeped.es)
-FICHA 288 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+O PDF-base cita artrite reumatoide, osteoartrite e AIJ off-label, e transpõe uma faixa de 16 anos. A revisão separa o teto por idade/peso de cada bula, as apresentações VO e IM e a indicação estrangeira. O extrato Anvisa mostra linhas ativas e inativas no registro dos comprimidos, e linha ativa do injetável; isso não comprova situação individual de todos os SKUs ou estoque. [S9] Sem cálculo automático ou prescrição.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] Eurofarma · comprimidos · bula profissional | https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-meloxicam-comprimido.html
+[S2] Eurofarma · comprimidos · bula do paciente | https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-meloxicam-comprimido.html
+[S3] Eurofarma · IM · bula profissional VPS V06 | https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-meloxicam-injetavel.pdf
+[S4] Eurofarma · IM · bula do paciente | https://eurofarma.com.br/produtos/bulas/patient/pt/bula-meloxicam-injetavel.pdf
+[S5] FDA · suspensão oral · seções 1 e 2 | https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/021530s020lbl.pdf
+[S6] FDA · Mobic comprimidos · seções 1 e 2 | https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020938s030lbl.pdf
+[S7] Ruperto et al. · ensaio em AIJ | https://pubmed.ncbi.nlm.nih.gov/15692986/
+[S8] ACR · diretriz para AIJ | https://pmc.ncbi.nlm.nih.gov/articles/PMC10161784/
+[S9] Anvisa · extrato de medicamentos | https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV
+FICHA 288 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 300
 ```
 
