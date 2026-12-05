@@ -12755,21 +12755,20 @@ FICHA 297 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 ```text
 298. Metronidazol / Benzoilmetronidazol
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
 Amebíase intestinal/invasiva
 ≥4 semanas
 Metronidazol BASE 15 mg/kg/dose VO 8/8 h, máximo 800 mg/dose, por 10 dias; alternativa 40-50
 mg/kg/DIA dividido 6/6-8/8 h por 10 dias. Seguir com amebicida luminal. [S1] [S2] [R1] [R2] [R3] [R4]
 [R5] [R6]
-A suspensão brasileira de benzoilmetronidazol consultada é usada a partir de 1 ano; a faixa
+A formulação oral brasileira tem limite etário próprio; a faixa
 internacional ≥4 semanas exige produto adequado, sem transpor automaticamente essa suspensão.
 Giardíase
 ≥4 semanas
 Alternativas VO: 30 mg/kg/dose 24/24 h, máximo 2 g, por 3 dias; OU 10 mg/kg/dose 8/8 h, máximo 400
 mg/dose, por 5-7 dias; AEP: 15 mg/kg/DIA dividido 8/8 h por 5-7 dias, máximo 500 mg/dia. Escolher UM
 esquema. [S1] [S2] [R1] [R2] [R3] [R4] [R5] [R6]
-Na suspensão brasileira consultada, respeitar idade a partir de 1 ano e potência equivalente de 25
+Na suspensão brasileira consultada, verificar o limite etário da apresentação e potência equivalente de 25
 mg/mL de base; a faixa etária internacional não substitui a bula da formulação.
 Anaeróbios - infecção
 intra-abdominal/pélvica
@@ -12788,7 +12787,7 @@ Colite por C. difficile
 Crianças com doença sintomática,
 não colonização
 Não grave, quando selecionado: 10 mg/kg/dose VO 8/8 h, máximo 400 mg/dose, por 10 dias.
-Grave/fulminante: não monoterapia; adicionar EV 12,5 mg/kg/dose 8/8 h, máximo 500 mg, ao
+Grave/fulminante: separar gravidade de doença fulminante; metronidazol EV não é monoterapia. A associação não é automática; em crianças criticamente enfermas com doença grave ou fulminante, avaliar com infectologia. O esquema de referência PCH, quando escolhido, é adicionar EV 12,5 mg/kg/dose 8/8 h, máximo 500 mg, ao
 tratamento enteral indicado. [S1] [S3] [R1] [R2] [R3] [R4] [R5] [R6]
 <2 anos: discutir diagnóstico com infectologia; positividade isolada frequentemente é colonização.
 Apendicite perfurada -
@@ -12802,18 +12801,16 @@ O teto de 1.500 mg pertence somente ao esquema de 24/24 h; não transpor para do
 Solução EV 5 mg/mL; padrão institucional de 60 min, respeitando ≤25 mg/min. Neonatos exigem
 protocolo próprio.
 Doença periodontal selecionada
-≥1 ano com suspensão brasileira;
+Suspensão brasileira: verificar faixa etária;
 protocolo AAPD VO
 RESTRIÇÃO / CONTEXTO ESPECÍFICO
 Metronidazol base 10 mg/kg/dose VO a cada 8 h, máximo 250 mg/dose, por 7 dias; com desbridamento
 periodontal e avaliação odontopediátrica. [R1] [S1] [R2] [R3] [R4] [R5] [R6]
 Indicação específica fora da bula da suspensão; pode integrar associação com amoxicilina em casos
-selecionados. Não extrapolar para infecção odontogênica genérica nem via EV. A restrição etária
-corresponde à suspensão brasileira; concentração equivalente 25 mg/mL de base.
+selecionados. Não extrapolar para infecção odontogênica genérica nem via EV. O limite etário depende da apresentação; concentração equivalente 25 mg/mL de base.
 MONITORIZAÇÃO E PRECAUÇÕES Expressar dose em metronidazol BASE: benzoilmetronidazol pode declarar massa do éster/equivalente; conferir
 rótulo antes de converter mL. Hepatopatia grave reduz depuração. Monitorar neuropatia em curso prolongado; evitar mebendazol concomitante.
-Suspensão EMS: 40 mg/mL de benzoilmetronidazol = 25 mg/mL de metronidazol base; o volume usa a potência de 25 mg/mL, com restrição etária a
-partir de 1 ano nesse produto. Regimes internacionais em outras idades exigem apresentação apropriada. No preparo EV do protocolo institucional HSL:
+Suspensão EMS: 40 mg/mL de benzoilmetronidazol = 25 mg/mL de metronidazol base; o volume usa a potência de 25 mg/mL, com limite etário descrito abaixo para esse produto. Regimes internacionais em outras idades exigem apresentação apropriada. No preparo EV do protocolo institucional HSL:
 solução pronta 5 mg/mL, padrão de 60 min e limite simultâneo de 25 mg/min; tempo mínimo = max(60, dose em mg/25) min. Não gerar esquema EV
 odontogênico genérico por cópia do abdominal.
 INDICAÇÕES DO PDF-BASE CORRIGIDO (p. 39)
@@ -12830,7 +12827,20 @@ FONTES DO ESQUEMA • REVISÃO FOCAL EM 14/09/2026
 [R4] EMS — bula digital vinculada pelo fabricante: 40 mg do éster equivalem a 25 mg de metronidazol por mL (sara.com.br)
 [R5] AEP — Parasitosis intestinales, protocolo 2022: duração de 10 dias na colite e no abscesso hepático amebianos (staging.static.aeped.es)
 [R6] Hospital Sírio-Libanês — metronidazol: infusão padrão de 60 minutos e equivalência base/éster (guiafarmaceutico.hsl.org.br)
-FICHA 298 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 14/09/2026
+ATUALIZAÇÃO DOCUMENTAL • 05/12/2026
+Suspensão oral EMS: 40 mg/mL de benzoilmetronidazol (éster) equivalem a 25 mg/mL de metronidazol base. Apresentação de 120 mL identificada na página do fabricante (1.0235.0492.004-3); a bula também descreve frasco de 80 mL. Expressar a concentração que foi realmente usada: a equivalência não se aplica à solução intravenosa e não permite trocar via ou produto. Agitar antes do uso. A bula diz “acima de 1 ano” na identificação e inclui “1 a 5 anos” na posologia: exatamente 1 ano é um limite documental divergente, sem elegibilidade presumida. A faixa internacional não autoriza a suspensão brasileira abaixo da idade descrita na bula.
+Solução para infusão Halex Istar 1.0311.0154: 5 mg/mL de metronidazol, bolsa de 100 mL = 500 mg. Não é suspensão oral, não usar por bolus e não importar o tempo de infusão de outra apresentação. O tempo e a taxa do recorte HSL acima são institucionais, não padrão universal.
+A base aberta da Anvisa de 04/12/2026 registra ambos os produtos acima como ativos no nível do registro; isso não comprova disponibilidade comercial de cada embalagem. Os esquemas internacionais não comprovam indicação na bula brasileira. Sem cálculo automático, ajuste neonatal, seleção terapêutica ou prescrição nesta ficha.
+[A1] EMS • identificação do fabricante: https://www.ems.com.br/medicamentos/benzoilmetronidazol/
+[A2] Bula EMS • suspensão oral, composição e faixa etária: https://www.sara.com.br/bula-do-paciente-benzoilmetronidazol-40mgml-suspensao-oral-com-120ml-copo-dosador-ems/7896004702049/pdf
+[A3] Halex Istar • bula profissional da infusão: https://halexistar.com.br/wp-content/uploads/2025/10/metronidazol-bula-profissional-81301219.pdf
+[A4] Anvisa • rótulo oficial da bolsa: https://consultas.anvisa.gov.br/api/consulta/medicamento/1/25351171057201871/rotulo/P/26313654?Authorization=Guest
+[A5] Anvisa • base de registros: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[A6] PCH ChAMP • monografia pediátrica: https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Monographs/Metronidazole.pdf
+[A7] UCSF • doses pediátricas, apendicite e teto por esquema: https://idmp.ucsf.edu/pediatric-antimicrobial-dosing-benioff-childrens-hospitals
+[A8] IDSA/SHEA • diretriz de C. difficile, tabela pediátrica: https://www.idsociety.org/practice-guideline/clostridium-difficile/
+[A9] UCSF • abscesso intracraniano: https://idmp.ucsf.edu/content/intracranial-abscess
+FICHA 298 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 05/12/2026
 310
 ```
 
