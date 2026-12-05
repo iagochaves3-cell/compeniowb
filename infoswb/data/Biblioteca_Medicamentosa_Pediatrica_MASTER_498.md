@@ -12684,46 +12684,32 @@ FONTES DO ESQUEMA • CONFERÊNCIA EM 05/12/2026
 ```text
 294. Metilfenidato
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-TDAH - liberação
-imediata
-≥6 anos
-5 mg VO 1-2 vezes/dia no café/almoço; titular 5-10 mg/DIA por
-semana. Dividir total em 2-3 tomadas; máximo 60 mg/dia. Contínuo
-com reavaliação de benefício/necessidade. [S1]
-TDAH - liberação
-prolongada
-≥6 anos
-Cápsula de microgrânulos: 10 mg pela manhã, titular semanalmente
-até 60 mg/dia. Sistema OROS: 18 mg pela manhã, aumentar 18
-mg/semana; teto 54 mg/dia em crianças,72 mg/dia em
-adolescentes, sem exceder 2 mg/kg/dia, conforme produto. [S2]
-Não converter todas as formulações mg a mg sem avaliar perfil de
-liberação.
-Narcolepsia
-≥6 anos; uso
-especializado/off-label
-conforme registro
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Liberação imediata: iniciar 5 mg VO 2 vezes/dia, manhã/almoço;
-aumentar 5-10 mg/DIA por semana, máximo 60 mg/dia em 2-3
-tomadas. Tratamento contínuo titulado à vigília e efeitos adversos.
-[S3]
-Dose pediátrica geral da bula de produto que inclui narcolepsia;
-estudos pediátricos são sobretudoTDAH, portanto não representa
-prova equivalente de eficácia/regulamentação para narcolepsia.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar FC/PA, peso/altura, apetite, sono, tics e humor. Evitar
-IMAO e doença cardíaca relevante. Reavaliar após titulação e regularmente; não triturar OROS.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 39)
-Tratamento do transtorno de déficit de atenção e hiperatividade (TDAH) a partir de 6 anos de idade;
-narcolepsia.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Bula regulatória Ritalin 10 mg (medicines.org.uk)
-[S2] AEP/Pediamécum - metilfenidato (aeped.es)
-[S3] DailyMed - metilfenidato solução (dailymed.nlm.nih.gov)
-FICHA 294 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+
+TDAH — CONSULTA DOCUMENTAL POR PRODUTO
+Ritalina (Novartis, MS 1.0068.0080): comprimido oral de liberação imediata, 10 mg de cloridrato por unidade (8,65 mg de base declarados). A bula profissional, seção 8, descreve início com 5 mg em uma ou duas tomadas diurnas, incrementos semanais de 5–10 mg na dose diária e total dividido; não exceder 60 mg/dia no contexto pediátrico descrito. [S1–S3, S6]
+
+Ritalina LA (mesmo registro): cápsulas de liberação prolongada de 10, 20, 30 e 40 mg de cloridrato. Na bula profissional brasileira, a dose inicial usual para TDAH pediátrico é 20 mg pela manhã; 10 mg é alternativa inicial se o médico indicar começar mais baixo, não a dose inicial universal. Limite pediátrico do produto: 60 mg/dia. Se a bula permitir abrir a cápsula, administrar seu conteúdo inteiro conforme instruções; não triturar, mastigar nem dividir os grânulos. [S1–S3, S6]
+
+Concerta (Janssen, MS 1.1236.3357): comprimidos de liberação prolongada de 18, 36 e 54 mg de cloridrato (15,57, 31,13 e 46,71 mg de base declarados). A seção 8 descreve, para crianças e adolescentes sem uso prévio de metilfenidato, 18 mg pela manhã; incrementos de 18 mg em intervalos de aproximadamente uma semana, com teto de 54 mg/dia na faixa de 6–12 anos e 72 mg/dia para adolescentes. O limite de 2 mg/kg/dia da ficha anterior não consta como regra posológica brasileira desse produto. Engolir inteiro; não partir, triturar ou mastigar. Nenhuma troca entre formulações deve ser calculada a partir do total em mg sem conferir a tabela e o contexto do produto de destino. [S4–S6]
+
+As capas trazem a expressão “acima de 6 anos”, enquanto a seção posológica inclui a idade de 6 anos nos produtos consultados. Registrar ambos os dizeres e conferir a bula do produto em caso de exatamente 6 anos; não tratar como autorização automática nessa fronteira. Abaixo de 6 anos, não extrapolar. Os miligramas das posologias citadas referem-se ao cloridrato da apresentação, não à massa de base. A lista de referência não comprova estoque nem autoriza doses de outros produtos. [S1–S6]
+
+NARCOLEPSIA — NÃO TRANSPOR O ESQUEMA PARA PEDIATRIA
+Na seção Indicações da bula profissional consultada, apenas Ritalina de liberação imediata é indicada para narcolepsia em adultos. Uma menção a narcolepsia na seção de limites gerais não amplia a indicação a crianças; Ritalina LA e Concerta não herdam essa indicação. Para sonolência diurna da narcolepsia pediátrica, a diretriz europeia de 2021 tem recomendação fraca, enquanto a AASM não encontrou dados elegíveis para recomendar metilfenidato nesse grupo. Uso pediátrico excepcional é decisão especializada fora da indicação brasileira consultada, sem esquema automatizado nesta ficha. [S2, S4, S8–S9]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir elegibilidade clínica e histórico cardiovascular pessoal/familiar, pressão, frequência cardíaca, crescimento, apetite, sono, tiques, humor e risco de uso inadequado. Conferir contraindicações da apresentação: IMAO em uso ou nas duas semanas anteriores e condições cardiovasculares/psiquiátricas especificadas na bula. O PCDT brasileiro e a decisão nacional de incorporação ao SUS são distintos da indicação regulatória. Sem cálculo automático, titulação programada, prescrição ou conversão de formulações. [S1–S7]
+
+FONTES DO ESQUEMA • CONFERÊNCIA EM 05/12/2026
+[S1] Novartis Brasil — bulas do paciente para Ritalina comprimido e Ritalina LA, acesso oficial por apresentação. https://www.pro.novartis.com/br-pt/bulas/ritalina
+[S2] Novartis Brasil — bula profissional Ritalina/Ritalina LA VPS23, §§1, 4–6 e 8. https://portal.novartis.com.br/medicamentos/wp-content/uploads/2021/11/Bula-RITALINA-Capsula-Dura-de-Liberacao-Prolongada-Comprimido-Medico.pdf
+[S3] Anvisa — cadastro aberto consultado em extrato 04/12/2026. https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S4] Janssen — bula profissional Concerta, identificação e §§1, 4–6 e 8. https://assets.jnjlabels.com/innovativemedicine/latam/brasil/concerta-pub-vps.pdf
+[S5] Janssen — bula do paciente Concerta, aprovada em 16/09/2026. https://assets.jnjlabels.com/innovativemedicine/latam/brasil/concerta-pub-vp.pdf
+[S6] Anvisa — lista A de medicamentos de referência: apresentações distintas de metilfenidato. https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf#page=28
+[S7] Ministério da Saúde — PCDT de TDAH, Portaria Conjunta nº 14/2022. https://www.gov.br/saude/pt-br/assuntos/pcdt/t/transtorno-do-deficit-de-atencao-com-hiperatividade-tdah/view
+[S8] American Academy of Sleep Medicine — diretriz 2021, narcolepsia pediátrica. https://pmc.ncbi.nlm.nih.gov/articles/PMC8636351/
+[S9] EAN/ESRS/European Narcolepsy Network — diretriz 2021, sonolência diurna na narcolepsia pediátrica. https://doi.org/10.1111/jsr.13387
 306
 ```
 
