@@ -12173,42 +12173,28 @@ FICHA 279 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 
 ```text
 280. Loperamida
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Diarreia aguda
-inespecífica não
-infecciosa
-Adolescentes >12
-anos; respeitar bula BR
-adulta
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Quando causa infecciosa/inflamatória excluída: 4 mg VO
-inicialmente; depois 2 mg após cada evacuação líquida, máximo 16
-mg/dia. Suspender se obstipação/distensão ou sem melhora em 48
-h; uso pediátrico depende de indicação excepcional e registro. [S1]
-O original restringe a adultos; esta alternativa internacional >12
-anos não muda a bula brasileira.
-Diarreia infecciosa
-aguda infantil -
-contraindicação
-original
-Crianças
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não administrar como tratamento de gastroenterite; priorizar
-reidratação. Contraindicado em disenteria, enterocolite invasiva,
-colite por C. difficile e risco de íleo/megacólon. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Não ultrapassar teto: overdose causa prolongamento QT,
-torsades e depressão do SNC. Evitar em hepatopatia grave e íleo; não tratar perda hídrica apenas
-reduzindo evacuações.
+ESQUEMAS POR INDICAÇÃO • CONSULTA DOCUMENTAL
+LOPERAMIDA NÃO INDICADA PARA GASTROENTERITE PEDIÁTRICA
+Crianças e adolescentes: na diarreia aguda infecciosa ou suspeita, avaliar desidratação e priorizar solução de reidratação oral e alimentação conforme tolerância e protocolo. O Ministério da Saúde orienta não empregar antidiarreicos no manejo das doenças diarreicas agudas. NICE CG84 reforça essa orientação na gastroenterite em menores de 5 anos. Sangue nas fezes, sinais de desidratação ou piora exigem reavaliação. [S3–S4]
+BRASIL • IMOSEC 2 MG ORAL • USO ADULTO
+A bula profissional descreve comprimidos com 2 mg de cloridrato de loperamida por unidade, indicados exclusivamente para adultos; adolescente acima de 12 anos não se torna elegível pelo registro brasileiro. O §5 da bula traz uma advertência de supervisão entre 2 e 6 anos, que não é indicação pediátrica: manter o uso adulto da identificação e a contraindicação na diarreia aguda ou persistente da criança (§4). Estudos com menores e posologia estrangeira não mudam essa restrição. Registro 1.5721.1211, Kenvue Ltda., ativo no recorte oficial de 20/11/2026; o índice registra expediente 1809044/25-0 de 15/12/2025. A reprodução identificada da bula Kenvue foi conferida para população, apresentação e precauções; não equivale a baixar a íntegra do arquivo diretamente do Bulário. O índice não confirma estoque. [S1–S2, S8]
+INDICAÇÕES ADULTAS DOCUMENTADAS • NÃO HABILITAM CÁLCULO
+A bula descreve manejo sintomático da diarreia aguda inespecífica sem caráter infeccioso, da diarreia crônica espoliativa em contextos específicos e das perdas excessivas por ileostomia/colostomia. Não extrapolar essas indicações para a gastroenterite infantil, surtos agudos de colite ou situações em que inibir o peristaltismo seja perigoso. [S1]
+MONITORIZAÇÃO E PRECAUÇÕES
+A bula brasileira desaconselha a primeira escolha em disenteria febril, colite ulcerativa aguda, enterocolite bacteriana invasiva e colite pseudomembranosa; contraindica dor abdominal sem diarreia e orienta evitar quando não se deve inibir o peristaltismo, como no risco de íleo/megacólon. Suspender e reavaliar diante de constipação ou distensão, ou ausência de melhora da diarreia aguda em 48 horas. Não substitui reposição hidroeletrolítica. Em urgência por suspeita de intoxicação ou síncope, considerar depressão do SNC/respiratória, prolongamento de QT e arritmia ventricular. Revisar risco cardíaco, hepatopatia e interações que elevem a exposição. [S1, S5–S6]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 37)
-Tratamento sintomático da diarreia aguda inespecífica não infecciosa em adultos (contraindicada na
-diarreia infecciosa aguda infantil).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - loperamida (aeped.es)
-FICHA 280 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Diarreia aguda inespecífica não infecciosa em adultos. O esquema apresentado anteriormente para maiores de 12 anos estava atribuído no histórico a uma referência estrangeira e foi retirado da área de posologia pediátrica; permanece rastreável no acervo histórico. A base já excluía indicação na diarreia infecciosa aguda infantil. O protocolo mais recente consultado da AEP/SEIP também desaconselha inibidores da motilidade em pediatria. [S7]
+Sem cálculo automático, conversão para solução/gotas ou prescrição pediátrica.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] Janssen — Imosec, bula profissional brasileira do fabricante (versão histórica; não confundir com o expediente Kenvue mais recente) | https://assets.jnjlabels.com/innovativemedicine/latam/brasil/imosec-pub-vps.pdf
+[S2] Anvisa — Dados abertos de registro, processo 25351.464684/2023-10, e índice de bulas | https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S3] Ministério da Saúde — Manejo clínico das doenças diarreicas agudas | https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dda/educacao-e-mobilizacao-em-saude/manejo-clinico-das-doencas-diarreicas-agudas.pdf/view
+[S4] NICE CG84, §1.6 — Gastroenterite em menores de 5 anos | https://www.nice.org.uk/guidance/cg84/chapter/Recommendations
+[S5] DailyMed — Cápsula de cloridrato de loperamida, EUA; uso apenas para farmacovigilância nesta ficha | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8b0ac05b-90c1-476b-b001-5801dd21701d
+[S6] FDA — Segurança cardíaca e uso acima do limite | https://www.fda.gov/files/FDA-limits-packaging-for-anti-diarrhea-medicine-loperamide-%28Imodium%29-to-encourage-safe-use_PDF.pdf
+[S7] AEP/SEIP — Protocolo de diarreia aguda, não recomenda inibidores da motilidade em pediatria | https://static.aeped.es/protocolos_seip_2023_a4f9699c5e.pdf#page=193
+[S8] Kenvue — bula profissional brasileira de 2025, reprodução identificada (não é o PDF baixado do Bulário) | https://bulapedia.com/guia/imosec/kenvue/profissional/
+FICHA 280 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 292
 ```
 
