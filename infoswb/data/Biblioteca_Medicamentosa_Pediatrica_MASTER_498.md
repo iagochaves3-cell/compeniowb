@@ -12521,51 +12521,26 @@ FICHA 288 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 
 ```text
 289. Meropenem
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Meningite
-bacteriana
-≥3 meses
-40 mg/kg/dose EV 8/8 h, máximo 2 g/dose. Infundir em 15-30 min.
-Referência RCH para duração total por agente: meningococo 7 dias;
-pneumococo e H. influenzae 10 dias; bacilos Gram-negativos 21
-dias, ampliando se complicações. Meropenem somente quando
-indicado por suscetibilidade/cenário. [S1, S2]
-A duração refere-se ao tratamento antimicrobiano total; descalonar
-quando possível, sem manter meropenem apenas para completar
-prazo.
-Sepse grave
-≥3 meses
-20 mg/kg/dose EV 8/8 h, máximo 1 g/dose; infecção
-excepcionalmente grave por agente menos sensível pode exigir 40
-mg/kg/dose, máximo 2 g. Reavaliar em 48-72 h e
-direcionar/descalonar; não há duração única de sepse sem foco
-definido. [S1]
-Infecção
-intra-abdominal
-complicada
-≥3 meses
-10-20 mg/kg/dose EV 8/8 h, máximo 1 g/dose; preferir 20 mg/kg nos
-quadros graves. Duração guiada por controle do foco e resposta;
-abscesso não drenado exige reavaliação do controle de foco. [S1]
-Exacerbação
-broncopulmonar na
-fibrose cística
-≥3 meses
-40 mg/kg/dose EV 8/8 h, máximo 2 g/dose; duração individual
-segundo recuperação respiratória e microbiologia. Não existe um
-número único de dias de meropenem para toda exacerbação. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Ajustar se TFG <50; TFG 30-50 manter dose por administração
-12/12 h; 10-29 metade 12/12 h; <10 metade 24/24 h. Risco de convulsão e queda importante do
-valproato. Via EV; evitar bolus rápido da dose 40 mg/kg.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 38)
-Meningite bacteriana, sepse grave, infecções intra-abdominais complicadas, exacerbações em fibrose
-cística (aprovado a partir de 3 meses).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - meropenem (aeped.es)
-[S2] RCH - meningite e encefalite (rch.org.au)
-FICHA 289 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+MERONEM I.V. • REVISÃO DOCUMENTAL EM 05/12/2026
+Pfizer, registro 1.2110.0433. Bulas profissional e do paciente MERPOI_24, aprovadas em 30/09/2026. O extrato oficial de 04/12/2026 contém 2 linhas ativas e 6 inativas para esse registro; isso não identifica a situação de cada embalagem isoladamente nem confirma estoque.
+APRESENTAÇÕES E VIA
+Pó para solução intravenosa, frascos de 500 mg e 1 g, em caixas com 10 frascos segundo as bulas. A força declarada é de meropeném anidro: 570 mg do tri-hidratado correspondem a 500 mg anidro; 1.140 mg correspondem a 1 g. Não usar a massa do tri-hidratado para calcular a concentração rotulada. Não extrapolar para outros fabricantes ou para via IM.
+POPULAÇÃO, INDICAÇÕES E LIMITES
+A bula brasileira diz acima de 3 meses; o texto pediátrico descreve crianças até 12 anos e indica o esquema adulto para peso superior a 50 kg. Não adotar “≥3 meses” nem “≥50 kg” como substitutos. A faixa geral documentada é 10–40 mg/kg por dose EV a cada 8 horas, conforme sítio, gravidade, suscetibilidade e condição clínica; neutropenia febril 20 mg/kg por dose e meningite/fibrose cística 40 mg/kg por dose, no mesmo intervalo. Não converter faixas da bula em escolha automática, nem usar a dose de meningite em qualquer sepse. A seção de Pseudomonas da bula tem orientação própria; não universalizar o limite desse contexto. Duração e descalonamento dependem do foco, culturas, controle de foco e resposta; não manter meropeném apenas para completar a duração total do tratamento. O RCH ilustra duração de meningite por agente, não uma duração fixa de meropeném.
+NEONATOLOGIA E FUNÇÃO RENAL
+NeoMero estudou neonatos e lactentes jovens separadamente. O ensaio de sepse tardia não demonstrou superioridade no desfecho primário; não estende a autorização brasileira nem sustenta esquema neonatal universal. Separar meningite, sepse, idade gestacional e pós-natal e avaliação especializada. A bula declara ausência de experiência em crianças com função renal alterada. A tabela de depuração de creatinina é adulta: não aplicar como ajuste pediátrico nem trocar depuração absoluta por TFG indexada.
+PREPARO DOCUMENTADO • NÃO PRESCRITIVO
+Injeção EV: água estéril, adicionar 10 mL ao frasco de 500 mg ou 20 mL ao de 1 g, com concentração aproximada de 50 mg/mL; volume adicionado não é prova de volume final exato ou retirável. Bula: injeção em cerca de 5 minutos; dados limitados de segurança para bolus pediátrico de 40 mg/kg. Infusão EV: SF 0,9% ou SG 5%, 1–20 mg/mL finais, usualmente 15–30 minutos conforme bula. Não confundir alíquota, diluente e volume final nem misturar com outros fármacos. Em água para injeção: estabilidade físico-química de 3 h até 25 °C ou 16 h a 2–8 °C. Para infusão em SF 0,9%: 3 h até 25 °C ou 15 h a 2–8 °C; em SG 5%, uso imediato. Preferir solução recém-preparada; esses dados não substituem requisitos microbiológicos ou protocolo local. Não congelar. Os esquemas do BrCAST associados aos pontos de corte não são guia pediátrico de administração.
+MONITORIZAÇÃO E PRECAUÇÕES
+Hipersensibilidade ao produto é contraindicação; avaliar antecedentes de reação a betalactâmicos. Verificar função renal e risco de convulsões. Evitar associação com ácido valproico pela queda rápida da concentração do anticonvulsivante. Sem cálculo automático ou prescrição nesta ficha documental.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+Pfizer • Bula profissional | https://www.pfizer.com.br/files/Meronem_Profissional_de_Saude_MERPOI_24.pdf
+Pfizer • Bula do paciente | https://www.pfizer.com.br/files/Meronem_Paciente_MERPOI_24.pdf
+Anvisa • Cadastro de medicamentos | https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV
+NeoMero-1 • Ensaio original | https://doi.org/10.1371/journal.pone.0229380
+NeoMero • Farmacocinética | https://doi.org/10.1093/jac/dky128
+RCH • Meningite | https://www.rch.org.au/clinicalguide/guideline_index/Meningitis_encephalitis/
+FICHA 289 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 301
 ```
 
