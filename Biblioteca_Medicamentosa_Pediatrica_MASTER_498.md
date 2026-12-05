@@ -12143,47 +12143,26 @@ FICHA 278 / 498 • REFERÊNCIAS CLICÁVEIS
 
 ```text
 279. Lítio (Carbonato)
+APRESENTAÇÕES BRASILEIRAS • VIA ORAL
+Carbolitium 300 mg, comprimido revestido de liberação imediata, e Carbolitium CR 450 mg, comprimido de liberação prolongada, Eurofarma. Registro 1.0043.0518: ativo no cadastro oficial consultado, com carga de 20/11/2026. Ambas as apresentações são rotuladas para uso adulto. A seção da bula profissional que desaconselha uso abaixo de 12 anos não autoriza uso pediátrico a partir dos 12. Na bula consultada, o comprimido de 300 mg pode ser partido conforme instruções próprias; o CR 450 mg não deve ser partido, triturado ou mastigado. Não trocar formulações nem extrapolar fracionamento a outros fabricantes. [S1–S3]
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Transtorno bipolar I
-- mania/episódio
-misto
-7-17 anos e ≥20 kg;
-autorização
-internacional, off-label
-conforme bula BR
-Carbonato VO: 20-30 kg iniciar 300 mg 12/12 h, subir 300 mg/DIA
-semanalmente; usual 600-1500 mg/dia dividido. >30 kg iniciar 300
-mg 8/8 h, subir 300 mg/DIA a cada 3 dias; usual 600 mg 2-3
-vezes/dia. Titular a litemia 0,8-1,2 mEq/L, colhida 12 h após dose;
-faixa de dose não é teto seguro independente da litemia. [S1]
-Profilaxia/manutenç
-ão do transtorno
-bipolar I
-7-17 anos e ≥20 kg
-Após estabilizar: 20-30 kg usual 600-1200 mg/DIA dividido; >30 kg
-300-600 mg 2-3 vezes/dia. Meta de bula 0,8-1 mEq/L; manutenção
-contínua, reavaliada regularmente. [S1]
-Potencialização de
-antidepressivo na
-depressão grave
-População pediátrica
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não há regime pediátrico estabelecido na bula para essa indicação.
-Não transferir alvo/dose de mania automaticamente para depressão
-unipolar. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Dosar litemia após 3 dias e após mudanças; monitorar
-creatinina, Na+, TSH e cálcio. Evitar se CrCl <30; iniciar menor/titular lentamente se 30-89.
-Desidratação, AINE, tiazídico, IECA/BRA elevam toxicidade. Formulações convencionais/prolongadas
-exigem ajuste.
+Transtorno bipolar I, episódios maníacos agudos ou mistos e manutenção (7–17 anos). Referência regulatória dos EUA, não aprovação brasileira. A bula norte-americana separa os esquemas de comprimido/cápsula de liberação imediata por peso: 20 a 30 kg, inclusive 30 kg, corresponde à faixa inferior; acima de 30 kg, à outra faixa. Não fornece nessa tabela um esquema para menos de 20 kg. Como registro documental da tabela dos EUA: de 20 a 30 kg, início de 300 mg duas vezes ao dia, incrementos de 300 mg no total diário a cada semana, faixa usual aguda de 600–1.500 mg/dia e manutenção de 600–1.200 mg/dia, em doses divididas. Acima de 30 kg, início de 300 mg três vezes ao dia, incrementos de 300 mg no total diário a cada três dias; faixa usual aguda de 600 mg por tomada duas a três vezes ao dia e manutenção de 300–600 mg por tomada duas a três vezes ao dia. A titulação dessa referência não é automática: depende de litemia, função renal, tolerabilidade e resposta. As faixas usuais não são tetos de segurança. Não transpor para o comprimido de liberação prolongada de 450 mg. Os ensaios pediátricos não estabelecem posologia para depressão unipolar nem substituem acompanhamento especializado. [S4–S7]
+Potencialização de antidepressivos em depressão de resposta incompleta: consta na bula brasileira para adultos. Não há regime pediátrico estabelecido nas fontes consultadas; não transferir esquema nem meta da mania para essa indicação. [S1–S3]
+MONITORIZAÇÃO E PRECAUÇÕES
+O alvo de litemia depende da fase, da população e da fonte. Na tabela da bula dos EUA citada: 0,8–1,2 mEq/L para fase aguda e 0,8–1,0 mEq/L para manutenção; não são alvos universais. A mesma fonte especifica primeira medida após três dias, com amostra 12 horas após a última dose; reavaliar também após mudanças de dose, interações ou doença intercorrente. Avaliar função renal, eletrólitos, tireoide e medicamentos concomitantes; avaliar cálcio no acompanhamento. Não confundir mg de carbonato na apresentação com mEq de lítio na solução ou mEq/L séricos. [S2–S4,S7]
+Margem terapêutica estreita: desidratação, depleção de sódio, AINEs, diuréticos e antagonistas do sistema renina–angiotensina podem aumentar o risco de toxicidade. O limiar de depuração de creatinina da bula dos EUA não é um ajuste pediátrico automático nem equivale a uma TFG indexada. Suspeitar de intoxicação diante de sintomas gastrointestinais novos associados a tremor grosseiro, ataxia, disartria, confusão ou sonolência, inclusive sem litemia elevada; exige avaliação urgente. [S1–S4,S7]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 37)
-Tratamento do transtorno bipolar (manias e profilaxia); potencializador de antidepressivos na depressão
-grave (uso adulto na bula; uso pediátrico off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] DailyMed - carbonato de lítio: bula pediátrica (dailymed.nlm.nih.gov)
-FICHA 279 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Mania e manutenção do transtorno bipolar; potencialização antidepressiva. Consulta documental com indicação, população, formulação e jurisdição separadas. Nenhuma calculadora ou prescrição pediátrica liberada nesta ficha.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] Eurofarma — Carbolitium / Carbolitium CR, bula do paciente V10 | https://eurofarma.com.br/produtos/bulas/patient/pt/bula-carbolitium.pdf
+[S2] Eurofarma — bula profissional V08, versão anterior no portal do fabricante | https://bulas.eurofarma.com.br/storage/media/12139/Gg2W8BWIz5mOrxVFW3b1y3iy278zp0Pyf7wPxeRx.pdf
+[S3] Carbolitium / CR — bula profissional V10 Eurofarma, reprodução identificada, não download direto da Anvisa | https://farmabook.com.br/api/bulas?filename=bula-profissional-100430518.pdf&path=bulas%2F100430518_profissional_32531174_20260306.pdf
+[S4] DailyMed — carbonato de lítio, rotulagem dos EUA, §§ 2.1–2.5, 5, 7 e 8.4 | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c84cce95-cfcb-4426-aac6-d2f48f946ada
+[S5] Findling et al. — lítio no transtorno bipolar I pediátrico, ensaio agudo | https://pubmed.ncbi.nlm.nih.gov/26459650/
+[S6] Findling et al. — manutenção no transtorno bipolar I pediátrico, ensaio de descontinuação | https://pubmed.ncbi.nlm.nih.gov/30738555/
+[S7] NICE CG185 — avaliação especializada de jovens e monitorização do lítio, §§ 1.10–1.11 | https://www.nice.org.uk/guidance/cg185/chapter/recommendations
+[S8] Anvisa — cadastro oficial de medicamentos e Bulário, processo 2599201244670 | https://consultas.anvisa.gov.br/#/medicamentos/2599201244670/
+FICHA 279 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 291
 ```
 
