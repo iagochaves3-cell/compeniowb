@@ -12793,50 +12793,23 @@ FICHA 296 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 ```text
 297. Metoprolol (Tartarato / Succinato)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hipertensão -
-tartarato
-convencional
-1-17 anos
-0,5-1 mg/kg/dose VO 12/12 h; titular pela PA/FC, máximo 6
-mg/kg/DIA ou 200 mg/dia, o menor. Uso contínuo. [S1]
-Hipertensão -
-succinato de
-liberação prolongada
-≥6 anos
-1 mg/kg VO 24/24 h (máximo inicial 50 mg); titular até 2 mg/kg/dia,
-máximo 200 mg/dia. Não triturar liberação prolongada. [S2]
-Insuficiência
-cardíaca crônica
-estável
-Crianças; off-label
-Iniciar 0,1 mg/kg/dose VO 12/12 h, titular lentamente conforme
-estabilidade até 0,9 mg/kg/DIA. Não iniciar/aumentar em choque ou
-descompensação aguda. Contínuo. [S2]
-Taquicardia
-supraventricular
-refratária
-1 mês-18 anos; terceira
-linha, evidência
-limitada
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Teste 0,02 mg/kg EV; depois 0,1 mg/kg EV, máximo 5 mg/dose, em
-2-5 min(velocidade ≤1-2 mg/min). Pode repetir após 5 min, máximo
-3 doses. [S3]
-Cardiopediatra/UTI; ECG, PA e FC contínuos. Não usar como
-substituto automático de adenosina ou cardioversão.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar bradicardia, bloqueio AV, PA, broncoespasmo e
-hipoglicemia mascarada. Não retirar abruptamente. Confirmar sal e equivalência rotulada de
-succinato/tartarato.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 39)
-Hipertensão arterial, taquicardias supraventriculares, insuficiência cardíaca crônica estável.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] IWK - metoprolol (dir.iwk.nshealth.ca)
-[S2] AEP/Pediamécum - metoprolol (aeped.es)
-[S3] ePed 2024 - metoprolol EV pediátrico (eped.se)
-FICHA 297 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Hipertensão — tartarato oral convencional. O guia canadense IWK descreve uso pediátrico institucional, sem sustentar a antiga faixa fixa de 1–17 anos na ficha. Seloken comprimido 100 mg, registro 1.1618.0071, é de uso adulto na bula brasileira consultada. Não transpor formulação manipulada do IWK para produto comercial.
+Hipertensão — succinato oral de liberação prolongada. A bula norte-americana Toprol-XL contempla hipertensão a partir de 6 anos, não insuficiência cardíaca pediátrica. O ensaio de 6–16 anos não atingiu o desfecho primário; doses acima de 2 mg/kg ou 200 mg/dia não foram estudadas, o que não define teto pediátrico universal. Selozok, registro 1.1618.0077, é de uso adulto na bula brasileira consultada. Não transferir indicação ou posologia entre os países ou formas.
+Insuficiência cardíaca crônica — a diretriz ISHLT 2025 discute betabloqueadores na insuficiência cardíaca pediátrica com fração de ejeção reduzida e ventrículo esquerdo sistêmico. É uma recomendação de classe para cenário específico; não valida o esquema ou teto de metoprolol da ficha anterior. Manejo e titulação pela cardiopediatria; não iniciar em choque ou insuficiência cardíaca aguda descompensada.
+Taquicardia supraventricular refratária — o formulário sueco ePed 4645 documenta uso especializado de tartarato IV como terceira linha, com evidência baixa. Não é esquema brasileiro de bula nem substituto da adenosina ou cardioversão sincronizada conforme estabilidade; AHA/AAP 2025 não lista metoprolol entre as opções de resgate citadas para refratariedade com comprometimento cardiopulmonar. Seloken IV é de uso adulto na bula brasileira: 1 mg/mL, 5 mg de tartarato em ampola de 5 mL. Sem transpor preparo, taxa ou redose do exterior.
+MONITORIZAÇÃO E PRECAUÇÕES
+A rotulagem de Selozok distingue 23,75 / 47,5 / 95 mg de succinato e equivalentes de 25 / 50 / 100 mg de tartarato por comprimido. Isso descreve o rótulo, não autoriza troca de forma, via ou intervalo. Só o comprimido Selozok de 25 mg pode ser dividido em doses iguais segundo a bula consultada; o sulco das outras duas apresentações facilita deglutição sem garantir metades iguais. Não esmagar ou mastigar. Verificar PA, FC, condução AV, broncoespasmo e hipoglicemia mascarada; evitar retirada abrupta. A Anvisa identifica os registros citados no cadastro oficial, sem que isso confirme estoque ou uso pediátrico. Sem cálculo automático.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] Anvisa — cadastro oficial dos medicamentos: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S2] AstraZeneca Brasil — bula profissional Seloken oral, identificação: https://www.azmed.com.br/content/dam/multibrand/br/pt/azmed-2022/home/bulas-profissionais/bulas/Seloken_Bula_Profissional.pdf
+[S3] AstraZeneca Brasil — bula profissional Seloken IV, identificação: https://www.azmed.com.br/content/dam/multibrand/br/pt/azmed-2022/home/bulas-profissionais/bulas/Seloken_IV_Bula_Profissional.pdf
+[S4] AstraZeneca Brasil — bula profissional Selozok, identificação e seção 8: https://www.azmed.com.br/content/dam/multibrand/br/pt/azmed-2022/home/bulas-profissionais/bulas/Selozok_Bula_Profissional.pdf
+[S5] IWK — Pediatric Drug Dosing Guidelines, metoprolol: https://www.dir.iwk.nshealth.ca/Content/resources/Pediatric%20Drug%20Dosing%20Guidelines.pdf#page=120
+[S6] EUA — Toprol-XL, §§2.1, 8.4 e 14.1: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=496ddfaa-7c9c-4888-b747-a210249b367a
+[S7] ISHLT — Pediatric Heart Failure, 2025: https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-management-of-pediatric-heart-failure
+[S8] ePed — instrução institucional metoprolol IV, id 4645, versão 2.2: https://eped.se/backup/eped/instructions/show_instruction_4645.html
+[S9] AHA/AAP 2025 — PALS, taquicardia supraventricular: https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-advanced-life-support
+FICHA 297 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 309
 ```
 
