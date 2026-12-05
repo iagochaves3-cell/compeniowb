@@ -12305,47 +12305,29 @@ FICHA 281 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 
 ```text
 282. Lorazepam
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Transtorno de
-ansiedade
-Crianças; uso
-excepcional/off-label
-<12 anos: 0,02-0,1 mg/kg/dose VO 4/4-8/8 h, dose usual 0,05 mg/kg,
-máximo 2 mg/dose. ≥12 anos: iniciar 0,5-3 mg/DIA dividido 2-3
-vezes; manutenção 1-2 mg 2-3 vezes/dia. Menor dose e menor
-tempo possível; reavaliar em dias e retirar gradualmente se uso
-prolongado. [S1]
-Iniciar pela menor dose e maior intervalo; doses do extremo superior
-e intervalos curtos exigem supervisão especializada, sem associar
-automaticamente ambos. Não é esquema domiciliar universal.
-Pré-medicação
-anestésica
-Crianças/adolescentes
-0,02-0,09 mg/kg VO, usual 0,05 mg/kg, dose única antes do
-procedimento; não superar teto adulto 4 mg. Monitorar sedação e
-ventilação. [S1]
-Catatonia
-Pediatria hospitalar
-Teste: 0,05 mg/kg EV lento 2-5 min, máximo 2 mg; alternativa IM/VO
-0,1 mg/kg, máximo 2 mg. Reavaliar em 30 min com escala de
-catatonia/RASS. Protocolo VUMC permite doses adicionais 1 mg a
-cada 30-60 min conforme resposta e sedação, com equipe à
-beira-leito. Após resposta, individualizar manutenção e desmame;
-não há teto pediátrico universal validado. [S2]
-Não converter sequência do teste em receita domiciliar; tratar causa
-e considerar ECT em casos refratários.
-MONITORIZAÇÃO E PRECAUÇÕES Disponibilidade brasileira do original é VO. Risco de depressão
-respiratória com opioides e acúmulo em disfunção hepática/renal. Catatonia requer avaliação
-psiquiátrica/neurológica; não interromper benzodiazepínico crônico abruptamente.
+ESQUEMAS POR INDICAÇÃO • CONSULTA DOCUMENTAL
+BRASIL • LORAX ORAL: ANSIEDADE E MEDICAÇÃO PRÉ-OPERATÓRIA
+Registro Pfizer 1.2110.0035, comprimidos de 1 mg e 2 mg de lorazepam por unidade, em embalagens de 30. A identificação especifica uso acima de 12 anos e a seção de contraindicações veda o uso em menores de 12 anos. Exatamente 12 anos não está incluído pela redação da identificação: confirmar com o responsável técnico e a bula do produto, sem tratar o ponto como liberado. O comprimido não deve ser partido, aberto ou mastigado. As bulas V18 têm cabeçalho de 19/03/2026; a VP informa aprovação em 08/04/2026, data também localizada no índice da Anvisa. [S1–S3]
+ANSIEDADE • NÃO USAR A FAIXA PEDIÁTRICA HISTÓRICA COMO PRESCRIÇÃO
+A bula descreve alívio de curto prazo de sintomas de ansiedade e uso adjuvante em contextos específicos. Não extrapolar dose ou intervalo adulto, nem o esquema histórico em menores de 12 anos, para prescrição pediátrica. Quando houver indicação, usar a menor dose eficaz pelo menor tempo necessário e reavaliar a continuidade. [S1–S2]
+PRÉ-OPERATÓRIO • SEPARAR DE SEDAÇÃO E DE USO DOMICILIAR
+A indicação oral pré-operatória da bula não autoriza conversão para via injetável, sedação de outros procedimentos ou um teto universal pediátrico. O regime depende da avaliação anestésica, do procedimento e do plano de monitorização. [S1–S2]
+CATATONIA PEDIÁTRICA • AVALIAÇÃO HOSPITALAR ESPECIALIZADA
+Catatonia não é indicação da bula brasileira do Lorax. Vanderbilt, BAP e consenso Delphi descrevem avaliação estruturada da catatonia e do nível de sedação, investigação da causa e consideração de teste de lorazepam em ambiente hospitalar, com equipe e suporte ventilatório disponíveis. Reavaliar resposta e sedação antes de qualquer repetição; os ramos de repetição do protocolo Vanderbilt não constituem ordem automática nem teto pediátrico cumulativo. Instabilidade autonômica ou comprometimento ventilatório exigem avaliação e escalonamento urgentes; considerar discussão de eletroconvulsoterapia (ECT) com equipe especializada quando indicada. O desafio não substitui o diagnóstico clínico ou a investigação etiológica. [S4–S6, S8]
+MONITORIZAÇÃO E PRECAUÇÕES
+Risco de sedação profunda, depressão respiratória, dependência e abstinência; opioides, álcool e outros depressores do SNC aumentam o risco. Não interromper abruptamente o uso continuado; individualizar redução com o prescritor. Insuficiência hepática ou renal não tem ajuste universal aplicável a qualquer apresentação. O recorte regulatório avaliado não confirmou apresentação injetável brasileira ativa. O Ativan injetável dos EUA possui formulação própria e contém álcool benzílico, com contraindicação em prematuros naquela apresentação; ele não confirma disponibilidade, diluição ou dose no Brasil. Não converter comprimido em mL ou em preparo injetável. [S1–S3, S7]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 37)
-Tratamento de distúrbios de ansiedade; pré-medicação anestésica; controle da catatonia (uso oral adulto
-na bula).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - lorazepam (aeped.es)
-[S2] Vanderbilt Children’s - catatonia, novembro 2025 (vumc.org)
-FICHA 282 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Ansiedade, pré-medicação anestésica e catatonia. Os esquemas pediátricos históricos de ansiedade, pré-medicação e teste de catatonia foram preservados no histórico, mas não constituem posologia operacional. Sem cálculo automático, redose programada ou geração de prescrição.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] Pfizer Brasil — Lorax, bula profissional V18, identificação e §§1, 4, 5 e 8 | https://www.pfizer.com.br/files/Lorax_Profissional_de_Saude_18.pdf
+[S2] Pfizer Brasil — Lorax, bula do paciente V18 | https://www.pfizer.com.br/files/Lorax_Paciente_18.pdf
+[S3] Anvisa — cadastro de medicamentos; Lorax, 1.2110.0035 | https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S4] Vanderbilt — protocolo pediátrico institucional de catatonia, novembro de 2025 | https://www.vumc.org/childrens-quality-safety/sites/default/files/public_files/Catatonia-CPG_11.2025.pdf
+[S5] British Association for Psychopharmacology — diretriz de catatonia, seção pediátrica | https://pmc.ncbi.nlm.nih.gov/articles/PMC10101189/
+[S6] Consenso Delphi pediátrico sobre catatonia em cuidados agudos, PMID 41865798 | https://pubmed.ncbi.nlm.nih.gov/41865798/
+[S7] DailyMed — Ativan injetável, EUA, contraindicações e excipientes | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e
+[S8] Vanderbilt — roteiro clínico pediátrico e metodologia de consenso, PMID 39241984 | https://pubmed.ncbi.nlm.nih.gov/39241984/
+FICHA 282 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 294
 ```
 
