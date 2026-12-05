@@ -12301,37 +12301,27 @@ FICHA 282 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 
 ```text
 283. Losartana Potássica
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hipertensão arterial
-6-16 anos
-0,7 mg/kg VO 24/24 h, máximo inicial 50 mg; titular até 1,4
-mg/kg/dia, máximo 100 mg/dia, em 1 tomada ou dividido 12/12 h.
-Alternativa por peso: 20-50 kg 25 mg/dia (até 50 mg); >50 kg 50
-mg/dia (até 100 mg). Contínuo, titulado pela PA. [S1]
-Proteção
-renal/nefropatia
-diabética com
-proteinúria
-≥4 anos; uso off-label
-por nefrologia
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Evidência pediátrica de proteinúria em DRC: iniciar 0,4-0,8
-mg/kg/DIA VO; aumentar lentamente até 1 mg/kg/dia, máximo 50
-mg/dia, segundo PA/proteinúria/tolerância. Tratamento contínuo.
-[S1]
-A evidência é de DRC proteinúrica; não prova benefício em criança
-diabética normotensa sem albuminúria.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar K+, creatinina e PA após início/ajuste. Evitar
-gestação, estenose renal bilateral, hepatopatia grave; dados limitados se TFG <30. Corrigir
-hipovolemia; não associar rotineiramente IECA.
+ESQUEMAS POR INDICAÇÃO • CONSULTA DOCUMENTAL
+BRASIL • COZAAR ORGANON: COMPRIMIDOS ORAIS DE USO ADULTO
+Registro 1.0029.0007. A bula profissional brasileira examinada descreve comprimidos revestidos com 50 mg ou 100 mg de losartana potássica por unidade; esclarece que o comprimido não deve ser partido, aberto ou mastigado, ainda que a apresentação de 50 mg seja sulcada. Hipertensão e proteção renal no diabetes tipo 2 com proteinúria são indicações adultas documentadas, não autorização pediátrica. Não inferir concentração líquida, fracionamento ou equivalência com associação a hidroclorotiazida. As versões Organon de abril de 2025 e o expediente de novembro de 2025 no índice do Bulário são identificados separadamente. [S1–S4]
+HIPERTENSÃO PEDIÁTRICA • FONTE DOS EUA, NÃO BULA BRASILEIRA
+A rotulagem do Cozaar dos EUA descreve início oral de 0,7 mg/kg uma vez ao dia, até 50 mg na dose inicial, com ajuste pela pressão arterial. Doses acima de 1,4 mg/kg/dia ou 100 mg/dia não foram estudadas: não são meta nem garantia de segurança. O rótulo dos EUA não recomenda o uso abaixo de 6 anos ou com TFGe abaixo de 30 mL/min/1,73 m². O estudo farmacocinético em 6–16 anos não é por si só o limite superior da indicação. Não juntar a rotulagem norte-americana a esquemas por peso de outras jurisdições, nem inferir divisão de 12/12 h. Não usar a receita de suspensão dos EUA para converter automaticamente a apresentação brasileira. Sem cálculo automático. [S5]
+PROTEINÚRIA EM CRIANÇAS • EVIDÊNCIA ESPECIALIZADA
+Em ensaio randomizado de 12 semanas com 306 crianças com proteinúria basal (relação proteína/creatinina urinária de pelo menos 0,3 g/g), losartana reduziu a proteinúria em 35,8%, versus aumento de 1,4% no grupo controle; placebo para normotensos e amlodipino para hipertensos. É efeito em desfecho intermediário, não prova de benefício renal de longo prazo em toda criança com diabetes, sem albuminúria ou com DRC de outra população. Não utilizar o ensaio como protocolo de dose para nefroproteção universal. Indicação pediátrica em DRC requer nefrologia e seguimento. [S6–S7]
+MONITORIZAÇÃO E PRECAUÇÕES
+Antes do início e após ajustes, avaliar PA, potássio, creatinina/TFGe e volemia. A KDIGO 2024 sugere revisão em 2–4 semanas após início ou ajuste do bloqueio do sistema renina-angiotensina, conforme TFGe e potássio; individualizar e antecipar em situações de maior risco. Não transportar a orientação adulta de insuficiência renal para a população pediátrica da rotulagem dos EUA. Evitar bloqueio duplo rotineiro com IECA, BRA ou alisquireno; atenção a hipercalemia, hipovolemia e estenose de artéria renal. Gestação: não recomendada no primeiro trimestre e contraindicada no segundo e terceiro na bula brasileira; gravidez identificada requer interrupção e avaliação de alternativa pelo prescritor. [S1, S5, S7–S8]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 38)
-Hipertensão arterial e proteção renal na nefropatia diabética (uso adulto na bula; uso pediátrico off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - losartan (aeped.es)
-FICHA 283 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Hipertensão arterial e proteção renal na nefropatia diabética; cenário pediátrico fora da indicação das bulas brasileiras examinadas. As posologias históricas ficam rastreáveis e não são oferecidas para prescrição. Sem cálculo automático, preparo ou ajuste de dose.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] Organon Brasil — Cozaar, bula profissional BU17 | https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/cozaar_bula_profissional.pdf
+[S2] Organon Brasil — Cozaar, bula do paciente BU17 | https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/cozaar_bula_paciente.pdf
+[S3] Eurofarma — losartana potássica, bula profissional brasileira | https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-losartana-potassica.html
+[S4] Anvisa — cadastro aberto, registro 1.0029.0007 | https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S5] DailyMed — Cozaar dos EUA, §§2.1 e 8.4 | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9949448f-c3b9-44ee-94ed-c1aca8c90f39
+[S6] Webb et al. — ensaio pediátrico de proteinúria, PMID 20089489 | https://pubmed.ncbi.nlm.nih.gov/20089489/
+[S7] KDIGO 2024 — diretriz de DRC, seção 3.6 | https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf
+[S8] Eurofarma — losartana potássica, bula do paciente brasileira | https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-losartana-potassica.html
+FICHA 283 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 295
 ```
 
