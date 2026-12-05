@@ -12141,33 +12141,27 @@ FICHA 277 / 498 • REVISÃO DOCUMENTAL DE 04/12/2026 • SEM CÁLCULO AUTOMÁTI
 ## Ficha 278: Lisdexanfetamina — página 290
 
 ```text
-278. Lisdexanfetamina
+278. Lisdexanfetamina — dimesilato
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-TDAH
-≥6 anos
-Dimesilato de lisdexanfetamina 30 mg VO pela manhã; aumentar 10
-ou 20 mg/dia a cada semana; faixa 30-70 mg/dia, teto 70 mg/dia.
-Uso contínuo, com reavaliação de benefício, crescimento, sono e
-função escolar. [S1]
-Transtorno de
-compulsão alimentar
-Menores de 18 anos
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-A eficácia/segurança pediátrica não estão estabelecidas. Indicação
-adulta do original preservada; não extrapolar esquema adulto para
-adolescente. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Dose em mg do DIMEsilato, como rotulado, não em
-dexanfetamina. TFG 15-<30: teto 50 mg/dia; TFG <15: teto 30 mg/dia. Monitorar PA/FC, peso/altura e
-sintomas psiquiátricos; contraindicado com IMAO ou nos 14 dias seguintes.
+TDAH — Referência documental brasileira, não prescrição automatizada. As bulas profissionais Venvanse e Juneve, Takeda, descrevem cápsulas orais de 30, 50 e 70 mg de dimesilato. Na seção de posologia, início de 30 mg pela manhã, individualização com incrementos de 20 mg em intervalos de aproximadamente uma semana e máximo de 70 mg/dia. Não é uma dose por kg. Não fracionar o conteúdo de uma cápsula em doses. [S1–S4]
+Idade: o texto de indicação profissional usa “superior a 6 anos”; a bula do paciente de Venvanse usa 6 anos ou mais. As bulas profissionais descrevem estudos a partir dos 6 anos, não autorização automática para a fronteira. Conferir produto e redação vigente para exatamente 6 anos; não inferir indicação abaixo dos 6. O ensaio em pré-escolares de 4–5 anos é evidência de pesquisa, não aprovação brasileira nem esquema deste catálogo. [S1–S4, S8]
+Apresentações e unidade: Venvanse (1.0639.0304) e Juneve (1.0639.0303) são registros distintos. Lyberdia Gotas EMS (1.0235.1437) é solução oral de 40 mg/mL de dimesilato, frasco de 50 mL. A bula do produto descreve 2 mg por gota e cerca de 20 gotas/mL no dispositivo próprio; não generalizar para outras marcas ou frascos. 40 mg de dimesilato correspondem a 23,12 mg de lisdexanfetamina base no rótulo EMS; não usar esse número como dose ou concentração do sal. Não converter para dexanfetamina. [S1–S6]
+Insuficiência renal: nas bulas profissionais brasileiras das cápsulas Takeda, TFG 15 a <30 mL/min/1,73 m² tem máximo documental de 50 mg/dia; na diálise, considerar redução adicional com avaliação especializada. Não importar um teto numérico para TFG <15 mL/min/1,73 m² de uma bula estrangeira. A bula dos EUA contém incrementos de 10 ou 20 mg e limite de 30 mg/dia na doença renal terminal; são diferenças regulatórias, não instruções da bula brasileira. [S1, S3, S7]
+MONITORIZAÇÃO E PRECAUÇÕES
+Revisar histórico cardiovascular pessoal e familiar, pressão arterial, frequência cardíaca, crescimento (peso e altura), apetite, sono, sintomas psiquiátricos e risco de abuso. Rever contraindicações na bula do produto, incluindo uso simultâneo ou nos 14 dias após inibidor da monoamina oxidase; doença cardiovascular ou hipertensão exigem avaliação conforme a bula. Reavaliar benefício e tolerabilidade periodicamente. Medicamento sujeito a controle especial no Brasil; não usar esta ficha para emitir prescrição. [S1, S3, S9]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 37)
-Tratamento do transtorno de déficit de atenção e hiperatividade (TDAH) a partir de 6 anos; transtorno de
-compulsão alimentar (adulto).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] DailyMed - lisdexanfetamina, bula regulatória (dailymed.nlm.nih.gov)
-FICHA 278 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+TDAH em população pediátrica conforme produto; transtorno de compulsão alimentar consta como indicação adulta. Em menores de 18 anos, segurança e eficácia para compulsão alimentar não estão estabelecidas nas bulas consultadas. Nenhuma calculadora ou substituição de apresentação habilitada. [S1–S7]
+FONTES DO ESQUEMA • CONSULTA EM 04/12/2026 (BRT)
+[S1] Takeda — Venvanse, bula profissional VEN_0226_0326, §§ 1, 4, 5, 8 | https://assets-dam.takeda.com/image/upload/v1772715934/LOC/pt-br/Products/Venvanse/VEN_0226_0326_VPS.pdf
+[S2] Takeda — Venvanse, bula do paciente VEN_0226_0326 | https://assets-dam.takeda.com/image/upload/v1772715933/LOC/pt-br/Products/Venvanse/VEN_0226_0326_VP.pdf
+[S3] Takeda — Juneve, bula profissional JUN_0326_0326, §§ 1, 4, 5, 8 | https://assets-dam.takeda.com/image/upload/v1772715816/LOC/pt-br/Products/Juneve/JUN_0326_0326_VPS.pdf
+[S4] Takeda — Juneve, bula do paciente JUN_0326_0326 | https://assets-dam.takeda.com/image/upload/v1772715816/LOC/pt-br/Products/Juneve/JUN_0326_0326_VP.pdf
+[S5] EMS — Lyberdia Gotas, bula profissional publicada em 11/12/2025, reprodução | https://bulapedia.com/guia/lyberdia-gotas/ems/profissional/
+[S6] EMS — Lyberdia Gotas, bula do paciente, reprodução do PDF | https://medicamentos.api.br/bulas/lyberdia-gotas-ems-s-a-102351437.pdf
+[S7] DailyMed — Vyvanse, bula dos Estados Unidos, §§ 2.2 e 2.5; não transpor para o Brasil | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=704e4378-ca83-445c-8b45-3cfa51c1ecad
+[S8] Childress et al. — ensaio em pré-escolares, PMID 35577034 | https://pubmed.ncbi.nlm.nih.gov/35577034/
+[S9] Anvisa — lista de substâncias sujeitas a controle especial | https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/lista-substancias
+FICHA 278 / 498 • REFERÊNCIAS CLICÁVEIS
 290
 ```
 
