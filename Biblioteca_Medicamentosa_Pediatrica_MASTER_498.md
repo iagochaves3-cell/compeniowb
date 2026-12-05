@@ -12366,33 +12366,26 @@ FICHA 285 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 ```text
 286. Mebendazol
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Enterobíase/oxiúros
-≥2 anos; <2 somente
-avaliação especializada
-100 mg VO em dose única; repetir 100 mg após 2 semanas (AEP
-admite 2-3 semanas). Tratar contatos elegíveis e medidas de
-higiene. [S1]
-Ascaridíase;
-tricuríase;
-ancilostomíase
-≥2 anos
-100 mg VO 12/12 h por 3 dias. Alternativa para
-ascaridíase/ancilostomíase: 500 mg VO em dose única; para
-tricuríase preferir esquema 3 dias. [S1, S2]
-Se persistência parasitológica, reavaliar reinfecção/resistência antes
-de novo curso.
-MONITORIZAÇÃO E PRECAUÇÕES Não associar metronidazol: risco de Stevens-Johnson/NET.
-Crianças pequenas têm relato de convulsão; uso <2 anos exige benefício justificado. Cursos
-prolongados: hemograma e função hepática.
+APRESENTAÇÕES E LIMITES ETÁRIOS
+Via oral. Belfar genérico: suspensão de 20 mg/mL (100 mg em 5 mL), registro 1.0571.0141; comprimido de 100 mg, registro 1.0571.0192. O arquivo do segundo registro também inclui um texto de suspensão: verificar o bloco que corresponde à embalagem, sem reutilizar excipientes ou instruções entre formas. Belmirax 100 mg aparece no fabricante sob outro registro, 1.0571.0032. Conferir disponibilidade e apresentação na Anvisa. Nas bulas genéricas consultadas: contraindicado abaixo de 1 ano; entre 1 e menos de 2 anos, avaliar individualmente se o benefício justifica o risco. A capa da suspensão especifica acima de 1 ano: não extrapolar para exatamente 12 meses. [S1–S5]
+ENTEROBÍASE
+Em crianças elegíveis, o CDC descreve 100 mg VO, com repetição após 14 dias, associada a medidas de higiene e avaliação dos contatos. É um protocolo de tratamento específico para oxiúros, não a redação da posologia brasileira geral para nematódeos. As bulas Belfar descrevem 100 mg duas vezes ao dia por 3 dias para nematódeos; na suspensão de 20 mg/mL, 100 mg correspondem a 5 mL. Não somar os dois esquemas e não extrapolar idade, contato ou apresentação. [S1–S4, S6]
+ASCARIDÍASE, ANCILOSTOMÍASE E TRICURÍASE
+Em crianças elegíveis, as bulas consultadas descrevem 100 mg VO a cada 12 h por 3 dias para nematódeos. O CDC descreve esse esquema para as três infecções; a alternativa de 500 mg em dose única citada pelo CDC restringe-se a ascaridíase e ancilostomíase nesse documento, não a tricuríase. Não presume produto de 500 mg disponível no Brasil nem substitui a bula da apresentação. A quimioterapia preventiva da OMS em áreas endêmicas é uma intervenção populacional, não um esquema individual para todo diagnóstico ou faixa etária. [S1–S4, S7–S8]
+MONITORIZAÇÃO E PRECAUÇÕES
+Evitar o uso concomitante com metronidazol, pela suspeita de associação com reações cutâneas graves (síndrome de Stevens-Johnson e necrólise epidérmica tóxica). A suspensão Belfar 1.0571.0141 contém sacarose e etanol; agitar antes de medir. Avaliar capacidade de deglutição antes de escolher comprimido. A bula profissional consultada do comprimido traz um trecho sobre neomicina/aminoglicosídeos que não consta na composição declarada; tratar como divergência do documento, não como ingrediente confirmado, e checar com o fabricante/farmácia antes de aplicar aquele trecho. Sem cálculo automático; não emitir prescrições ou programar repetição a partir da ficha. [S1–S4]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 38)
-Tratamento de parasitoses intestinais por oxiúros (*Enterobius vermicularis*), ascaridíase, tricuríase e
-ancilostomíase.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - mebendazol (aeped.es)
-[S2] CDC - tratamento de helmintos transmitidos pelo solo (cdc.gov)
-FICHA 286 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Enterobíase, ascaridíase, tricuríase e ancilostomíase.
+FONTES DO ESQUEMA • CONFERÊNCIA EM 05/12/2026
+[S1] Belfar — bula profissional 1.0571.0141, cópia do Bulário | https://dadosmedicamentos.com.br/bulas-pdf/105710141/profissional
+[S2] Belfar — bula do paciente 1.0571.0141, cópia do Bulário | https://dadosmedicamentos.com.br/bulas-pdf/105710141/paciente
+[S3] Belfar — bula profissional 1.0571.0192, cópia do Bulário | https://dadosmedicamentos.com.br/bulas-pdf/105710192/profissional
+[S4] Belfar — bula do paciente 1.0571.0192, cópia do Bulário | https://dadosmedicamentos.com.br/bulas-pdf/105710192/paciente
+[S5] Belfar — Belmirax 100 mg, apresentação e registro | https://belfar.com.br/produto/belglos-pomada-45goxido-de-zinco-100mg-g-vitamina-a-1000ui-g-vitamina-d-400ui-g-copia/
+[S6] CDC — enterobíase, tratamento e prevenção de reinfestação | https://www.cdc.gov/pinworm/hcp/clinical-overview/index.html
+[S7] CDC — geo-helmintíases, por espécie | https://www.cdc.gov/sth/hcp/clinical-care/index.html
+[S8] OMS — quimioterapia preventiva populacional em crianças | https://www.who.int/tools/elena/interventions/deworming
+FICHA 286 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 298
 ```
 
