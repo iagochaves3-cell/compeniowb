@@ -12721,55 +12721,35 @@ FONTES DO ESQUEMA • CONFERÊNCIA EM 05/12/2026
 ```text
 295. Metilprednisolona
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Nefrite lúpica -
-pulsoterapia
-Crianças
-Metilprednisolona SUCCINATO 30 mg/kg/dose EV 24/24 h por 3 dias,
-máximo 1 g/dose; alternativa 600-1000 mg/m²/dose 24/24 h por 3
-dias, máximo 1 g. Infundir lentamente, usualmente ≥60 min em
-pulsos. Seguir com imunossupressão/manutenção conforme classe
-histológica. [S1]
-Rejeição aguda de
-transplante
-Crianças; tipo de
-rejeição confirmado
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Pulsoterapia imunossupressora 15-30 mg/kg/dose EV 24/24 h por 3
-dias, máximo 1 g/dose; escolher dose segundo órgão, biópsia e
-equipe transplantadora. Rejeição humoral pode exigir terapias
-adicionais. [S1]
-Não confundir rejeição com dose de indução ou doença
-enxerto-contra-hospedeiro.
-Exacerbação
-asmática grave
-Crianças
-<12 anos: 1-2 mg/kg/DIA VO ou EV dividido 12/12 h, máximo 60
-mg/dia, por 3-10 dias. ≥12 anos: VO 40-60 mg/dia ou EV 40-80
-mg/dia em 1-2 tomadas, com transição precoce VO. [S1]
-Estado de mal
-asmático em UTI
-Crianças monitoradas
-Sem corticoide prévio: carga EV 2 mg/kg, máximo 60 mg; depois 1
-mg/kg/dose EV 6/6 h, máximo 30 mg/dose. Se recebeu
-prednisona/metilprednisolona/dexametasona, iniciar manutenção 6
-h após última dose, sem repetir carga. Após estabilização, reduzir ao
-esquema convencional. [S3, S1]
-AEP descreve manutenção 0,5-1 mg/kg/dose 6/6 h; o teto 30
-mg/dose provém do protocolo CHOP.
-MONITORIZAÇÃO E PRECAUÇÕES EV somente succinato: acetato de depósito e aceponato tópico
-NÃO são intercambiáveis. Monitorar PA, glicose, K+, infecção e bradicardia durante pulsos. Curso
-prolongado exige retirada gradual.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 39)
-Corticoterapia sistêmica de alta potência em nefrites lúpicas, rejeição de transplante, exacerbações
-asmáticas graves.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - metilprednisolona (aeped.es)
-[S2] IWK - methylprednisolone sodium succinate (dir.iwk.nshealth.ca)
-[S3] CHOP - asma na UTI, dose por exposição prévia (chop.edu)
-FICHA 295 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+
+APRESENTAÇÕES E VIAS — NÃO INTERCAMBIÁVEIS
+Succinato sódico injetável: Blau (1.1637.0157) e Unimedrol/União Química (1.0497.1132) são exemplos de produtos distintos documentados no Brasil, com linhas ativas no extrato da Anvisa. A bula Blau descreve frascos equivalentes a 125 ou 500 mg de metilprednisolona base e ampolas de diluente próprias de 2 ou 8 mL, respectivamente. A massa do sal declarada pela Blau é 165,75 ou 662,95 mg, não a dose em base. O diluente contém álcool benzílico. Não liberar preparo neonatal com esse diluente nem inferir o volume final pelo volume de diluente; verificar bula, rótulo e farmácia hospitalar. A via IV ou IM da bula do succinato não é autorização para usar todas as indicações em ambas as vias. A lista de medicamentos de referência não prova estoque. [S1–S5]
+
+Acetato de depósito (Depo-Medrol): suspensão que não deve ser usada por via IV. O aceponato tópico e as apresentações orais são distintos dos injetáveis. Não transferir diluentes, concentrações, tempos ou números de registro entre marcas e formas. Não reconstruir uma apresentação vigente a partir das bulas históricas de Solu-Medrol: as linhas encontradas sob essa marca no extrato de 04/12/2026 constam inativas, e a Anvisa documenta exclusões da lista de referência por cancelamento. [S3–S6]
+
+NEFRITE LÚPICA ATIVA — PULSO IV ESPECIALIZADO
+A BSR 2026 distingue dose pediátrica de indução e doses maiores de exceção: recomenda 10–30 mg/kg/dia IV, por 1–3 dias em crianças e jovens, com limite de 500 mg descrito na recomendação. O texto escreve 500 mg “total”; confirmar a aplicação do limite com o protocolo especializado, sem convertê-lo em teto automático; admite até 1.000 mg/dia sob orientação especializada em situações selecionadas, como insuficiência renal grave ou acometimento multissistêmico. Não interpretar o teto histórico de 1 g como padrão pediátrico. Se houver divergência entre protocolos, utilizar o plano da nefrologia/reumatologia conforme a classe histológica, gravidade e resposta. Não combinar regras por peso e por superfície nem usar o antigo esquema por m² como alternativa automática. [S7]
+
+REJEIÇÃO AGUDA DE TRANSPLANTE
+No transplante renal, KDIGO recomenda biópsia antes do tratamento da rejeição aguda quando isso não provocar atraso substancial e corticosteroide como tratamento inicial da rejeição celular aguda. A rejeição mediada por anticorpos é outra decisão terapêutica. Não aplicar uma faixa única de pulsoterapia a todo órgão ou tipo de rejeição; conferir protocolo da equipe transplantadora. Não misturar rejeição, indução e doença enxerto-contra-hospedeiro. [S8]
+
+EXACERBAÇÃO ASMÁTICA E TERAPIA INTENSIVA
+GINA 2026 diferencia as faixas pediátricas e usa equivalentes de prednisolona para o corticoide sistêmico; não ler esses valores como dose direta, em mg iguais, de metilprednisolona. A via oral é preferida quando viável; a decisão pela via IV depende de gravidade e possibilidade de administração oral. O CHOP descreve tratamento IV para crianças admitidas em UTIP com asma aguda, dentro de um protocolo hospitalar próprio. Antes de aplicar qualquer esquema de UTIP, confirmar agente, quantidade e hora do corticoide já recebido; não repetir carga nem iniciar manutenção automaticamente. Não usar o protocolo intensivo para alta ou para manejo domiciliar. [S9–S10]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Ao planejar pulsos, individualizar o tempo de infusão pela bula da apresentação e pelo protocolo da indicação; não presumir regra universal. Monitorizar pressão, frequência cardíaca, glicemia, eletrólitos, infecção e tolerabilidade. Cursos prolongados exigem plano individualizado de redução e avaliação de supressão adrenal; não extrapolar aos cursos curtos. Sem cálculo automático, diluição, vazão ou prescrição gerada nesta ficha. [S1–S2, S7]
+
+FONTES DO ESQUEMA • CONFERÊNCIA EM 05/12/2026
+[S1] Blau — bula profissional, composição, vias, advertências e preparo. https://www.blau.com/media/leaflet/fcf4f18d-56ba-4d5f-b90d-69ee88818230-b4745626-de81-48a9-9367-8208793458b2/Succin_Yby2j2b.pdf
+[S2] Blau — bula do paciente, apresentação e diluente específico. https://www.blau.com/media/leaflet/fcf4f18d-56ba-4d5f-b90d-69ee88818230-b4745626-de81-48a9-9367-8208793458b2/Bula_P_uH0FBjM.pdf
+[S3] Anvisa — dados abertos de medicamentos, extrato 04/12/2026. https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S4] Anvisa — Lista A de medicamentos de referência, Unimedrol. https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf/@@download/file#page=40
+[S5] Anvisa — exclusões da lista de referência. https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-excluidos-05022025.pdf#page=26
+[S6] Pfizer — bulas do paciente e profissional de Depo-Medrol, acetato. https://www.pfizer.com.br/bulas/depo-medrol
+[S7] British Society for Rheumatology 2026 — LES, recomendação 68. https://academic.oup.com/rheumatology/article/65/6/keag223/8713811
+[S8] KDIGO — receptor de transplante renal, recomendações 6.1 a 6.4. https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2009-Transplant-Recipient-Guideline.pdf#page=34
+[S9] GINA 2026 — exacerbações, capítulos 9 e 12. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
+[S10] CHOP — via clínica institucional para asma aguda em UTIP. https://www.chop.edu/clinical-pathway/asthma-picu-clinical-pathway
 307
 ```
 
