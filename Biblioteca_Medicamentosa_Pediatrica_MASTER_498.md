@@ -12073,59 +12073,29 @@ FICHA 275 / 498 • REFERÊNCIAS CLICÁVEIS • 04/12/2026
 ```text
 276. Lidocaína
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Anestesia local
-infiltrativa/regional
-Crianças; dose total
-somada de todos os
-sítios
-Infiltrar a menor dose eficaz. Sem vasoconstritor: teto 4,5 mg/kg,
-máximo 300 mg por procedimento. Com adrenalina: teto 7 mg/kg,
-máximo 500 mg por procedimento. Não repetir antes de 2 h;
-bloqueios específicos exigem concentração/volume próprios. [S1]
-Os limites são tetos, não doses-alvo; reduzir em lactentes,
-hepatopatia, baixo débito e áreas muito vascularizadas.
-Anestesia tópica de
-mucosas
-Crianças com reflexos
-protetores
-preservados
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Aplicar localmente a menor quantidade necessária, sem exceder
-dose sistêmica cumulativa 4,5 mg/kg (máximo 300 mg). Geleia
-2%=20 mg/g; spray 10%=100 mg/mL, mas mg por jato dependem
-do dispositivo. Uma aplicação por procedimento, reavaliando
-absorção. [S1]
-Não usar lidocaína viscosa para dentição; mucosa inflamada
-aumenta absorção. Não comer até recuperar deglutição.
-Arritmia ventricular
-maligna/PCR por FV
-ou TV sem pulso
-Pediatria;
-monitorização
-contínua
-Lidocaína SEM adrenalina: 1 mg/kg EV/IO na PCR. Para arritmia
-ventricular monitorada, IWK permite repetir 1 mg/kg a cada 10-15
-min por até 2 doses adicionais, respeitando teto cumulativo 100
-mg ou 5 mg/kg, o menor. Se indicada manutenção: EV 20-50
-mcg/kg/min, titulado ao ECG; reavaliar continuamente. [S1]
-Usar apresentação adequada à via EV antiarrítmica, sem
-conservantes inadequados. Não administrar formulação com
-vasoconstritor por via EV/IO.
-MONITORIZAÇÃO E PRECAUÇÕES Toxicidade: convulsão, depressão cardíaca e arritmia; somar
-anestésicos locais. A expressão farmacêutica correta é com ou sem vasoconstritor. Uso
-antiarrítmico EV/IO exige formulação sem vasoconstritor e adequada à via. Não usar apresentação
-de depósito, spray, geleia, pomada ou emplastro EV/IO. Limites de anestesia local e de antiarritmia
-pertencem a contextos distintos.
-INDICAÇÕES DO PDF-BASE CORRIGIDO (p. 37)
-Anestesia local infiltrativa e regional; anestesia tópica de mucosas; tratamento de arritmias
-ventriculares malignas.
-FONTES DO ESQUEMA • REVISÃO FOCAL EM 14/09/2026
-[S1] IWK - lidocaine (dir.iwk.nshealth.ca)
-[R1] Cristália - lidocaína antiarrítmica, bula profissional (cristalia.com.br)
-FICHA 276 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 14/09/2026
+Anestesia por infiltração/bloqueio — não há um teto pediátrico universal. O Xylestesin sem vasoconstritor 1% e 2% contém 10 e 20 mg/mL de cloridrato, respectivamente. Sua bula diferencia teto adulto (4,5 mg/kg, até 300 mg) da avaliação individual pediátrica; o exemplo de 5 anos/25 kg corresponde a 75–100 mg, não a um valor generalizável. IWK fornece os limites institucionais de 4,5 mg/kg sem epinefrina (até 300 mg) e 7 mg/kg com epinefrina (até 500 mg); não substituem a bula, a técnica, a avaliação de lactentes ou o protocolo do serviço. Contabilizar todos os sítios e fontes de anestésico; não programar repetição automática. [S1, S2, S3]
+Com epinefrina — o frasco Xylestesin consultado contém 10 ou 20 mg/mL de cloridrato de lidocaína e 5 mcg/mL de epinefrina (1:200.000). Não confundir com produto contendo norepinefrina; não administrar essas apresentações com vasoconstritor por via EV/IO em PCR. A escolha do bloqueio, concentração, volume e limite depende da apresentação e indicação. [S3]
+Geleia Xylestesin 2% — apresentação uretral (não orofaríngea), 20 mg de cloridrato por g, não por mL; o rótulo distingue monoidratado e base. A identificação diz acima de 5 anos, mas a seção de posologia descreve a faixa de 5 a 12 anos. Não definir automaticamente elegibilidade aos 5 anos exatos; confirmar a bula e o contexto com a equipe. Não generalizar o limite a outras mucosas, nem usar para dentição. [S4, S5]
+Spray Xylestesin 10% — para as indicações tópicas da bula: 100 mg/mL de lidocaína base, 10 mg por acionamento no dispositivo documentado, sem extrapolar para outros sprays. Bula não recomenda em menores de 5 anos OU com menos de 20 kg. Não aplicar na laringe conforme contraindicação; considerar risco de aspiração, evitar alimentação por pelo menos 60 min após uso orofaríngeo e até recuperação da deglutição. Não importar o teto adulto de 20 acionamentos para pediatria. [S6, S7]
+PCR pediátrica por FV/TV sem pulso refratária a choques — PALS AHA/AAP 2025: lidocaína 1 mg/kg EV/IO é alternativa à amiodarona no ramo apropriado. Não usar em assistolia/AESP nem atrasar RCP/desfibrilação. A referência IWK de carga repetida e infusão EV de 20–50 mcg/kg/min pertence à seção de antiarritmia monitorizada; não é regra automática para repetir na PCR nem para recém-nascidos na sala de parto. [S2, S8]
+MONITORIZAÇÃO E PRECAUÇÕES
+Produto antiarrítmico brasileiro documentado: Xylestesin Isobárico Cristália, registro 1.0298.0365, ampola de 5 mL de cloridrato 20 mg/mL, sem conservantes, vias EV/IM e uso adulto na bula. A referência pediátrica AHA/AAP não muda essa rotulagem nem comprova a via IO na bula. Não substituir por frasco de anestesia regional com metilparabeno, solução espinhal pesada, tubete odontológico, gel ou spray. Conferir base, sal, concentração e via na apresentação real. Não calcular vazão a partir de concentração de estoque. [S1, S8, S9, S10]
+Suspeitar de toxicidade sistêmica por anestésico local (LAST) se sinais neurológicos, convulsão, hipotensão, arritmia ou colapso após exposição. Interromper o anestésico, acionar ajuda e seguir protocolo específico de LAST com monitorização, suporte ventilatório/circulatório e emulsão lipídica conforme protocolo da equipe; não tratar LAST com mais lidocaína. Ajustar a avaliação em recém-nascidos, baixo débito ou disfunção hepática; não transpor limites. Nenhuma calculadora, diluição, taxa ou prescrição automática liberada. [S1, S11]
+INDICAÇÕES DO PDF-BASE (registro documental, p. 37)
+Anestesia local infiltrativa e regional; anestesia tópica de mucosas; tratamento de arritmias ventriculares malignas.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026 UTC
+[S1] Cristália — Xylestesin 1% e 2% sem vasoconstritor, bula profissional | https://www.cristalia.com.br/produto/281/bula-profissional
+[S2] IWK, Canadá — Lidocaína, referência hospitalar pediátrica | https://www.dir.iwk.nshealth.ca/Home/DDGDetails/deb378f4-f4ae-e911-80f4-005056b200d2?PatientPopulation=Ped
+[S3] Cristália — Xylestesin com epinefrina, bula profissional | https://www.cristalia.com.br/produto/181/bula-profissional
+[S4] Cristália — Xylestesin geleia, bula profissional | https://www.cristalia.com.br/produto/182/bula-profissional
+[S5] Cristália — Xylestesin geleia, bula do paciente | https://www.cristalia.com.br/produto/182/bula-paciente
+[S6] Cristália — Xylestesin spray 10%, bula profissional | https://www.cristalia.com.br/produto/293/bula-profissional
+[S7] Cristália — Xylestesin spray 10%, bula do paciente | https://www.cristalia.com.br/produto/293/bula-paciente
+[S8] AHA/AAP 2025 — Pediatric Advanced Life Support, algoritmo de PCR | https://doi.org/10.1542/peds.2025-074351
+[S9] Cristália — Xylestesin isobárico antiarrítmico, bula profissional | https://www.cristalia.com.br/produto/183/bula-profissional
+[S10] Cristália — Xylestesin isobárico, bula do paciente | https://www.cristalia.com.br/produto/183/bula-paciente
+[S11] ASRA 2020 — checklist de toxicidade sistêmica por anestésicos locais | https://asra.com/the-asra-family/special-interest-groups/cancer-pain-and-supportive-care-sig/cancer-pain-sig-article/guidelines/2020/11/01/checklist-for-treatment-of-local-anesthetic-systemic-toxicity
+FICHA 276 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 288
 ```
 
