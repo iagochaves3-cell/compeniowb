@@ -12586,33 +12586,27 @@ FICHA 292 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 ```text
 293. Metilergometrina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hemorragia
-pós-parto/atonia
-uterina - prevenção
-e tratamento
-Uso obstétrico; não
-existe dose pediátrica
-por peso
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Para paciente obstétrica elegível, dose de bula: 0,2 mg IM;
-alternativa emergencial 0,1-0,2 mg EV LENTO, durante ≥60 s. Na
-atonia/hemorragia pode repetir a cada 2-4 h, máximo 5 doses/24 h.
-Na prevenção administrar somente após nascimento conforme
-manejo obstétrico. [S1]
-Em adolescente puérpera a decisão é obstétrica; NÃO administrar ao
-recém-nascido. Esquema adulto documentado, sem extrapolação
-para criança.
-MONITORIZAÇÃO E PRECAUÇÕES Contraindicado em gestação antes do parto, hipertensão,
-pré-eclâmpsia/eclâmpsia e sepse. Risco de hipertensão grave/vasoespasmo, sobretudo EV rápido;
-monitorar PA. Preferir IM.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 39)
-Prevenção e tratamento de hemorragia uterina pós-parto e atonia uterina (uso obstétrico adulto).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Novartis - Methergin, bula profissional (uploads.consultaremedios.com.br)
-FICHA 293 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+
+SEM INDICAÇÃO PARA ADMINISTRAÇÃO PEDIÁTRICA OU NEONATAL. A bula brasileira consultada de Ergometrin identifica uso adulto. Em adolescente puérpera, a decisão é da equipe obstétrica, não uma dose pediátrica por peso. Nunca administrar ao recém-nascido: exposição acidental pode causar depressão respiratória, convulsões, cianose e oligúria. Suspeita de administração neonatal requer avaliação emergencial imediata. [S1–S2]
+
+APRESENTAÇÃO E SITUAÇÃO DOCUMENTAL
+Ergometrin, União Química, registro 1.0497.0126: as bulas consultadas documentam 0,2 mg de maleato de metilergometrina por mL, ampola de 1 mL. O cadastro aberto da Anvisa de 04/12/2026 contém linha ativa e linhas inativas desse número; isso não comprova a situação de cada embalagem nem disponibilidade. As linhas localizadas de Methergin, Novartis, 1.0068.0076, constam como inativas nesse extrato. A bula histórica não demonstra apresentação vigente. Não intercambiar ergometrina e metilergometrina nem atribuir ao princípio ativo base a massa declarada do sal. [S1–S4]
+
+CONTEXTO OBSTÉTRICO — PREVENÇÃO E TRATAMENTO SÃO DISTINTOS
+A bula descreve uso no terceiro estágio do parto e tratamento de atonia/hemorragia uterina. A OMS/FIGO/ICM 2025 não recomenda ergometrina/metilergometrina para prevenção de hemorragia pós-parto (recomendação 9.1); isso atualiza a posição de 2018 e não equivale a proibição de uso no tratamento. Para hemorragia pós-parto já estabelecida, a ocitocina IV é primeira linha na diretriz; outra opção uterotônica é considerada se indisponível ou se não houver resposta, conforme contraindicações e protocolo obstétrico (recomendações 24–25). A via SC que consta da bula não é opção prevista na seção de tratamento agudo de atonia/hemorragia uterina; não importar esquemas de subinvolução/loquiometria para HPP aguda. A bula prefere IM para atonia/hemorragia e reserva administração IV a uso lento e com controle da pressão arterial. Sem cálculo automático ou esquema pediátrico. [S1, S5–S8]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Distinguir contraindicação de bula (hipertensão grave, pré-eclâmpsia/eclâmpsia, vasculopatia oclusiva, sepse, hipersensibilidade a derivados do ergot e gestação fora do contexto obstétrico descrito) de cautela em hipertensão leve/moderada e disfunção hepática/renal. Verificar risco de vasoespasmo/isquemia e interação com inibidores fortes do CYP3A4 e outros vasoconstritores. A bula consultada orienta evitar amamentar durante o tratamento e por pelo menos 12 horas após a última dose; individualizar com equipe obstétrica/neonatal. Esta ficha não é protocolo operacional de HPP. [S1–S2]
+
+FONTES DO ESQUEMA • CONFERÊNCIA EM 05/12/2026
+[S1] União Química — bula profissional Ergometrin, cópia da bula aprovada em 25/02/2022, §§4–6 e 8–10. https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Ergometrin-Profissional-Consulta-Remedios.pdf
+[S2] União Química — bula do paciente Ergometrin, cópia consultada. https://uploads.consultaremedios.com.br/drug_leaflet/Bula-Ergometrin-Paciente-Consulta-Remedios.pdf
+[S3] Anvisa — dados abertos de medicamentos, extrato de 04/12/2026. https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S4] Novartis — bula histórica Methergin injetável, não comprova vigência. https://portal.novartis.com.br/medicamentos/wp-content/uploads/2021/10/00_OLD_Bula-METHERGIN-Solucao-Injetavel-Paciente.pdf
+[S5] OMS/FIGO/ICM 2025 — diretriz consolidada de hemorragia pós-parto. https://www.who.int/publications/i/item/9789240115637
+[S6] OMS 2025 — prevenção, recomendação 9.1. https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab11/
+[S7] OMS 2025 — tratamento, recomendações 24–25. https://www.ncbi.nlm.nih.gov/books/NBK619233/?report=printable
+[S8] OMS 2026 — guia de implementação da diretriz consolidada. https://www.who.int/publications/i/item/9789240116115/
 305
 ```
 
