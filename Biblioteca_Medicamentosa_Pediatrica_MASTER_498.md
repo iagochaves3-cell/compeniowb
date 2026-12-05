@@ -12694,44 +12694,28 @@ FONTES DO ESQUEMA • CONFERÊNCIA EM 05/12/2026
 
 ```text
 296. Metoclopramida
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Náuseas/vômitos
-tardios da
-quimioterapia -
-segunda linha
-1-18 anos
-0,1-0,15 mg/kg/dose VO/EV até 3 vezes/dia, intervalo mínimo 6 h,
-máximo 0,5 mg/kg/DIA e 10 mg/dose. Usar até 5 dias; EV ≥3 min.
-[S1]
-Náuseas/vômitos
-pós-operatórios -
-segunda linha
-1-18 anos
-0,1-0,15 mg/kg/dose EV até 3 vezes/dia, intervalo ≥6 h; teto 0,5
-mg/kg/dia e 10 mg/dose. Duração máxima 48 h; administrar ≥3 min.
-[S1]
-Distúrbios de
-motilidade
-gastrointestinal;
-outras
-náuseas/vômitos
-População pediátrica
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não recomendar uso crônico como procinético; restrição regulatória
-pediátrica limita indicações e duração. Contraindicado <1 ano.
-Outras causas exigem alternativa/avaliação específica. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Risco de distonia aguda, acatisia e discinesia tardia. Não repetir
-após vômito antes de 6 h. Reduzir na disfunção renal/hepática; evitar em obstrução, perfuração,
-hemorragia GI e epilepsia.
+ESQUEMAS POR INDICAÇÃO • REFERÊNCIA DOCUMENTAL, SEM PRESCRIÇÃO AUTOMÁTICA
+BRASIL — METROFARMA INJETÁVEL
+Farmace, registro 1.1085.0021, com duas linhas ativas no cadastro Anvisa consultado em 04/12/2026. As duas bulas públicas da Farmace identificam uso adulto, vias IV e IM, 5 mg/mL de cloridrato de metoclopramida em ampola de 2 mL (10 mg de cloridrato por ampola), com metabissulfito de sódio. A bula contraindica abaixo de 1 ano. O texto de advertência não converte a ausência de contraindicação etária após 1 ano em autorização pediátrica. Não transferir via, massa do sal, limites ou fator de gotas entre produtos. Cadastro ativo não demonstra estoque. [S1–S3]
+PROFILAXIA DE NÁUSEAS E VÔMITOS TARDIOS DA QUIMIOTERAPIA
+Referência regulatória europeia: segunda linha de prevenção da fase tardia, 1–18 anos, via oral ou IV conforme a formulação, até 5 dias. Não é profilaxia rotineira nem aprovação brasileira. A SBP (2026) não recomenda metoclopramida para a profilaxia em oncopediatria pelo risco extrapiramidal e eficácia inferior. A recomendação condicional do POGO para sintomas de escape em quimioterapia de alto potencial emetogênico, após profilaxia correspondente e quando olanzapina não pode ser usada, é outro contexto, não equivalente à profilaxia inicial. [S4–S6]
+TRATAMENTO DE NÁUSEAS E VÔMITOS PÓS-OPERATÓRIOS JÁ ESTABELECIDOS
+Referência regulatória europeia: segunda linha de tratamento, 1–18 anos, IV, até 48 horas. Não é profilaxia pós-operatória pediátrica e não autoriza via oral ou extrapolação da via IM adulta. Administração IV lenta, por pelo menos 3 minutos, no contexto da referência, não uma taxa de bomba pediátrica. [S4]
+DOSE HISTÓRICA — DOCUMENTAÇÃO DO ANEXO EUROPEU
+Para esses contextos específicos, o anexo europeu apresenta 0,1–0,15 mg/kg por administração até 3 vezes por dia, com intervalo mínimo de 6 horas e limite de 0,5 mg/kg em 24 h. A linha de 10 mg na tabela refere-se a 15–18 anos com mais de 60 kg, não a dose ou teto aplicável indistintamente a qualquer criança. Não repetir logo após vomitar nem converter em volume de um produto brasileiro sem validação. [S4]
+MONITORIZAÇÃO E PRECAUÇÕES
+Risco de distonia aguda, acatisia e outras reações extrapiramidais inclusive após dose única, especialmente em crianças e adultos jovens. Verificar contraindicações e interações do produto, incluindo hemorragia, obstrução ou perfuração gastrintestinal e histórico de discinesia tardia. Avaliar função renal e hepática sem transportar ajustes adultos para pediatria. Não usar como procinético crônico por padrão. Na diarreia aguda pediátrica, a reidratação oral é a base do cuidado; a SBP não sustenta o uso rotineiro de metoclopramida nesse contexto. Sem cálculo automático, seleção de apresentação ou emissão de dose individual. [S1, S2, S4, S5]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 39)
-Distúrbios da motilidade gastrointestinal e náuseas/vômitos (contraindicada abaixo de 1 ano e restrita em
-crianças de 1 a 18 anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - metoclopramida (aeped.es)
-FICHA 296 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Distúrbios da motilidade gastrointestinal e náuseas/vômitos (contraindicada abaixo de 1 ano e restrita em crianças de 1 a 18 anos). Registro histórico separado das recomendações e da licença por produto.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] Farmace — Metrofarma, bula profissional, identificação e itens 4, 5 e 8: https://farmace.com.br/wp-content/uploads/2024/03/metrofarma_profissional.pdf
+[S2] Farmace — Metrofarma, bula do paciente, identificação e itens 3–4: https://farmace.com.br/wp-content/uploads/2024/03/metrofarma_paciente.pdf
+[S3] Anvisa — cadastro aberto de medicamentos, registro do produto: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S4] EMA — Anexo III, §§ 4.1–4.4, contexto pediátrico e tabela: https://www.ema.europa.eu/en/documents/referral/metoclopramide-article-31-referral-annex-iii_en.pdf
+[S5] SBP — Náuseas e vômitos em Pediatria, DC 81/2026, pp. 8–9: https://www.sbp.com.br/wp-content/uploads/2026/12/25477e-DC-Nauseas-e-vomitos-em-Pediatria-atualizacao-2026.pdf
+[S6] POGO — diretriz de escape e refratariedade (2023), recomendação 1.4: https://onlinelibrary.wiley.com/doi/full/10.1002/pbc.30395
+[S7] AEP/Pediamécum — referência pediátrica espanhola, não bula brasileira: https://www.aeped.es/comite-medicamentos/pediamecum/metoclopramida
+FICHA 296 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 308
 ```
 
