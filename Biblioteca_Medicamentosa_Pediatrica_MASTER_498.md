@@ -12332,44 +12332,27 @@ FICHA 283 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 
 ```text
 284. Macrogol 3350 / 4000 (PEG)
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Constipação
-funcional -
-manutenção
-Crianças; maior base
-de dados ≥6 meses
-PEG 3350/4000 VO 0,4 g/kg/DIA inicialmente; titular dentro de
-0,2-0,8 g/kg/dia em 1-2 tomadas. Manter pelo menos 2 meses e até
-≥1 mês sem sintomas antes de retirada gradual; atravessar
-treinamento esfincteriano se necessário. [S1]
-Dose expressa em gramas de PEG, não peso total do sachê com
-eletrólitos.
-Desimpactação fecal
-Crianças
-PEG VO 1-1,5 g/kg/DIA por 3-6 dias, máximo 6 dias consecutivos;
-depois iniciar manutenção. Dividir volume para tolerância; descartar
-obstrução. [S1]
-Preparo para
-colonoscopia
-Crianças; solução
-própria com eletrólitos
-Solução de PEG 4000+sais reconstituída exatamente como rotulada:
-25-40 mL/kg/HORA VO/sonda até efluente claro, geralmente 4-10 h;
-ajustar tolerância e horário de anestesia. [S2]
-Não aplicar mL/kg/h a PEG concentrado sem eletrólitos; risco de
-aspiração e distúrbio hidroeletrolítico.
-MONITORIZAÇÃO E PRECAUÇÕES Contraindicado em obstrução, perfuração ou íleo. Conferir
-formulação/reconstituição; supervisão no preparo, especialmente se sonda, cardiopatia ou doença
-renal.
+ESQUEMAS POR INDICAÇÃO • CONSULTA DOCUMENTAL
+CONSTIPAÇÃO FUNCIONAL PEDIÁTRICA • DIRETRIZ ESPGHAN/NASPGHAN 2026
+A Tabela 3 distingue manutenção com 0,4–0,8 g/kg/dia e desimpactação fecal com 1–1,5 g/kg/dia, esta última por no máximo 6 dias. A massa é de PEG ativo, não do sachê inteiro. A faixa anterior de manutenção de 0,2–0,8 g/kg/dia não é a faixa da tabela de 2026. Os 32 ensaios de PEG incluídos na síntese envolveram pacientes de 6 meses a 18 anos; a discussão abaixo de 6 meses não autoriza inferir dose ou usar o produto brasileiro fora de sua bula. Abordar a impactação quando presente antes de tratar como manutenção. Duração, resposta e retirada são decisões clínicas; a orientação de pelo menos 2 meses, seguida de retirada após pelo menos 1 mês sem sintomas, é opinião de especialistas publicada na diretriz de 2014. [S1–S2]
+BRASIL • MUVINLAX LIBBS, PEG 3350 COM ELETRÓLITOS
+Registro 1.0033.0131. Cada envelope de 14 g contém 13,125 g de macrogol 3350, além de bicarbonato de sódio, cloreto de sódio e cloreto de potássio. A bula MLAX_V.10-25 descreve dissolução do envelope de 14 g em cerca de 125 mL de água, para uso imediato: esse é volume de água adicionado, não medida confirmada do volume final. Constipação funcional: a indicação menciona a partir de 7 anos, mas a identificação e posologia dizem acima de 7 anos; a contraindicação é para menores de 7. Não automatizar a decisão em exatamente 7 anos nem extrapolar a menores. O preparo intestinal da bula é destinado a adultos. Não inferir equivalência com apresentações históricas, PEG 4000 sem sais ou outros laxantes. [S3–S6]
+PREPARO PARA COLONOSCOPIA • PROTOCOLO DE ENDOSCOPIA
+Não converter a dose em g/kg/dia da constipação em vazão em mL/kg/h de solução para lavagem. As referências de endoscopia descrevem protocolos distintos e dependentes de faixa etária, produto, eletrólitos, volume, via e tolerância; não aplicar uma faixa genérica de 25–40 mL/kg/h ao Muvinlax, ao PEG sem eletrólitos, à formulação concentrada ou à sonda por analogia. A equipe de endoscopia deve definir preparo, hidratação, jejum e supervisão. [S3, S7–S8]
+MONITORIZAÇÃO E PRECAUÇÕES
+Excluir suspeita de obstrução, íleo ou perfuração antes do uso; avaliar dor abdominal de causa desconhecida, sinais de alarme e contraindicações da apresentação. Preparo de grande volume exige atenção a vômitos, risco de aspiração, hidratação e alterações hidroeletrolíticas, sobretudo na doença renal, cardiopatia ou uso de sonda. Não presumir volume final, concentração após preparo ou intercambialidade. [S1, S3–S4, S7–S8]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 38)
-Tratamento da constipação intestinal funcional crônica, desimpactação fecal e preparo intestinal para
-colonoscopia.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] ESPGHAN/NASPGHAN - constipação funcional (naspghan.org)
-[S2] AEP/Pediamécum - macrogol-4000-sodio-sulfato (aeped.es)
-FICHA 284 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Constipação funcional, desimpactação e preparo de colonoscopia foram mantidos em blocos separados. Os esquemas históricos permanecem rastreáveis. Sem cálculo automático ou geração de prescrição nesta ficha.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] ESPGHAN/NASPGHAN 2026 — diretriz de constipação funcional, Tabela 3 | https://onlinelibrary.wiley.com/doi/full/10.1002/jpn3.70447
+[S2] ESPGHAN/NASPGHAN 2014 — documento histórico, duração e retirada | https://doi.org/10.1097/MPG.0000000000000266
+[S3] Libbs — Muvinlax, bula do profissional MLAX_V.10-25 | https://www.libbs.com.br/wp-content/uploads/2015/12/Muvinlax_Bula_Profissional.pdf
+[S4] Libbs — Muvinlax, bula do paciente MLAX_V.10-25 | https://www.libbs.com.br/wp-content/uploads/2015/12/Muvinlax_Bula_Paciente.pdf
+[S5] Anvisa — cadastro aberto, registro 1.0033.0131 | https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S6] Libbs — apresentação 14 g e composição por envelope | https://www.libbs.com.br/nossos-produtos/laxante-muvinlax-po-para-preparacao/
+[S7] NASPGHAN — comitê de endoscopia, preparo pediátrico e formulações | https://doi.org/10.1097/MPG.0000000000000447
+[S8] ASGE — endoscopia pediátrica, preparo e situações especiais | https://www.asge.org/home/resources/publications/guidelines/2014_modifications-in-endoscopic-practice-for-pediatric-patients
+FICHA 284 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 296
 ```
 
