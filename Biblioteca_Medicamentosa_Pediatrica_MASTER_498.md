@@ -12548,61 +12548,26 @@ FICHA 290 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 ```text
 291. Metadona
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Dor crônica intensa
-refratária - faixa
-especializada
-Crianças; equipe de
-dor/paliativos
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-VO: ≤6 meses 0,025-0,05 mg/kg/dose 4/4-8/8 h; >6 meses e <50 kg
-0,1-0,2 mg/kg/dose 4/4-8/8 h, máximo 5 mg/dose inicial. São faixas
-de monografia especializada: iniciar no limite inferior, usualmente
-intervalo 8 h, e titular lentamente pela sedação/dor. Uso contínuo
-com reavaliação diária no início. [S1]
-A faixa ampla da AEP não deve ser usada como início automático em
-paciente sem tolerância. Rotação depende do opioide/dose prévios;
-conversão não é linear.
-Prevenção/tratamen
-to da abstinência
-iatrogênica e
-desmame em UTI
-Crianças expostas a
-opioide por período
-prolongado
-0,05-0,1 mg/kg/dose VO 6/6-8/8 h, máximo 5 mg/dose; alta
-exposição/tolerância pode exigir 0,15-0,2 mg/kg/dose 6/6 h, máximo
-5 mg. Sobrepor à infusão opioide nas primeiras 24 h e reduzi-la com
-avaliação WAT-1; após estabilização reduzir metadona
-gradualmente, não interromper de forma brusca. [S2]
-Fonte UW descreve protocolos por duração da exposição;
-reavaliação clínica determina velocidade, sem duração fixa segura
-para todos.
-Dor refratária -
-paciente sem
-tolerância opioide
-≥1 ano; off-label,
-equipe experiente
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-1-<12 anos: 0,05-0,1 mg/kg/dose VO 8/8-12/12 h, máximo INICIAL
-2,5 mg/dose. ≥12 anos: 2,5 mg/dose VO 8/8-12/12 h. Titular
-lentamente; reavaliar diariamente no início. [S3]
-Dose inicial apenas; acúmulo tardio exige vigilância. Não extrapolar
-para <1 ano.
-MONITORIZAÇÃO E PRECAUÇÕES ECG/QTc, K+/Mg 2+, sedação e FR; meia-vida longa e variável
-causa acúmulo tardio. Interações CYP e serotoninérgicas. Doses altas de paciente tolerante podem
-matar paciente sem tolerância.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 38)
-Dor crônica e intensa refratária; desmame e prevenção de abstinência de opioides em UTI pediátrica
-(off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - metadona (aeped.es)
-[S2] UW Health - analgesia e desmame iatrogênico pediátrico (nicu.pediatrics.wisc.edu)
-[S3] APPM 2024 - metadona (appm.org.uk)
-FICHA 291 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+APRESENTAÇÕES BRASILEIRAS — MYTEDOM (Cristália), cloridrato de metadona, registro 1.0298.0138.
+• Comprimidos orais de 5 mg e 10 mg: uso adulto nas bulas do paciente e do profissional consultadas. A concentração em mg/mL não se aplica a comprimidos. Não presumir fracionamento nem converter comprimidos a uma solução oral.
+• Solução injetável de 10 mg/mL, ampola de 1 mL: 10 mg de cloridrato por ampola. Uso intramuscular e subcutâneo (IM/SC), adulto e pediátrico, conforme as duas bulas desta apresentação. A seção de posologia não fornece um esquema pediátrico numérico de rotina: individualiza por decisão médica. Não interpretar referências a via intravenosa em outras seções como via autorizada; a ampola não é solução oral.
+• A aprovação de uma forma não se estende a outra. Cadastro do produto e lista de referência da Anvisa não confirmam disponibilidade local nem substituem a verificação da apresentação no momento do uso.
+DOR INTENSA REFRATÁRIA E CUIDADOS PALIATIVOS
+A eventual utilização oral pediátrica é off-label frente às bulas brasileiras acima. O formulário APPM é referência especializada estrangeira, não bula brasileira. Início de tratamento sem tolerância e rotação de opioide são contextos distintos. A conversão não é linear: não utilizar uma razão fixa ou o peso isolado.
+ABSTINÊNCIA IATROGÊNICA E DESMAME EM UTIP
+A diretriz SCCM PANDEM sugere protocolo de desmame e reposição de opioide para síndrome de abstinência iatrogênica relacionada a opioides; não estabelece esquema universal de metadona. WAT-1 ou SOS são instrumentos de avaliação nesse contexto. A exposição prévia, uso concomitante, sinais de abstinência, sedação e monitorização precisam de revisão conforme protocolo local. Não extrapolar para abstinência neonatal de exposição pré-natal ou para dependência em adultos.
+MONITORIZAÇÃO E PRECAUÇÕES
+Risco de sedação e depressão respiratória tardia por acúmulo, prolongamento do QT e torsades de pointes. Avaliar respiração, sedação, ECG/QTc, eletrólitos e interações conforme o contexto; atenção a depressores do SNC e fármacos que prolongam QT. Sem cálculo automático: não oferecer dose pediátrica pelo peso, rotação, conversão oral–injetável, sobreposição fixa ou desmame automático. As faixas históricas não constituem prescrição ou padrão universal.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] Cristália • Mytedom oral, bula profissional https://www.cristalia.com.br/index.php/produto/126/bula-profissional
+[S2] Cristália • Mytedom oral, bula do paciente https://www.cristalia.com.br/produto/126/bula-paciente
+[S3] Cristália • Mytedom injetável, bula profissional, aprovada em 30/04/2026 https://www.cristalia.com.br/produto/127/bula-profissional
+[S4] Cristália • Mytedom injetável, bula do paciente https://www.cristalia.com.br/produto/127/bula-paciente
+[S5] Anvisa • Bulário Eletrônico, registro do produto https://consultas.anvisa.gov.br/#/bulario/q/?numeroRegistro=102980138
+[S6] Anvisa • Dados abertos de medicamentos https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S7] SCCM • PANDEM, 2022 https://www.sccm.org/clinical-resources/guidelines/guidelines/pandem-guidelines-for-infants-and-children
+[S8] APPM • Formulário paliativo pediátrico, 6ª edição https://www.appm.org.uk/_webedit/uploaded-files/All%20Files/Formulary/Formulary%202024/APPM%20formulary%206th%20edition%202024%20Final%202023-10-26.pdf
+FICHA 291 / 498 • REVISÃO DOCUMENTAL • 05/12/2026
 303
 ```
 
