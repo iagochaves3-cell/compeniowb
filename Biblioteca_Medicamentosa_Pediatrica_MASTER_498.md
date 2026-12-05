@@ -12205,23 +12205,30 @@ FICHA 280 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 
 ```text
 281. Loratadina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Rinite alérgica;
-urticária crônica
-≥2 anos
-2-12 anos ≤30 kg: 5 mg VO 24/24 h; >30 kg: 10 mg 24/24 h. >12
-anos: 10 mg 24/24 h. Manter enquanto sintomas/exposição
-persistirem; reavaliar necessidade em uso prolongado. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Hepatopatia grave: mesma dose em dias alternados. Não exige
-ajuste renal pela monografia. Evitar duplicar anti-histamínicos e confirmar que não se trata de
-associação com descongestionante.
+ESQUEMAS POR INDICAÇÃO • CONSULTA DOCUMENTAL
+RINITE ALÉRGICA E URTICÁRIA • LORATADINA SIMPLES, ORAL
+Alívio sintomático da rinite alérgica e da urticária. A duração depende do quadro e da resposta; reavaliar sintomas persistentes. Não usar como substituto do tratamento de anafilaxia e não confundir loratadina simples com uma associação com descongestionante. [S1–S5]
+XAROPE 1 MG/ML • ACHÉ E GEOLAB
+Aché, registro 1.0573.0625, e Geolab, registro 1.5423.0336: as bulas profissionais disponíveis no fabricante descrevem 1 mg/mL. Para a faixa textual de 2 a 12 anos, o ramo abaixo de 30 kg traz 5 mg (5 mL) em 24 h; o acima de 30 kg traz 10 mg (10 mL) em 24 h. Para acima de 12 anos, a bula do xarope descreve 10 mg (10 mL) em 24 h. São limites por 24 h do respectivo ramo, não regras de mg/kg. Não trocar mL por gotas. [S1–S3]
+FRONTEIRAS NÃO RESOLVIDAS POR ANALOGIA
+Exatamente 30 kg não está incluído nas expressões abaixo/acima de 30 kg dessas bulas brasileiras citadas. O resumo português da Bayer inclui 30 kg na faixa menor; isso não preenche a lacuna brasileira. Exatamente 2 anos também requer confirmação no produto: a identificação do xarope Aché diz acima de 2 anos e o §8 descreve a faixa de 2 a 12 anos. Não aplicar em menores de 2 anos a partir desta ficha. [S1–S3, S6]
+COMPRIMIDO 10 MG • CLARITIN BAYER
+Produto brasileiro 1.7056.0110: 10 mg por comprimido. A identificação da bula informa uso pediátrico acima de 12 anos, enquanto o texto posológico menciona acima de 12 anos ou peso acima de 30 kg. Não tratar a cláusula do peso como autorização automática para usar comprimido em criança que não preencha a idade da identificação, nem inferir fracionamento para obter 5 mg. [S4–S5]
+MONITORIZAÇÃO E PRECAUÇÕES
+Hepatopatia grave: a bula profissional do xarope descreve início em dias alternados, vinculando a quantidade à faixa de peso escrita; não extrapolar a exatamente 30 kg. Insuficiência renal: a bula do paciente Aché alerta para redução da dose inicial com intervalo em dias alternados nesse contexto; a rotulagem portuguesa descreve ausência de ajuste renal. Não transportar a regra portuguesa para o Brasil nem aplicar ajuste renal universal: verificar o produto, função renal e fonte vigente. Conferir hipersensibilidade aos componentes, interações, presença de outro anti-histamínico e efeitos como sonolência. [S1–S4, S6]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 37)
-Tratamento sintomático da rinite alérgica e urticária crônica em crianças e adultos.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - loratadina (aeped.es)
-FICHA 281 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Alívio sintomático da rinite alérgica e da urticária crônica. O antigo ramo ≤30 kg e a frase genérica de ausência de ajuste renal permanecem rastreáveis na versão anterior, mas não são apresentados como regra brasileira.
+Sem cálculo automático ou geração de prescrição nesta ficha.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] Aché — bula profissional do xarope 1 mg/mL, BU05, §§4–5 e 8 | https://www.ache.com.br/wp-content/uploads/loratadina-xarope_BU05_VPS_768-1.pdf
+[S2] Aché — produto e bula do paciente do xarope | https://www.ache.com.br/produto/genericos-isentos-de-prescricao/loratadina-xarope/
+[S3] Geolab — bula profissional xarope 1 mg/mL, V.06, versão histórica disponível no fabricante | https://geolab.com.br/wp-content/uploads/2021/05/2.-Medicamento_Bula_Profissional_Loratadina-1.pdf
+[S4] Bayer Brasil — Claritin comprimidos, identificação e bula do paciente | https://www.bulario.bayer.com.br/bulas/claritin
+[S5] Bayer Brasil — Claritin, página oficial com bula do profissional | https://www.bulario.bayer.com.br/cuidados-com-a-saude/claritin
+[S6] Bayer Portugal — resumo de Claritine 1 mg/mL, referência estrangeira não aplicável ao registro brasileiro | https://www.bayer.com/sites/default/files/2024-02/claritine-1mgml-xarope-rcm-bec9411-10.2022.pdf
+[S7] Anvisa — cadastro aberto para identificar os registros e respectivos titulares | https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S8] AEP — referência internacional sobre anti-histamínicos; não substitui a bula brasileira | https://static.aeped.es/03_farmacoterapia_alergia_0fb591e494.pdf#page=4
+FICHA 281 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 293
 ```
 
