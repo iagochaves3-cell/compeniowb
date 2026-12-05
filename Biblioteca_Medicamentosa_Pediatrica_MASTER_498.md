@@ -12426,30 +12426,25 @@ FICHA 286 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 ```text
 287. Mebeverina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Dor/espasmos na
-síndrome do
-intestino irritável
-Pediatria off-label;
-indicação/formulação
-original adulta
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Mebeverina convencional VO 20 min antes de refeições: 3 anos 25
-mg 8/8 h; 4-8 anos 50 mg 8/8 h; 9-10 anos 100 mg 8/8 h; 11-18 anos
-135 mg 8/8 h. Reavaliar após cerca de 1 mês, suspendendo se
-ineficaz. [S1]
-Esquema AEP é de liberação convencional: NÃO fracionar cápsula de
-liberação prolongada 200 mg nem tratá-la como equivalente.
-MONITORIZAÇÃO E PRECAUÇÕES Excluir causa orgânica/alarmes. Evitar em íleo paralítico e
-cautela em insuficiência renal/hepática; registro BR e disponibilidade de formulação pediátrica devem
-ser confirmados.
+APRESENTAÇÕES E VIA
+As bulas Abbott de Duspatalin (1.0553.0353) e Rubenti (1.0553.0374) descrevem 200 mg de cloridrato de mebeverina por cápsula dura de liberação prolongada, via oral, uso adulto. Confirmar o registro e a embalagem específica antes de usar. A segurança pediátrica não está estabelecida nas bulas consultadas; isso é uma limitação de indicação, não a mesma coisa que uma contraindicação por hipersensibilidade. [S1–S4]
+SÍNDROME DO INTESTINO IRRITÁVEL E DOR ABDOMINAL FUNCIONAL
+A diretriz ESPGHAN/NASPGHAN de 2025 para 4–18 anos sugere não utilizar mebeverina para síndrome do intestino irritável ou dor abdominal funcional não especificada (recomendação condicional; baixa certeza). Um ensaio de 2014 em 115 crianças e adolescentes de 6–18 anos não demonstrou benefício estatisticamente significativo. O ensaio de 2025 em adolescentes também não mostrou superioridade no alívio adequado em relação ao placebo. Os estudos não validam dose para pré-escolares nem equivalência com cápsulas brasileiras de liberação prolongada. [S5–S7]
+A formulação convencional de 135 mg documentada no Reino Unido não é a cápsula de 200 mg e, no produto britânico consultado, não é recomendada abaixo de 18 anos. O esquema pediátrico por faixas da ficha anterior fica apenas no histórico e não é uma opção de tratamento validada nesta revisão. [S5, S8]
+MONITORIZAÇÃO E PRECAUÇÕES
+Não partir, abrir ou mastigar as cápsulas brasileiras; não usar uma fração da dose como substituto de uma formulação convencional. Não utilizar em caso de hipersensibilidade ao princípio ativo ou aos excipientes. Reavaliar sintomas persistentes e sinais de alarme antes de rotular o quadro como funcional. Sem cálculo automático e sem prescrição pediátrica nesta ficha. [S1–S5]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 38)
-Tratamento de dor e espasmos abdominais associados à síndrome do intestino irritável (uso adulto).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - mebeverina (aeped.es)
-FICHA 287 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Dor e espasmos abdominais associados à síndrome do intestino irritável. Uso adulto da apresentação brasileira consultada.
+FONTES DO ESQUEMA • CONFERÊNCIA EM 05/12/2026
+[S1] Abbott — Duspatalin, bula profissional BU-32 | https://www.abbottbrasil.com.br/content/dam/corp/abbott/pt-br/documents/pdfs/nossas-bulas/D/BU-32-Duspatalin-profissional-FINAL.pdf
+[S2] Abbott — Duspatalin, bula do paciente | https://www.abbottbrasil.com.br/nossas-bulas/duspatalin-cloridrato-mebeverina.html
+[S3] Abbott — Rubenti, bula profissional BU-05 | https://www.abbottbrasil.com.br/content/dam/corp/abbott/pt-br/documents/pdfs/nossas-bulas/r/BU-05-Rubenti-profissional-FINAL.pdf
+[S4] Abbott — Rubenti, bula do paciente | https://www.abbottbrasil.com.br/nossas-bulas/rubenti-cloridrato-de-mebeverina.html
+[S5] ESPGHAN/NASPGHAN — diretriz pediátrica 2025 | https://doi.org/10.1002/jpn3.70070
+[S6] Pourmoghaddas et al. — ensaio pediátrico de 2014 | https://doi.org/10.1155/2014/191026
+[S7] Rexwinkel et al. — ensaio pediátrico de 2025 | https://pubmed.ncbi.nlm.nih.gov/40074185/
+[S8] Reino Unido — SmPC da apresentação de 135 mg | https://www.medicines.org.uk/emc/product/2315/smpc
+FICHA 287 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 299
 ```
 
