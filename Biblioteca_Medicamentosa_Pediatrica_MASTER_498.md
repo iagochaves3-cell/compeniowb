@@ -12579,35 +12579,31 @@ FICHA 291 / 498 • REVISÃO DOCUMENTAL • 05/12/2026
 ```text
 292. Metformina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Diabetes mellitus
-tipo 2
-≥10 anos; formulação
-convencional
-500-850 mg VO 1 vez/dia com alimento; após 10-15 dias ajustar por
-glicemia/tolerância. Aumentar progressivamente até máximo 2
-g/DIA, dividido em 2-3 tomadas. Tratamento contínuo associado a
-medidas de estilo de vida; avaliar HbA 1c. [S1]
-Síndrome dos
-ovários policísticos
-Adolescentes
-pós-menarca; off-label
-Iniciar 500-850 mg VO 24/24 h com alimento; titular lentamente
-para 850 mg 12/12 h conforme tolerância/metas metabólicas,
-máximo 2 g/dia. Duração individual; reavaliar ciclos e risco
-metabólico. [S1]
-Não usar como tratamento único de todo sintoma de SOP; XR tem
-restrições próprias.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar função renal e vitaminaB 12 no uso prolongado.
-Suspender em desidratação, hipóxia, sepse grave ou acidose; contraindicado TFG <30. Não iniciar se
-TFG 30-45 sem avaliação especializada.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 39)
-Tratamento do diabetes mellitus tipo 2 (a partir de 10 anos na forma convencional); síndrome dos ovários
-policísticos.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - metformina (aeped.es)
-FICHA 292 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+DIABETES MELLITUS TIPO 2 • LIBERAÇÃO IMEDIATA
+Glifage (Merck), registro 1.0089.0193, comprimidos revestidos orais de 500 mg, 850 mg e 1 g de cloridrato de metformina. As quantidades correspondentes de base são 390 mg, 663 mg e 780 mg por comprimido; o esquema da bula usa o cloridrato. Não partir nem mastigar o produto. [S1, S2]
+Para DM2 confirmado, Glifage convencional traz posologia pediátrica descrita como acima de 10 anos. A seção de precauções inclui o grupo de 10–12 anos, com amostra pequena, e explicita que abaixo de 10 anos não é indicado. Não automatizar a decisão para exatamente 10 anos a partir de redações diferentes. [S1, S2]
+Referência documental específica do produto: 500 mg uma vez ao dia na apresentação de 500 mg; para a de 850 mg, um comprimido no café da manhã. A apresentação de 1 g não é uma dose inicial genérica. Individualizar titulação com as refeições conforme tolerância e controle; o teto pediátrico documentado é 2.000 mg/dia, não a meta de titulação. Não aplicar regra por kg ou teto de adulto. [S1]
+ISPAD: a metformina é opção inicial no DM2 juvenil metabolicamente estável, com HbA1c <8,5% e sem cetose/acidose. HbA1c ≥8,5% sem cetose/acidose exige abordagem inicial com insulina basal além da metformina quando elegível. Cetoacidose ou estado hiperosmolar exige tratamento próprio com insulina, não metformina isolada. Não extrapolar ao diabetes tipo 1 pediátrico. [S5, S6]
+
+APRESENTAÇÃO DISTINTA • LIBERAÇÃO PROLONGADA
+Glifage XR (Merck), registro 1.0089.0340: comprimidos orais de liberação prolongada de 500, 750, 850 mg e 1 g de cloridrato. As bulas brasileiras consultadas trazem uso adulto e não indicam o produto para menores de 17 anos. O corte não habilita automaticamente o uso aos 17 anos. Não copiar esquema IR para XR ou trocar produtos apenas pela massa nominal. [S3, S4]
+
+SÍNDROME DOS OVÁRIOS POLICÍSTICOS • ADOLESCENTES
+A indicação de SOP consta na seção de uso adulto das bulas consultadas. Para adolescentes com SOP ou em risco, diretriz específica admite considerar metformina para aspectos metabólicos e regulação do ciclo, com evidência limitada. Não basta a pós-menarca para diagnosticar ou indicar, e a diretriz não estende a indicação brasileira do produto. Removido o esquema fixo de SOP do cartão pediátrico. [S1–S4, S7]
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Avaliar função renal antes e durante o uso. A bula contraindica insuficiência renal grave (TFGe <30 mL/min/1,73 m² ou depuração de creatinina <30 mL/min); não tratar essas duas métricas como a mesma unidade. Alteração renal moderada requer avaliação individual, sem copiar um ajuste adulto para pediatria. Desidratação significativa, insuficiência renal aguda, choque, hipóxia ou acidose exigem reavaliação pelo risco de acidose láctica. Contraste iodado e cirurgia exigem checagem do protocolo e da função renal antes de retomar. Acompanhar HbA1c, tolerância gastrointestinal e vitamina B12 no seguimento. [S1–S6]
+Sem cálculo automático ou receituário. Consulta profissional: confirmar produto, idade, diagnóstico e função renal antes de usar as informações.
+FONTES DO ESQUEMA • CONFERÊNCIA EM 05/12/2026
+[S1] Merck. Glifage, bula profissional, identificação e §§1, 4, 5 e 8; PDF original espelhado. https://dadosmedicamentos.com.br/bulas-pdf/100890193/profissional
+[S2] Merck. Glifage, bula do paciente; PDF original espelhado. https://dadosmedicamentos.com.br/bulas-pdf/100890193/paciente
+[S3] Merck. Glifage XR, bula profissional, identificação e §§1, 4, 5 e 8; PDF original espelhado. https://dadosmedicamentos.com.br/bulas-pdf/100890340/profissional
+[S4] Merck. Glifage XR, bula do paciente de 14/09/2026; PDF original espelhado. https://bkt-prd-grupopanvel-datalake-documents.s3.amazonaws.com/bulas/anomesdia%3D20260914/codigo_item%3D116301/bula_paciente.pdf
+[S5] ISPAD 2024. DM2 em crianças e adolescentes, tratamento inicial e tabela 5. https://pmc.ncbi.nlm.nih.gov/articles/PMC11854986/
+[S6] ADA 2026. Children and Adolescents, manejo do DM2. https://pmc.ncbi.nlm.nih.gov/articles/PMC12690182/
+[S7] Recomendações internacionais específicas para SOP na adolescência, 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC11899933/
+[S8] Anvisa. Cadastro aberto de medicamentos; conferência dos registros dos dois produtos, não comprova estoque nem vigência de cada SKU. https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+FICHA 292 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 304
 ```
 
