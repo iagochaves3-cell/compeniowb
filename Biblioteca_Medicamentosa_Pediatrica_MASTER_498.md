@@ -12880,49 +12880,31 @@ FICHA 298 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 05/12/2026
 
 ```text
 299. Micafungina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Candidíase
-invasiva/candidemia
-≥4 meses
-≤40 kg: 2 mg/kg/dose EV 24/24 h; >40 kg: 100 mg 24/24 h. Se
-resposta inadequada, até 4 mg/kg/dia ou 200 mg/dia,
-respectivamente. Candidemia sem complicação: ao menos 14 dias
-APÓS negativação documentada das hemoculturas e resolução dos
-sintomas; focos profundos exigem curso maior. [S1, S2, S3]
-Candidíase invasiva
-neonatal
-<4 meses, incluindo RN
-4 mg/kg/dose EV 24/24 h; suspeita de SNC requer dose de até 10
-mg/kg/dia, e avaliação especializada. Segurança/eficácia no SNC não
-plenamente estabelecidas; escolher conforme susceptibilidade e
-foco. [S1, S2]
-10 mg/kg/dia é dose especializada estudada para suspeita de
-acometimento do SNC; não escalonar automaticamente todos os RN.
-Duração da candidemia conforme critérios acima; SNC exige curso
-próprio.
-Profilaxia de
-Candida no
-transplante de
-medula/alto risco
-neutropênico
-≥4 meses
-≤40 kg: 1 mg/kg EV 24/24 h; >40 kg: 50 mg 24/24 h. Manter até
-pelo menos 1 semana após recuperação dos neutrófilos. [S2]
-Não generalizar como profilaxia de qualquer fungo; atividade e risco
-do paciente orientam escolha.
-MONITORIZAÇÃO E PRECAUÇÕES Reconstituir com 5 mL SF/SG 5%; diluir para 0,5-1,5 mg/mL e
-infundir 1 h, protegido da luz. Não exige ajuste renal. Monitorar função hepática, hemograma e
-reação infusional.
+ESQUEMAS POR INDICAÇÃO • REFERÊNCIAS DOCUMENTAIS, NÃO INTERCAMBIÁVEIS
+Candidíase invasiva/candidemia — EMA, a partir de 4 meses [A5]
+Até 40 kg inclusive: 2 mg/kg/dia; acima de 40 kg: 100 mg/dia. A EMA descreve aumento em resposta inadequada, até 4 mg/kg/dia ou 200 mg/dia, conforme a faixa de peso. Não é escalonamento automático; rever espécie, susceptibilidade, foco e controle de fonte. A bula profissional brasileira Sandoz recuperada traz os mesmos valores para sua tabela pediátrica geral e ressalva experiência limitada em menores de dois anos; não usa 4 meses como corte regulatório brasileiro. [A3]
+Duração não é intercambiável: a IDSA recomenda, para candidemia sem complicação metastática, pelo menos 14 dias após negativação documentada da corrente sanguínea e resolução dos sinais atribuíveis. EMA e VPS brasileira consultada descrevem mínimo de 14 dias de tratamento e pelo menos uma semana após duas hemoculturas negativas sequenciais e resolução clínica. Foco profundo, doença do SNC e complicações requerem avaliação e duração próprias. [A3][A5][A6]
+Candidíase invasiva em menores de 4 meses, inclusive recém-nascidos — referência europeia, não primeira linha automática [A5][A6]
+A EMA documenta 4–10 mg/kg/dia e discute maior exposição na suspeita de acometimento do SNC, mas eficácia e segurança nesse foco não estão adequadamente estabelecidas. A IDSA reserva equinocandinas neonatais sobretudo para resgate ou quando toxicidade/resistência impedem as opções preferidas; não extrapolar bula estrangeira a produto brasileiro ou transformar suspeita de SNC em ajuste automático. Seleção do antifúngico e duração junto à infectologia/neonatologia.
+Profilaxia de Candida em contextos definidos — EMA [A5]
+Transplante alogênico de células-tronco hematopoiéticas ou previsão de neutropenia prolongada: na tabela de pacientes a partir de 4 meses, até 40 kg inclusive 1 mg/kg/dia, acima de 40 kg 50 mg/dia; continuar pelo menos uma semana após recuperação neutrofílica. A tabela europeia neonatal é separada. Não extrapolar para profilaxia de qualquer fungo ou para qualquer neutropenia.
+Apresentação e preparo • Mycamine, registro brasileiro 1.0047.0661 [A1–A4]
+A base aberta Anvisa de 04/12/2026 classifica o registro Sandoz 1.0047.0661 como ativo e o antigo registro Astellas 1.7717.0001 como inativo. A situação cadastral não confirma estoque, vigência de cada embalagem ou que uma cópia de bula seja a mais recente. A leitura direta da edição mais recente falhou; a VPS e a VP recuperadas são cópias identificáveis da Sandoz aprovadas em 03/06/2024.
+Pó para infusão EV de 50 mg ou 100 mg. Na VPS recuperada, adicionar 5 mL de SF 0,9% sem bacteriostático ou SG 5% ao frasco. As concentrações reconstituídas são aproximadamente 10 mg/mL e 20 mg/mL, respectivamente: não são as concentrações da bolsa final. Proteger da luz a solução diluída e administrar em infusão EV de uma hora, sem bolus, mistura ou coinfusão com outros medicamentos. Definir volume final conforme bula da apresentação real e protocolo da farmácia; a faixa genérica de concentração da edição anterior não é instrução universal.
+MONITORIZAÇÃO E PRECAUÇÕES
+A VPS recuperada não prevê ajuste por insuficiência renal. Monitorar função hepática, hemograma e reações infusionais; conferir contraindicações, interações e condições especiais na bula da apresentação identificada. Sem cálculo automático ou prescrição nesta ficha.
 INDICAÇÕES DO PDF-BASE (registro documental, p. 39)
-Tratamento de candidíase invasiva e candidemia; profilaxia de infecções fúngicas em transplante de
-medula óssea.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - micafungina (aeped.es)
-[S2] EMA - Mycamine: informação do produto (ema.europa.eu)
-[S3] IDSA - candidíase, diretriz 2016 (idsociety.org)
-FICHA 299 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Tratamento de candidíase invasiva e candidemia; profilaxia de infecções fúngicas em transplante de medula óssea. A diretriz global ECMM/ISHAM/ASM de 2025 está disponível como referência complementar. [A7]
+FONTES DO ESQUEMA • REVISÃO 05/12/2026
+[A1] Anvisa, dados abertos: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[A2] Anvisa, lista de referência: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
+[A3] Sandoz, VPS recuperada de 03/06/2024: https://cr-net-public-prod.s3.amazonaws.com/product_leaflet/80E96A70C1A3C74E2FDA1A3E89A1C7C8.pdf
+[A4] Sandoz, VP recuperada: https://www.sara.com.br/bula-do-paciente-mycamine-50-mg-po-liof-solucao-para-infusao-intravenosa-cartucho-envol-frasco-am/7897595635587/pdf
+[A5] EMA, Mycamine, seções 4.1–4.2: https://www.ema.europa.eu/en/documents/product-information/mycamine-epar-product-information_en.pdf
+[A6] IDSA, candidíase, seção neonatal: https://www.idsociety.org/practice-guideline/candidiasis/
+[A7] ECMM/ISHAM/ASM, diretriz global: https://www.ecmm.info/guidelines/candidiasis/
+[A8] Bulário Eletrônico Anvisa, para conferir versão vigente: https://consultas.anvisa.gov.br/#/bulario/
+FICHA 299 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 05/12/2026
 311
 ```
 
