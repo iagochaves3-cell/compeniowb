@@ -12335,30 +12335,26 @@ FICHA 284 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 ```text
 285. Manitol
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Hipertensão
-intracraniana/edema
-cerebral
-Crianças em
-emergência/UTI
-0,5-1 g/kg EV em 20-30 min; solução 20%=200 mg/mL: 2,5-5 mL/kg.
-Reavaliar PIC, perfusão e osmolaridade antes de repetir; monografia
-limita a 1,5 g/kg/DIA. Não usar infusão contínua. [S1]
-Hipertensão
-intraocular aguda
-Crianças
-1-2 g/kg EV em 30-60 min; solução 20%: 5-10 mL/kg. Dose única
-inicial; se pré-operatório, administrar 1-1,5 h antes da cirurgia.
-Repetição depende de resposta e avaliação osmótica/renal. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar PA, volemia, diurese, Na+/K+, osmolaridade e função
-renal. Não administrar se anúria, edema pulmonar/congestão grave. Usar filtro e solução sem cristais.
-O teto de 1,5 g/kg/dia acima refere-se ao esquema de PIC, não à dose ocular.
+APRESENTAÇÕES E VIA
+Solução de manitol 20% (200 mg/mL), exclusivamente intravenosa e individualizada. A bula Fresenius BU07 descreve frasco de 250 mL; a bula Halex Istar descreve bolsa de 250 mL. Não confundir volume da embalagem com volume a administrar. Referências de produto: Fresenius Kabi 1.0041.0122 e Halex Istar 1.0311.0071. Consulte o Bulário para confirmar a apresentação e a situação atual. [S1–S5]
+PRESSÃO INTRACRANIANA E EDEMA CEREBRAL
+As bulas brasileiras citam redução da pressão intracraniana como indicação, mas isso não transforma um esquema de bula em primeira escolha para TCE grave pediátrico. A Brain Trauma Foundation recomenda salina hipertônica a 3% em bolus para hipertensão intracraniana nesse contexto; não identificou estudos de manitol que atendessem aos critérios de inclusão da diretriz. A coorte comparativa posterior não demonstrou superioridade em desfechos clínicos entre as soluções; isso não comprova equivalência nem define dose. O protocolo espanhol AEP/SEUP descreve um esquema para hipertensão intracraniana aguda, não um teto diário pediátrico universal. A ficha não utiliza o antigo teto de 1,5 g/kg/dia nem programa repetição. [S1, S3, S6–S8]
+PRESSÃO INTRAOCULAR ELEVADA
+As bulas citam uso quando a pressão não pode ser reduzida por outros meios, incluindo crise de glaucoma. Indicação, preparo e administração dependem da avaliação oftalmológica e do produto. Não reutilizar esquema de pressão intracraniana nem programar repetição automática. [S1–S4]
+MONITORIZAÇÃO E PRECAUÇÕES
+Nas bulas brasileiras consultadas: contraindicações incluem anúria, descompensação cardíaca grave, hemorragia intracraniana ativa, desidratação grave e edema pulmonar. Conferir volemia, pressão arterial, diurese, sódio, potássio e função renal, cardíaca e pulmonar. Inspecionar o produto, não administrar se houver cristais, orientar o preparo conforme a bula específica e não compartilhar equipo com transfusão. A Fresenius BU07 especifica equipo com filtro. Não extrapolar a prematuros ou neonatos. Sem cálculo automático ou prescrição nesta ficha. [S1–S4]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 38)
-Redução da pressão intracraniana e edema cerebral; controle de hipertensão intraocular aguda.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - manitol (aeped.es)
-FICHA 285 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Redução da pressão intracraniana e edema cerebral; pressão intraocular aguda.
+FONTES DO ESQUEMA • CONFERÊNCIA EM 05/12/2026
+[S1] Fresenius Kabi — bula profissional BU07 | https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Manitol%20-%20Bula%20Profissional%20de%20Sa%C3%BAde.pdf.coredownload.inline.pdf
+[S2] Fresenius Kabi — bula paciente | https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Manitol%20-%20Bula%20Paciente.pdf.coredownload.inline.pdf
+[S3] Halex Istar — bula profissional | https://halexistar.com.br/wp-content/uploads/2025/10/bula-profissional-13510133.pdf
+[S4] Halex Istar — bula paciente | https://halexistar.com.br/wp-content/uploads/2025/10/bula-paciente-2142145.pdf
+[S5] Anvisa — Bulário Eletrônico | https://consultas.anvisa.gov.br/#/bulario/
+[S6] Brain Trauma Foundation — TCE grave pediátrico, 3ª edição | https://braintrauma.org/coma/guidelines/pediatric
+[S7] AEP/SEUP — urgências pediátricas, hipertensão intracraniana aguda | https://static.aeped.es/protocolos_seup_2020_final_df742b355e.pdf#page=114
+[S8] Chong et al. — coorte pediátrica, JAMA Network Open 2025 | https://pubmed.ncbi.nlm.nih.gov/40067302/
+FICHA 285 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 297
 ```
 
