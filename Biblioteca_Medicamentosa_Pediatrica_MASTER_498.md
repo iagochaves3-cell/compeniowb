@@ -12515,56 +12515,28 @@ FICHA 289 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 ```text
 290. Mesalazina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Retocolite ulcerativa
-- indução oral
-Crianças; apresentação
-apropriada
-≤40 kg: 30-50 mg/kg/DIA VO em 1-3 tomadas; faixa superior até 75
-mg/kg/dia, máximo 4 g/dia. >40 kg: esquemas por formulação
-1,5-4,8 g/dia. Avaliar resposta em semanas e associar/escalar se
-refratária; não intercambiar liberação de marcas. [S1]
-Retocolite ulcerativa
-- manutenção
-Crianças
-≤40 kg: 15-30 mg/kg/DIA VO em 1-3 tomadas; pode chegar 60
-mg/kg/dia, máximo 2,4 g/dia. >40 kg: 0,8-2,4 g/dia por formulação.
-Contínuo, mantendo remissão. [S1]
-Retocolite
-distal/proctite - via
-retal
-Crianças
-maiores/adolescentes;
-dose individualizada
-Supositório 1 g retal à noite; alternativa 500 mg 3 vezes/dia. Enema
-em >40 kg: 4 g ao dia; formas 1 g à noite por 2-3 semanas ou
-espuma 1-2 g/dia por 4-6 semanas conforme extensão. [S1]
-A dose retal e registro etário variam; usar apenas formulação
-correspondente.
-Doença de Crohn
-colônica -
-indução/manutenção
-Pediatria
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Indicação documental preservada. AEP antiga descreve os mesmos
-esquemas orais, mas benefício na doença de Crohn é limitado; não
-considerar mesalazina terapia suficiente para Crohn ativa
-moderada/grave. Seleção excepcional por gastroenterologia. [S1,
-S2]
-DiretrizECCO-ESPGHAN orienta indução nutricional/corticoide ou
-terapia biológica e manutenção imunomoduladora conforme risco;
-mesalazina não deve atrasar terapia eficaz.
-MONITORIZAÇÃO E PRECAUÇÕES Creatinina/urina, hemograma e enzimas hepáticas; suspender
-se suspeita de nefrite, pancreatite ou intolerância aguda. Contraindicado em insuficiência
-renal/hepática grave.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 38)
-Retocolite ulcerativa e doença de Crohn colônica: indução e manutenção da remissão clínica.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - mesalazina (aeped.es)
-[S2] ECCO-ESPGHAN 2021 - Crohn pediátrica (pubmed.ncbi.nlm.nih.gov)
-FICHA 290 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+RETOCOLITE ULCERATIVA LEVE A MODERADA • CONTEXTO AMBULATORIAL
+ECCO/ESPGHAN 2025 recomenda 5-ASA oral como primeira linha de indução e manutenção na população definida. A via retal tem papel conforme a extensão e pode complementar a via oral. A diretriz cita 50–70 mg/kg/dia como faixa oral habitual, com limites próprios, e referência retal de 25 mg/kg até 1 g/dia. Estas são referências da diretriz, não equivalência de produto nem autorização pediátrica de bula. Preferir a referência retal ponderal à antiga indicação genérica de enema de 4 g em >40 kg; não extraia dose individual por fracionamento presumido de supositório, sachê, comprimido ou enema. Proctite limitada e doença mais extensa requerem seleção de forma distinta. Não aplicar a colite aguda grave como se fosse cenário ambulatorial. O PCDT nacional atualizado em junho de 2025 define o uso e acesso pelo SUS, separadamente de registro e apresentações.
+APRESENTAÇÕES BRASILEIRAS • NÃO INTERCAMBIÁVEIS
+Pentasa, registro 1.2876.0002: a bula do paciente localizada descreve o comprimido oral de 500 mg com microgrânulos de liberação prolongada para uso acima de 2 anos; não inferir elegibilidade no dia em que completa 2 anos. A bula do paciente também identifica os sachês de 1 g/2 g e o supositório de 1 g como apresentações adultas. Bula profissional Ferring correspondente não confirmada nesta revisão; não transpor limites, diluição ou manipulação para outras marcas ou apresentações.
+Mesacol 1.0639.0200: supositório 250 mg, via anorretal, uso adulto nas bulas VP/VPS examinadas. Mesacol 1.0639.0248: comprimido revestido de 800 mg e supositório 500 mg, uso adulto nas bulas VP/VPS examinadas; a contraindicação abaixo de 2 anos não constitui autorização para uso pediátrico acima dessa idade. Não extrapolar a faixa de Pentasa ao Mesacol. O extrato Anvisa de 04/12/2026 tem linhas ativas e inativas para os três números de registro; não confirma estoque nem situa cada embalagem por inferência.
+DOENÇA DE CROHN • SEPARAR BULA DE DIRETRIZ
+A bula oral Pentasa citada ainda inclui Crohn entre as indicações, mas a atualização ECCO/ESPGHAN de 2026 descreve ausência de benefício estabelecido dos aminossalicilatos para indução ou manutenção de remissão na doença de Crohn. Não replicar para Crohn o esquema da retocolite nem atrasar terapia eficaz orientada por gastroenterologia pediátrica.
+MONITORIZAÇÃO E PRECAUÇÕES
+Conferir alergia à mesalazina/salicilatos e função renal antes e durante o tratamento. As bulas consultadas contraindicam insuficiência renal/hepática grave. Intolerância aguda pode simular exacerbação da retocolite; piora, deterioração renal, dor sugestiva de pancreatite ou reação cutânea grave exigem reavaliação clínica. Sem cálculo automático ou prescrição nesta ficha.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026
+[S1] Ferring · Pentasa · bula do paciente indexada | https://www.ferring.com.br/wp-content/uploads/sites/14/2025/01/Pentasa_Bula_Paciente.pdf
+[S2] Takeda · Mesacol 250 mg · bula do paciente | https://assets-dam.takeda.com/image/upload/v1773325189/LOC/pt-br/Products/Mesacol_mmx/ME250_0226_0326_VP.pdf
+[S3] Takeda · Mesacol 250 mg · bula profissional | https://assets-dam.takeda.com/image/upload/v1773325190/LOC/pt-br/Products/Mesacol_mmx/ME250_0226_0326_VPS.pdf
+[S4] Takeda · Mesacol 500 mg · bula do paciente | https://assets-dam.takeda.com/image/upload/v1773325493/LOC/pt-br/Products/Mesacol_mmx/MSSUP500_0226_0326_VP.pdf
+[S5] Takeda · Mesacol 800 mg · bula do paciente | https://assets-dam.takeda.com/image/upload/v1773325597/LOC/pt-br/Products/Mesacol_mmx/MSCOM800_0226_0326_VP.pdf
+[S6] Takeda · Mesacol 500/800 mg · bula profissional | https://assets-dam.takeda.com/image/upload/v1773325799/LOC/pt-br/Products/Mesacol_mmx/MSCOM800SUP500_0226_0326_VPS.pdf
+[S7] ECCO/ESPGHAN · retocolite ambulatorial 2025 | https://doi.org/10.1002/jpn3.70097
+[S8] ECCO/ESPGHAN · colite aguda grave 2025 | https://doi.org/10.1002/jpn3.70096
+[S9] ECCO/ESPGHAN · Crohn pediátrica 2026 | https://doi.org/10.1093/ecco-jcc/jjag084
+[S10] Ministério da Saúde · PCDT retocolite ulcerativa | https://www.gov.br/saude/pt-br/assuntos/pcdt/r/retocolite-ulcerativa/view
+[S11] Anvisa · extrato de medicamentos | https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV
+FICHA 290 / 498 • REFERÊNCIAS CLICÁVEIS • 05/12/2026
 302
 ```
 
