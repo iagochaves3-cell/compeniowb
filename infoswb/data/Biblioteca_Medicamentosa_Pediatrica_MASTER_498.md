@@ -13119,31 +13119,27 @@ FICHA 304 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 
 ```text
 305. Misoprostol
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Maturação
-cervical/indução de
-trabalho de parto
-Paciente obstétrica,
-inclusive adolescente;
-uso hospitalar
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Misoprostol 25 mcg VO a cada 2 h OU 25 mcg vaginal a cada 6 h,
-conforme seleção obstétrica e monitorização materno-fetal.
-Suspender com trabalho de parto estabelecido, hiperestimulação ou
-alteração fetal; não há dose pediátrica por kg. [S1]
-Esquemas da OMS para indução a termo, não intercambiáveis com
-esquemas para outras idades gestacionais/indicações.
-MONITORIZAÇÃO E PRECAUÇÕES Dose em MICROGRAMAS. Não usar para indução em útero com
-cesárea prévia sem protocolo específico; vigilância de contrações/FC fetal. Não administrar ao RN
-nem em ambiente sem assistência obstétrica.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 40)
-Maturação cervical e indução do trabalho de parto em obstetrícia hospitalar.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] OMS - recomendações para indução do parto (iris.who.int)
-FICHA 305 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+ESCOPO CLÍNICO • OBSTETRÍCIA HOSPITALAR, NÃO PEDIÁTRICO POR PESO
+O comprimido vaginal Prostokos é rotulado como uso adulto. Uma gestante adolescente é avaliada pela equipe obstétrica: a bula consultada não define uma posologia pediátrica ou neonatal. Não usar esta ficha como orientação de automedicação, prescrição domiciliar ou cálculo por peso. [S1–S2, S4]
+APRESENTAÇÕES E SITUAÇÃO REGULATÓRIA
+Prostokos, INFAN/Hebron, registro 1.1557.0044: comprimidos exclusivamente vaginais de 25 mcg (50 ou 100 unidades), 100 mcg (50 unidades) e 200 mcg (50 unidades) nas bulas consultadas. As cópias da VP e VPS identificam-se como 08072020. O recorte do cadastro Anvisa de 04/12/2026 contém linhas ativas e inativas para o mesmo registro; não foi confirmada a vigência individual de todas as embalagens nem a última versão da bula. Cytotec aparece inativo no recorte e não é alternativa intercambiável. Lista C1: aquisição e uso restritos a estabelecimentos hospitalares devidamente cadastrados. [S1–S5]
+INDICAÇÃO, VIA E LIMITES
+Indução do parto a termo ou próximo do termo, quando indicada: a VPS consultada descreve 25 mcg por via vaginal com intervalo de 6 horas, em ambiente hospitalar e sob seleção e monitorização obstétricas. Não transpor o esquema oral internacional para o comprimido vaginal brasileiro. Óbito fetal, interrupção legal da gestação e outras indicações obstétricas exigem avaliação e protocolo específicos; não extrapolar o esquema de indução a termo. A diretriz internacional de atenção ao abortamento não estabelece registro ou via autorizada no Brasil. [S1, S4, S6–S8]
+A quantidade é expressa em microgramas por comprimido, não em mg por comprimido, mg/kg ou mcg/mL. As três potências não são intercambiáveis por contagem de comprimidos. A apresentação sem sulco não dá base para fracionamento, fórmula líquida ou conversão de via. Sem cálculo automático ou prescrição nesta ficha. [S1–S2]
+MONITORIZAÇÃO E PRECAUÇÕES
+A VPS consultada contraindica uso com cicatriz uterina ou cesárea anterior. Avaliar demais contraindicações do produto, contrações, frequência cardíaca fetal quando aplicável, hiperestimulação e sinais de sofrimento fetal; reavaliar antes de considerar repetição. Identificar indicação, idade gestacional, história uterina e condições de monitorização antes de escolher esquema. Não aplicar intervalos de outro protocolo ao produto por analogia. [S1, S6–S8]
+INDICAÇÃO DO PDF-BASE (registro documental)
+Maturação cervical e indução de trabalho de parto. A redação anterior aproximava a via oral internacional da apresentação vaginal brasileira; agora são documentadas separadamente.
+FONTES DO ESQUEMA • CONSULTA EM 06/12/2026
+[S1] INFAN/Hebron, bula profissional Prostokos, cópia do documento do detentor, 08072020, §§ 1, 4–5 e 8: https://bula.gratis/infan_industria_quimica_farmaceutica_nacional_s_a/1/prostokos/profissional
+[S2] INFAN/Hebron, bula do paciente Prostokos, cópia do documento do detentor, 08072020: https://bula.gratis/infan_industria_quimica_farmaceutica_nacional_s_a/0/prostokos/paciente
+[S3] Anvisa, extração regulatória oficial: https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV
+[S4] Ministério da Saúde, Portaria SVS/MS 344/1998, Lista C1 e adendo sobre misoprostol: https://bvsms.saude.gov.br/bvs/saudelegis/svs/1998/prt0344_12_05_1998_rep.html
+[S5] Anvisa, revisões das listas de controle especial: https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/lista-substancias
+[S6] OMS, recomendações de saúde materna, seção de indução do parto: https://iris.who.int/bitstream/handle/10665/380666/9789240080591-eng.pdf?sequence=1#page=53
+[S7] OMS, recomendações de indução a termo, 2022: https://www.who.int/publications/i/item/9789240052796
+[S8] OMS, Abortion care guideline, 2ª edição, 2025: https://www.who.int/publications/i/item/9789240104204
+FICHA 305 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 317
 ```
 
