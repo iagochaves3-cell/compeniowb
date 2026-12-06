@@ -13316,42 +13316,20 @@ FICHA 312 / 498 • REVISÃO DOCUMENTAL • 06/12/2026
 ```text
 313. Neomicina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Prevenção de
-infecção em
-pequenos cortes/esc
-oriações/queimadura
-s
-≥2 anos; formulação
-isolada específica
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Neomicina BASE 3,5 mg/g: pequena camada na área limpa 1-3
-vezes/dia; não ultrapassar 7 dias sem reavaliação. [S2]
-RótuloOTC internacional de 2013; não comprova
-disponibilidade/aprovação brasileira atual.
-Infecção bacteriana
-superficial
-estabelecida
-Crianças
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-O rótulo localizado sustenta primeiros socorros/prevenção em
-pequenas lesões. Não extrapolar para impetigo extenso, abscesso
-ou infecção sistêmica; escolher tratamento conforme sítio/cultura.
-[S2]
-Indicação do documento preservada; benefício de neomicina isolada
-não estabelecido para toda infecção cutânea.
-MONITORIZAÇÃO E PRECAUÇÕES Neomicina pode causar sensibilização, nefrotoxicidade e
-ototoxicidade se absorvida por pele extensa/queimada. Evitar uso em RN, grande área e mucosa
-lesada sem indicação especializada.
+Nemicina® (Cellera, registro identificado em bula 1.0440.0185): pomada dermatológica de 20 g. Cada grama contém 5 mg de sulfato de neomicina, equivalentes a 3,5 mg de neomicina base. São duas formas de expressar a mesma concentração; não somar. [S1–S3]
+Infecções bacterianas superficiais por agentes sensíveis: a bula brasileira específica descreve uso tópico, em camada fina, 1–3 vezes ao dia ou conforme orientação médica. Não converter a camada em mg/kg ou presumir tempo de tratamento universal. A referência estrangeira anterior de prevenção e seu corte etário não definem uso brasileiro. [S1–S3]
+Pediatria: as bulas examinadas contraindicam em prematuros, recém-nascidos e lactentes, apesar da identificação geral “uso pediátrico”. Não inferir idade mínima numérica nem extrapolar para formulações óticas, oftálmicas, soluções ou associações. A descrição de infecção da parte externa da orelha não valida instilação no conduto ou uso com membrana timpânica não íntegra.
+MONITORIZAÇÃO E PRECAUÇÕES
+Contraindicada em caso de hipersensibilidade à neomicina, a outros aminoglicosídeos ou a componentes, insuficiência renal grave ou distúrbio auditivo/labiríntico prévio ou atual, conforme bulas consultadas. Não aplicar nos olhos. Feridas profundas ou queimaduras extensas aumentam risco de absorção sistêmica e toxicidade renal/auditiva; uso prolongado pode causar sensibilização. Avaliar exposição a outros aminoglicosídeos. No impetigo, distinguir doença localizada da forma bolhosa, sinais sistêmicos e risco de complicações. A NICE NG153 não indica neomicina como escolha tópica de rotina; referência britânica não equivale a registro brasileiro. [S1–S4]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 41)
-Tratamento tópico de infecções bacterianas superficiais da pele e prevenção de infecção em feridas.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Cosmed - Nebacetin: fonte de associação, não monofármaco (uploads.consultaremedios.com.br)
-[S2] DailyMed - neomicina isolada tópica (dailymed.nlm.nih.gov)
-FICHA 313 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Infecções bacterianas superficiais e prevenção em feridas: registro histórico, não extensão automática da indicação da apresentação brasileira.
+FONTES DO ESQUEMA • CONSULTA EM 06/12/2026
+[S1] Cellera — produto e apresentação: https://cellerafarma.com.br/produto/nemicina/
+[S2] Cellera — bula do paciente (cópia documental): https://bula-anvisa.s3.sa-east-1.amazonaws.com/104400185_paciente.pdf
+[S3] Cellera — VPS histórica, conferida com a VP para as afirmações comuns: https://www.cellerafarma.com.br/wp-content/uploads/2019/04/Bula-do-Profissional_NEMICINA.pdf
+[S4] NICE NG153 — impetigo, estratificação e antimicrobianos: https://www.nice.org.uk/guidance/ng153/chapter/recommendations
+Posologia documental, sem cálculo automático. A revisão não atesta o status regulatório de cada embalagem nem a disponibilidade comercial; a VPS histórica não foi promovida a versão vigente.
+FICHA 313 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 325
 ```
 
@@ -13363,30 +13341,19 @@ FICHA 313 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 ```text
 314. Neomicina + Bacitracina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Impetigo/infecções
-superficiais;
-pequenas
-queimaduras e
-escoriações
-Crianças; não
-RN/prematuros
-Pomada neomicina 5 mg/g+bacitracina 250 UI/g: camada fina 2-5
-vezes/dia após limpeza/secagem. Manter 2-3 dias após
-desaparecerem sintomas. Em queimaduras/área maior limitar a 8-10
-dias, evitando áreas extensas. [S1]
-A dose é camada suficiente sobre a lesão, não mg/kg/dia. Infecção
-extensa/febre pode exigir antibiótico sistêmico.
-MONITORIZAÇÃO E PRECAUÇÕES Contraindicado em RN/prematuros, insuficiência renal grave e
-alergia a aminoglicosídeo. Evitar olho, ouvido com tímpano perfurado e grande área; risco de
-dermatite, oto/nefrotoxicidade.
+Nebacetin® (Cosmed, registro identificado em bula 1.7817.0904): pomada dermatológica, bisnagas de 15 g ou 50 g na VPS. Cada grama contém 5 mg de sulfato de neomicina (equivalentes a 3,5 mg de base) mais 250 UI de bacitracina zíncica. Não converter UI em mg nem transferir o esquema para neomicina isolada. [S1–S2]
+Infecções cutâneas superficiais por agentes sensíveis e profilaxia nas lesões específicas descritas em bula: aplicar em camada fina, 2–5 vezes ao dia, conforme a VPS; nela consta manutenção por 2–3 dias após resolução dos sintomas. A restrição de 8–10 dias descrita para áreas grandes ou queimaduras limita exposição; não é recomendação para tratar uma queimadura extensa em casa. O esquema é documental, não cálculo em mg/kg/dia. [S1–S2]
+A bula traz contraindicação para prematuros e recém-nascidos e usa também o termo “lactantes” na advertência pediátrica da VP e VPS. Não converter essa redação em um corte etário numérico nem interpretar como liberação para lactentes; confirmar a aplicabilidade com o fabricante caso reste dúvida. A amamentação materna é questão separada, tratada nas seções próprias da VPS. [S1–S2]
+MONITORIZAÇÃO E PRECAUÇÕES
+Alergia à neomicina, a aminoglicosídeos ou componentes; insuficiência renal grave e alterações auditivas/labirínticas, conforme bula. Não usar nos olhos ou por via sistêmica. Não extrapolar a pomada dermatológica para instilação no ouvido, especialmente se a integridade da membrana timpânica for desconhecida. Lesões extensas e associação a fármacos nefro/ototóxicos elevam o risco de toxicidade; também podem ocorrer reações alérgicas. Impetigo bolhoso ou sinais sistêmicos exigem avaliação; a NICE NG153 não lista essa associação como primeira escolha tópica. [S1–S3]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 41)
-Prevenção e tratamento de infecções bacterianas cutâneas superficiais, impetigo, pequenas queimaduras e
-escoriações.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Cosmed - Nebacetin: bula profissional (uploads.consultaremedios.com.br)
-FICHA 314 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Prevenção e tratamento de infecções bacterianas cutâneas superficiais, impetigo, pequenas queimaduras e escoriações. Escopo operativo não ampliado pelo registro histórico.
+FONTES DO ESQUEMA • CONSULTA EM 06/12/2026
+[S1] Nebacetin® — bula do paciente do produto: https://www.nebacetin.com.br/bula
+[S2] Cosmed — VPS integral espelhada, 2021: https://dadosmedicamentos.com.br/bulas-pdf/178170904/profissional
+[S3] NICE NG153 — impetigo: https://www.nice.org.uk/guidance/ng153/chapter/recommendations
+Posologia documental, sem cálculo automático. Apresentações das bulas não comprovam estoque comercial nem atestam vigência direta de todo registro.
+FICHA 314 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 326
 ```
 
