@@ -13446,34 +13446,26 @@ FICHA 317 / 498 • REFERÊNCIAS • 06/12/2026
 
 ```text
 318. Nistatina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Candidíase oral
-RN, lactentes e
-crianças
-Suspensão: RN prematuro 100000 UI 6/6 h; RN termo 200000 UI 6/6
-h; após período neonatal até <1 ano 250000 UI 6/6 h; ≥1 ano
-250000-500000 UI 6/6-12/12 h. Aplicar metade em cada lado da
-boca, mantendo contato antes de engolir. Tratar até 48 h após
-resolução; reavaliar se persiste 14 dias. [S1]
-Candidíase intestinal
-Lactentes,
-crianças/adolescentes
-Lactentes 100000-300000 UI VO 6/6 h; crianças/adolescentes
-250000-750000 UI VO 6/6 h. Continuar ≥48 h após resolução;
-reavaliar diagnóstico se persistente. [S1]
-Não tratar Candida em fezes isoladamente como doença; nistatina
-não trata candidemia.
-MONITORIZAÇÃO E PRECAUÇÕES UI não são mg. Agitar suspensão e conferir concentração antes
-de converter volume. Absorção sistêmica mínima; não usar EV. Candidíase persistente exige avaliar
-técnica, imunodeficiência e diagnóstico.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 41)
-Tratamento local da candidíase oral (sapinho) e candidíase intestinal.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - nistatina (aeped.es)
-FICHA 318 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-330
+APRESENTAÇÃO BRASILEIRA — IDENTIFICAR PRODUTO E VIA
+Nistatina genérica Cristália, suspensão oral 100.000 UI/mL, frasco de 50 mL com conta-gotas nas bulas consultadas. Cadastro aberto: produto 1.0298.0260, processo 253510301950082, com linhas ativas; esse recorte não confirma situação por embalagem nem disponibilidade. UI de atividade antifúngica não são mg; não usar fator universal de gotas por mL. Não aplicar esta ficha a cremes, associações ou outros fabricantes. [S1–S4]
+CANDIDÍASE ORAL — BULA E APLICAÇÃO LOCAL
+O produto descreve uso pediátrico por via oral para candidíase do trato digestivo, inclusive cavidade oral. A seção de posologia da bula distingue prematuros/baixo peso, lactentes e crianças/adultos e descreve quatro administrações ao dia, sem sustentar as faixas de idade ou o intervalo de 6–12 horas da ficha histórica. A bula do paciente explicita que os estudos em prematuros/baixo peso foram limitados. Para lactentes e crianças pequenas, a bula orienta distribuir a quantidade prescrita entre os dois lados da boca. Confirmar volume e técnica com o profissional; não extrapolar para neonatos de alto risco nem administrar com via ou técnica presumidas. [S1–S3, S5]
+DURAÇÃO — DIFERENÇA DE REDAÇÃO NAS BULAS
+As duas descrevem pelo menos 48 horas de continuação, mas a versão profissional vincula a resolução dos sintomas à negativação das culturas, enquanto a do paciente usa critério alternativo. Não impor cultura nem gerar duração automaticamente a partir dessas redações. Persistência ou piora pede reavaliação diagnóstica e da técnica; considerar contexto de imunossupressão. [S1–S2]
+LIMITES DA INDICAÇÃO E SITUAÇÕES DISTINTAS
+A bula brasileira menciona esofagite por Candida em contextos específicos. A diretriz IDSA recomenda antifúngico sistêmico para candidíase esofágica; não usar a suspensão local como substituta. Colonização isolada em fezes não indica tratamento. A suspensão não trata candidemia ou doença invasiva. Profilaxia em UTIN é outra decisão, restrita ao contexto da diretriz, e não decorre da bula para candidíase oral. [S1, S6]
+MONITORIZAÇÃO E PRECAUÇÕES
+Verificar hipersensibilidade e excipientes. Esta suspensão contém sacarose e etanol; a bula contraindica em insuficiência de sacarase-isomaltase ou má absorção de glicose-galactose e alerta para intoxicação por álcool, especialmente em crianças. Não usar por via intravenosa. Ficha de consulta sem prescrição automática, sem conversão de gotas e sem equivalência de dose entre produtos. [S1–S3]
+INDICAÇÕES DO PDF-BASE (histórico, p. 41)
+O PDF-base citava candidíase oral e intestinal. O registro histórico não constitui indicação para tratar colonização em fezes.
+FONTES DO ESQUEMA • REFERÊNCIAS OFICIAIS • 06/12/2026
+[S1] Cristália, bula profissional da suspensão oral 100.000 UI/mL, seções 1, 4, 5 e 8 — https://www.cristalia.com.br/produto/266/bula-profissional
+[S2] Cristália, bula do paciente da suspensão oral 100.000 UI/mL, seções 4 e 6 — https://www.cristalia.com.br/produto/266/bula-paciente
+[S3] Cristália, apresentação e vínculos de bula — https://www.cristalia.com.br/produto/suspensao-oral-100000-uiml
+[S4] Anvisa, cadastro aberto de medicamentos, registro 102980260 — https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S5] Ministério da Saúde, Manual AIDPI Neonatal, 5ª edição, lactente menor de 2 meses — https://bvsms.saude.gov.br/bvs/publicacoes/manual_AIDPI_neonatal_5ed.pdf
+[S6] IDSA, diretriz de candidíase, profilaxia neonatal e esofagite (recomendações 50 e 131) — https://www.idsociety.org/practice-guideline/candidiasis/
+FICHA 318 / 498 • REFERÊNCIAS • 06/12/2026
 ```
 
 
