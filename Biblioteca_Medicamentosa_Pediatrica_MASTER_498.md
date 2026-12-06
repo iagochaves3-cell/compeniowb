@@ -13023,35 +13023,26 @@ FICHA 303 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 ```text
 304. Minociclina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Acne inflamatória
-≥12 anos; formulação
-convencional ou MR
-conforme registro
-MR 100 mg VO 24/24 h; reavaliar após 6 semanas e limitar em geral
-a ≤6 meses. Se não responder, trocar estratégia; tratamentos >6
-meses exigem investigação laboratorial/autoimune a cada 3 meses.
-[S1]
-Infecções por
-agentes sensíveis
->8 anos; uso
-selecionado
-VO 4 mg/kg na primeira dose (máximo 200 mg), depois 2
-mg/kg/dose 12/12 h (máximo 100 mg/dose). Duração depende do
-foco/agente; não há curso único para “infecções sensíveis”. [S2]
-Em 8-11 anos, aprovação e risco dentário dependem da formulação;
-MR para acne não é equivalente ao regime antimicrobiano
-convencional.
-MONITORIZAÇÃO E PRECAUÇÕES Evitar gestação, menores de 8 anos, hepatopatia importante e
-isotretinoína concomitante. Riscos: vertigem, hepatite, lúpus, hiperpigmentação e hipertensão
-intracraniana. Tomar com água, sem deitar em seguida.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 40)
-Tratamento da acne inflamatória moderada a grave e infecções por patógenos sensíveis (acima de 8 anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Bula regulatória Minocin MR (medicines.org.uk)
-[S2] DailyMed - minociclina convencional (dailymed.nlm.nih.gov)
-FICHA 304 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Infecções específicas por agentes suscetíveis: a bula brasileira consultada do comprimido revestido Ranbaxy estabelece uso oral acima de 8 anos. A posologia geral pediátrica documentada é 4 mg/kg na dose inicial, depois 2 mg/kg por administração a cada 12 horas. Não é um esquema universal: a indicação, a suscetibilidade, a duração e a possibilidade de administrar a dose com o produto autorizado precisam de avaliação individual. O §8 consultado não explicita um teto pediátrico universal; os valores da rotina do adulto não foram promovidos a tetos pediátricos. Exatamente 8 anos não atende à indicação acima de 8 anos; a posologia também desaconselha o uso com 8 anos ou menos. [S1–S2]
+Acne: a bula brasileira consultada descreve minociclina como opção adjuvante na acne grave e lista 100 mg/dia sem um esquema pediátrico separado por idade ou peso para essa indicação. Isso não autoriza transpor a posologia geral para toda acne pediátrica. A AAD recomenda minociclina oral de forma condicional, limitar antibiótico sistêmico e associar terapias tópicas, inclusive peróxido de benzoíla para conter resistência, quando indicado. Não importar a dose, duração ou idade do Minocin MR do Reino Unido para o comprimido brasileiro. O SmPC britânico usa “over 12 years”, não “a partir de 12 anos”, e deixa a fronteira de exatamente 12 anos sem indicação afirmativa nesse texto. [S1–S4]
+Febre maculosa: embora conste entre as indicações do texto de bula consultado, a orientação brasileira de vigilância recomenda doxiciclina diante da suspeita, independentemente da idade. Não substituir pela minociclina com base no rótulo nem atrasar o tratamento específico aguardando exames. Hanseníase: o PCDT inclui minociclina em esquemas de segunda linha selecionados por intolerância ou resistência; não é monoterapia, primeira linha ou autorização para extrapolar as tabelas à criança. Preservar a decisão do serviço de referência. [S1, S5–S6]
+APRESENTAÇÃO E SITUAÇÃO REGULATÓRIA
+Ranbaxy, registro 1.2352.0091: comprimido revestido convencional de 100 mg para uso oral. O documento profissional identifica 108 mg de cloridrato equivalentes a 100 mg de minociclina base por comprimido; não usar 108 mg como dose de base. As cópias arquivadas da VP/VPS não garantem última versão do Bulário. A extração Anvisa de 04/12/2026 mostra linhas ativas `DE` nesse registro; Minomax, Ximino de liberação prolongada e os registros LFM e Iquego aparecem inativos (`CA`). Não inferir estoque comercial nem declarar MR brasileira autorizada a partir de bula estrangeira. [S1–S2, S4, S7–S8]
+O comprimido consultado não deve ser partido, aberto ou mastigado. Não arredondar a quantidade ponderal para comprimidos inteiros por conta própria, nem inventar suspensão ou conversão para mL. Não reaproveitar a equivalência sal/base do produto britânico; a composição autoriza apenas a equivalência da apresentação confirmada. Sem cálculo automático ou prescrição nesta ficha. [S1–S2, S4]
+MONITORIZAÇÃO E PRECAUÇÕES
+Avaliar risco renal e hepático; a VPS menciona individualizar dose ou intervalo no prejuízo renal, sem tabela pediátrica universal. Não associar isotretinoína no período imediatamente anterior, durante e logo após minociclina devido ao risco de hipertensão intracraniana. Considerar risco de DRESS, hepatotoxicidade, efeitos vestibulares e pigmentação; avaliar sinais de hipersensibilidade e cefaleia com alteração visual. Preparações de ferro e antiácidos com alumínio, cálcio ou magnésio podem reduzir a absorção. Administrar a forma sólida com líquido suficiente para reduzir irritação esofágica. [S1–S2]
+INDICAÇÕES DO PDF-BASE (registro documental, p. 316)
+Acne inflamatória e infecções por agentes suscetíveis. A entrada antiga misturava SmPC estrangeiro de liberação modificada, idade ambígua e limites adultos; não extrapolar entre produtos, indicações ou faixas etárias.
+FONTES DO ESQUEMA • CONSULTA EM 06/12/2026
+[S1] Ranbaxy, bula profissional brasileira MINO_VPRO_06, cópia do documento do detentor, §§ 1, 4–6, 8–9: https://pill-dev-site-pro-bula-pro.s3.us-east-2.amazonaws.com/7897076909121.pdf
+[S2] Ranbaxy, bula do paciente MINO_VPAC_05, cópia do documento do detentor: https://devstatic.visaogrupo.com.br/bulas/7897076909121.pdf
+[S3] Reynolds e colaboradores, diretriz AAD para acne, 2024: https://pubmed.ncbi.nlm.nih.gov/38300170/
+[S4] Minocin MR 100 mg, SmPC do Reino Unido, §§ 2, 4.1–4.2: https://www.medicines.org.uk/emc/product/9519/smpc
+[S5] Ministério da Saúde, NT 49/2026, §§ 3.2.1–3.2.4, tratamento da febre maculosa: https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-49-2026.pdf/view
+[S6] Ministério da Saúde, PCDT hanseníase 2022, esquemas alternativos e resistência: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hanseniase/publicacoes/protocolo-clinico-e-diretrizes-terapeuticas-da-hanseniase-2022/view
+[S7] Anvisa, extração regulatória oficial: https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV
+[S8] Anvisa, consulta de registro: https://www.gov.br/anvisa/pt-br/sistemas/consulta-a-registro-de-medicamentos
+FICHA 304 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 316
 ```
 
