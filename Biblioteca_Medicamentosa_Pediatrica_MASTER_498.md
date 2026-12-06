@@ -12956,30 +12956,27 @@ FICHA 301 / 498 • REVISÃO DOCUMENTAL
 ```text
 302. Mikania Glomerata (Guaco)
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Tosse com
-expectoração;
-adjuvância em
-rouquidão
-≥2 anos; produto
-padronizado
-Exemplo verificável: Xarope de Guaco Herbarium,0,175 mg de
-cumarinas/5 mL.2-5 anos: 2,5 mL VO 12/12 h; >5 anos: 2,5 mL VO
-8/8 h. Afecção aguda: 7 dias; crônica: até 14 dias e reavaliar.
-Equivale 0,0875 mg de cumarinas por dose pediátrica. [S1]
-Não extrapolar volume entre extratos; a bula sustenta
-tosse/expectorante, sem esquema específico comprovado para
-rouquidão isolada.
-MONITORIZAÇÃO E PRECAUÇÕES Contraindicado <2 anos. Formulação contém açúcar e 1% de
-álcool; evitar em diabéticos conforme bula. Cautela em hepatopatia e uso com anticoagulante. Não
-substitui tratamento de asma, pneumonia ou obstrução respiratória.
+Consulta documental por produto. Não existe esquema universal de “guaco”. A apresentação, a espécie botânica, o tipo de extrato, o marcador e os excipientes devem coincidir com o folheto. O uso tradicional expectorante não é prova de benefício em asma, pneumonia, bronquiolite ou rouquidão isolada.
+Natulab (1.3841.0032): xarope oral de folhas de Mikania glomerata. A apresentação de 35 mg/mL de extrato fluido equivale a 0,02625 mg/mL de cumarina; a de 117,6 mg/mL equivale a 0,0882 mg/mL de cumarina. O folheto descreve esquemas distintos por apresentação. O texto posológico usa “maiores de 2 anos”, enquanto a contraindicação usa “menores de 2 anos”; não converter automaticamente em autorização ao completar 2 anos. A duração após abertura também varia com o frasco. [S1–S2]
+Herbarium: xarope e Guaco Edulito são produtos distintos (1.1860.0039 e 1.1860.0078 no cadastro). O folheto do xarope descreve extrato hidroalcoólico, 0,175 mg de cumarinas por 5 mL, sacarose e 1% de etanol. A solução oral Edulito descreve extrato concentrado de 81,5 mg/mL, correspondente a 0,3 mg/mL de cumarinas, com excipientes distintos e sem açúcar. Não transferir volumes, idade, tolerabilidade ou validade de frasco entre eles. [S3–S5]
+No cadastro da Anvisa consultado, os três registros têm linhas ativas; o da Natulab também tem linhas inativas. Não é prova de vigência da bula por SKU nem de estoque. Conferir embalagem, apresentação e folheto específico antes de qualquer uso. [S6]
+A monografia oficial de registro simplificado de M. glomerata é de uso tradicional e descreve folha rasurada para infuso/decocto e tintura. Para as preparações que aborda, contraindica menores de 12 anos sem etanol acima do limite de segurança e menores de 18 anos quando o limite é excedido. Não transferir esses cortes para todos os produtos industrializados, nem usar folheto comercial para liberar preparações magistrais. Mikania laevigata é espécie distinta: o relatório da Anvisa não sustenta padronização infantil e distingue notificação simplificada de registro simplificado. [S7–S9]
+MONITORIZAÇÃO E PRECAUÇÕES
+Não usar conjuntamente com anticoagulantes conforme os folhetos consultados; conferir também as interações da preparação específica, alergia, gestação e lactação. Verificar açúcar, edulcorantes e álcool no rótulo. Piora, dispneia ou persistência exigem avaliação; não adiar tratamento específico. O ensaio de fase I em voluntários saudáveis não valida eficácia para tosse pediátrica, nem equivalência dos extratos. [S10]
 INDICAÇÕES DO PDF-BASE (registro documental, p. 40)
-Xarope fitoterápico adjuvante para alívio da tosse produtiva e rouquidão em vias aéreas (a partir de 2
-anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Herbarium - bula de xarope de guaco (herbarium.com.br)
-FICHA 302 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Xarope fitoterápico como adjuvante de tosse produtiva e rouquidão. A menção histórica à rouquidão não constitui indicação autônoma nem esquema validado.
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026 (BRT)
+[S1] Natulab — folheto profissional, composição, apresentações, história de revisão: https://natulab.com.br/wp-content/uploads/2019/10/BULA-PROFISSIONAL-XAROPE-GUACO-1.pdf
+[S2] Natulab — folheto paciente, contraindicações, armazenagem e posologia: https://natulab.com.br/wp-content/uploads/2019/10/BULA-PACIENTE-XAROPE-GUACO-1.pdf
+[S3] Herbarium — xarope, folheto V8: https://herbarium.com.br/wp-content/uploads/2019/09/500006830-00-BU-XAROPE-DE-GUACO-V8-SITE.pdf
+[S4] Herbarium — Guaco Edulito, folheto V7: https://herbarium.com.br/es/wp-content/uploads/sites/5/2019/09/500006604-00-FO-GUACO-EDULITO-V7-SITE.pdf
+[S5] Herbarium — identificação da solução Edulito: https://herbarium.com.br/produtos/sistema-respiratorio/guaco-edulito-herbarium/
+[S6] Anvisa — consulta a registro de medicamentos: https://www.gov.br/anvisa/pt-br/sistemas/consulta-a-registro-de-medicamentos
+[S7] Anvisa — monografia de M. glomerata, §§4.1–4.5: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/fitoterapicos-dinamizados-e-especificos/registro-simplificado-de-fitoterapicos/monografias-para-o-registro-simplificado/monografia_mikania_glomerata_folium.pdf/@@download/file
+[S8] Anvisa — relatório de M. laevigata, nota inicial e §§5.5.1–5.5.2: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/fitoterapicos-dinamizados-e-especificos/registro-simplificado-de-fitoterapicos/relatorios-de-avaliacao/relatorio_mikania_laevigata.pdf/@@display-file/file
+[S9] Anvisa — Formulário de Fitoterápicos, 3ª ed. vigente: https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/farmacopeia/formulario-fitoterapico
+[S10] Ensaio clínico de fase I, PMID 37562463: https://pubmed.ncbi.nlm.nih.gov/37562463/
+FICHA 302 / 498 • CONSULTA DOCUMENTAL • 06/12/2026 UTC
 314
 ```
 
