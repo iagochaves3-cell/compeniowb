@@ -13447,38 +13447,25 @@ FICHA 316 / 498 • REFERÊNCIAS • 06/12/2026
 
 ```text
 317. Nimesulida
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Dor aguda de origem
-inflamatória
->12 anos; segunda
-linha
-Nimesulida 50-100 mg VO 12/12 h após refeições. Adotar teto
-conservador 200 mg/dia e máximo 15 dias; preferir período menor.
-[S1, S2]
-Bula BR consultada cita excepcionalmente 400 mg/dia, mas
-restrição EMA é 200 mg/dia; não reproduzir teto maior como faixa
-segura pediátrica.
-Febre
-<12 anos
-contraindicado;
-adolescentes
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Não usar como antitérmico pediátrico de rotina; indicação original
-preservada com restrição. Considerar alternativas com melhor perfil
-de segurança, sobretudo em doença febril viral. [S1, S2]
-MONITORIZAÇÃO E PRECAUÇÕES Hepatotoxicidade potencialmente grave: evitar doença
-hepática, outros hepatotóxicos e álcool. Contraindicado insuficiência renal grave/úlcera ou
-sangramento; suspender com anorexia, vômito persistente, urina escura/icterícia.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 41)
-Tratamento de dor inflamatória aguda e febre (contraindicado estritamente abaixo de 12 anos).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Aché - Nisulid: bula profissional (uploads.consultaremedios.com.br)
-[S2] EMA - revisão de segurança da nimesulida (ema.europa.eu)
-FICHA 317 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-329
+APRESENTAÇÃO BRASILEIRA — IDENTIFICAR PRODUTO E FORMA
+Nisulid Aché (1.0573.0301): comprimido para suspensão oral de 100 mg, em embalagens de 4 ou 12 comprimidos nas bulas consultadas. A lista da Anvisa identifica essa forma como referência. O cadastro aberto inclui linhas com situações distintas; isso não confirma a situação de cada embalagem nem a disponibilidade. Aché lista as gotas da marca entre as descontinuações definitivas e publicou comunicado distinto sobre seu genérico. Não generalizar para outros fabricantes. [S1–S6]
+IDADE E INDICAÇÃO — BULA BRASILEIRA
+A apresentação foi rotulada para adultos e pacientes pediátricos acima de 12 anos e contraindicada para menores de 12. A diferença de redação não autoriza automaticamente uso aos 12 anos exatos. Embora a bula descreva atividade antipirética, febre isolada não é indicação e a bula do paciente orienta não usar em adolescentes com sintomas de infecção viral. Não usar como antitérmico pediátrico de rotina. [S1–S2]
+CONTEXTO REGULATÓRIO EUROPEU
+Para formulações sistêmicas, a decisão europeia de 2012 restringe o uso à segunda linha em dor aguda e dismenorreia primária, com duração máxima de 15 dias pelo risco hepático. Não é uma autorização da Anvisa nem define um teto brasileiro ou um esquema pediátrico universal. [S7]
+MONITORIZAÇÃO E PRECAUÇÕES
+Rever doença hepática, reação hepática prévia à nimesulida, hipersensibilidade a AINEs, úlcera ou sangramento gastrointestinal, coagulopatia grave e insuficiência renal ou cardíaca grave. Não combinar rotineiramente com outros AINEs. Sinais de lesão hepática (por exemplo icterícia, urina escura ou náusea persistente) ou sangramento exigem interrupção e avaliação médica. [S1–S2,S7]
+STATUS
+Consulta documental. Não se aplica aqui a faixa pediátrica genérica da ficha histórica. Sem cálculo, conversão em gotas, fracionamento nem prescrição automática. Não confundir comprimido para suspensão com uma suspensão oral comercial de concentração fixa.
+FONTES DO ESQUEMA • REFERÊNCIAS OFICIAIS • 06/12/2026
+[S1] Aché, bula profissional de Nisulid 100 mg comprimido para suspensão — https://www.ache.com.br/wp-content/uploads/Nisulid-com-sus_BU05_VPS_768-3.pdf
+[S2] Aché, bula do paciente de Nisulid 100 mg comprimido para suspensão — https://www.ache.com.br/produto/sob-prescricao/nisulid-dispersivel/
+[S3] Anvisa, lista de medicamentos de referência, p. 30 — https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf#page=30
+[S4] Anvisa, cadastro aberto de medicamentos, registro 105730301 — https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S5] Aché, lista de descontinuações definitivas, Nisulid gotas — https://www.ache.com.br/produtos/produtos-em-fase-de-descontinuacao/descontinuacao-definitiva/
+[S6] Aché, descontinuação do genérico nimesulida, 100 mg e 50 mg/mL — https://www.ache.com.br/descontinuacao-definitiva/nimesulida-100-mg-comprimidos-e-50mg-ml-suspensao-oral/
+[S7] EMA, revisão de segurança de nimesulida sistêmica, decisão europeia de 2012 — https://www.ema.europa.eu/en/medicines/human/referrals/nimesulide-1
+FICHA 317 / 498 • REFERÊNCIAS • 06/12/2026
 ```
 
 
