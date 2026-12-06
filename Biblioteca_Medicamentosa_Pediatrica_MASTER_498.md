@@ -13364,40 +13364,23 @@ FICHA 314 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 
 ```text
 315. Neostigmina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Reversão de
-bloqueio
-neuromuscular não
-despolarizante
-RN/crianças/adolescent
-es
-Neostigmina 0,03-0,07 mg/kg EV lenta, máximo total 0,07 mg/kg OU
-5 mg, o menor. Administrar apenas com recuperação espontânea
-apropriada e monitorização de bloqueio; associar atropina 0,02
-mg/kg ou glicopirrolato em dose correspondente. Dose única de
-reversão. [S1, S2]
-Miastenia gravis -
-tratamento
-sintomático
-Crianças
-0,01-0,04 mg/kg/dose EV/IM/SC a cada 2-4 h segundo força
-muscular/respiração; EV em ≥1 min. Tratamento continuado
-titulado, com avaliação de anticolinérgico para efeitos muscarínicos.
-[S2]
-Não usar dose de reversão como manutenção; distinguir crise
-miastênica de colinérgica.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar FC, secreções, FR e força. Evitar obstrução
-intestinal/urinária, bradicardia importante; depuração prolongada na insuficiência renal. Reversão
-inadequada pode causar fraqueza/paralisia.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 41)
-Reversão do bloqueio neuromuscular não despolarizante; tratamento sintomático da miastenia gravis.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] IWK - neostigmine (dir.iwk.nshealth.ca)
-[S2] AEP/Pediamécum - neostigmina (aeped.es)
-FICHA 315 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-327
+APRESENTAÇÃO BRASILEIRA — METILSULFATO DE NEOSTIGMINA
+Blau Farmacêutica: solução injetável 0,5 mg/mL, ampola de 1 mL (0,5 mg do metilsulfato por ampola; não equivale a 0,5 mg de neostigmina base). A bula identifica vias IV, IM e SC; a via depende da indicação. Registro 1.1637.0134 ativo no cadastro Anvisa consultado em 06/12/2026; não confirma vigência de todas as embalagens nem disponibilidade. [S1–S3]
+REVERSÃO ANESTÉSICA — BLOQUEIO NÃO DESPOLARIZANTE
+Contexto monitorizado, com recuperação espontânea suficiente e avaliação da profundidade residual, do bloqueador utilizado e da necessidade de antimuscarínico. Não usar para antagonizar um bloqueador despolarizante, como suxametônio. A bula de referência não permite transpor uma faixa absoluta para um esquema neonatal ou pediátrico por kg. Não extrapolar parâmetros da diretriz anestésica para recém-nascidos. [S1,S4]
+MIASTENIA GRAVIS — CONTEXTO DISTINTO
+Não utilizar o esquema de reversão anestésica para manutenção ou crise. Não intercambiar neostigmina com piridostigmina. Fraqueza e comprometimento respiratório exigem avaliação especializada, incluindo distinção entre crise miastênica e colinérgica. O PCDT brasileiro orienta a avaliação terapêutica da miastenia. [S1,S5]
+MONITORIZAÇÃO E PRECAUÇÕES
+Hipersensibilidade e obstrução mecânica intestinal ou urinária. Bradicardia, asma e disfunção renal exigem avaliação individual. A bula do paciente diverge entre suas próprias seções sobre gestação e lactação e da redação de precaução da bula profissional; não interpretar como autorização de uso. [S1,S2]
+STATUS
+Consulta documental. Sem esquema de dose automática nem generalização para neonatos. O esquema histórico de 13/09/2026 permanece no histórico de versões, não como recomendação vigente.
+FONTES DO ESQUEMA • REFERÊNCIAS OFICIAIS • 06/12/2026
+[S1] Blau, bula profissional, identificação e §§1,4–6,8–10 — https://www.blau.com/media/leaflet/c5a30b31-9b8d-4e05-8f4c-71553539f3c9-df815de4-9c6f-4283-ac32-b2ed46e6966e/Bula_P_nFR5M3S.pdf
+[S2] Blau, bula do paciente, identificação e §§3–4 — https://www.blau.com/media/leaflet/c5a30b31-9b8d-4e05-8f4c-71553539f3c9-df815de4-9c6f-4283-ac32-b2ed46e6966e/Bula_P_MlrknLD.pdf
+[S3] Anvisa, cadastro aberto, registro 116370134, processo 25351566528201126 — https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S4] ASA 2023, monitorização e antagonismo do bloqueio neuromuscular, contexto perioperatório — https://pubmed.ncbi.nlm.nih.gov/36520073/
+[S5] Ministério da Saúde, PCDT Miastenia Gravis — https://www.gov.br/saude/pt-br/assuntos/pcdt/m/miastenia-gravis/view
+FICHA 315 / 498 • REFERÊNCIAS • 06/12/2026
 ```
 
 
