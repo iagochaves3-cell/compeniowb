@@ -13279,54 +13279,34 @@ FICHA 310 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 ## Ficha 311: Naloxona — página 323
 
 ```text
-311. Naloxona
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Depressão
-respiratória/coma
-por intoxicação
-opioide
-Crianças
-Naloxona 0,1 mg/kg EV/IO, máximo 2 mg/dose; repetir a cada 2-3
-min até ventilação adequada. Alternativa titulada: 0,01 mg/kg
-inicialmente, escalando para 0,1 mg/kg se resposta insuficiente. IM
-se sem acesso. Se sem resposta após total 10 mg, reavaliar
-causa/coingestões. [S1]
-Ventilar imediatamente; não aguardar efeito da naloxona.
-Depressão
-respiratória em
-paciente dependent
-e/tolerante ou
-analgesia
-terapêutica
-Crianças monitoradas
-Reversão parcial: 0,001 mg/kg EV (1 mcg/kg) a cada 2-3 min,
-titulando à respiração; se quadro grave, escalar. Observar por tempo
-compatível com opioide causal e repetir se ressedação. [S2]
-Infusão contínua pode ser necessária em opioide de longa ação;
-calcular segundo bolus eficaz e toxicologia.
-Intoxicação opioide
-com recorrência
-após bolus
-Crianças monitoradas
-Infusão EV inicial: 2/3 da dose cumulativa de bolus que restaurou a
-ventilação, em mg, POR HORA; titular à ventilação. Diluir 2 mg em
-SF 0,9% q.s.p. 20 mL = 0,1 mg/mL. Taxa mL/h = dose mg/h ÷ 0,1.
-Manter enquanto houver risco de recorrência; reduzir gradualmente
-conforme resposta. [S3]
-Pode exigir bolus adicional. Observar 4-6 h após suspensão,
-prolongando conforme opioide e avaliação toxicológica.
-MONITORIZAÇÃO E PRECAUÇÕES Antagonismo dura menos que muitos opioides. Risco de
-abstinência abrupta e dor intensa. Não usar de rotina na reanimação neonatal nem em RN de mãe
-dependente; prioridade é ventilação.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 41)
-Reversão da depressão respiratória aguda e coma por superdose ou intoxicação exógena por opioides.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - naloxona (aeped.es)
-[S2] IWK - naloxone (dir.iwk.nshealth.ca)
-[S3] Atlantic Canada Poison Centre - naloxona pediátrica (atlanticcanadapoisoncentre.ca)
-FICHA 311 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+FICHA 311 — NALOXONA
+Cloridrato de naloxona • antagonista opioide • referência para uso profissional
+Revisão documental em 06/12/2026. Sem cálculo automático, repetição programada ou prescrição. Intoxicação aguda, reversão pós-operatória e reanimação ao nascimento não compartilham o mesmo protocolo.
+
+APRESENTAÇÕES
+Brasil: Narcan (Cristália), registro 1.0298.0283, solução injetável 0,4 mg/mL de cloridrato de naloxona, ampola de 1 mL, vias IV, IM e SC. Cada ampola contém 0,4 mg de cloridrato, não 4 mg. As bulas da Cristália consultadas listam caixas de 10 e 25; o ato regulatório também lista caixas de 36 e 100, sem confirmar disponibilidade comercial. A retificação publicada em 18/02/2026 corrigiu a validade para 24 meses, coerente com a bula profissional consultada. Verificar lote e rótulo. Outras marcas não foram homologadas por analogia.
+Estados Unidos: o spray nasal Narcan documentado pela FDA contém 4 mg por dispositivo de 0,1 mL. Não equivale à ampola brasileira, não valida seu uso por via nasal e não confirma registro ou disponibilidade brasileira do spray.
+
+INDICAÇÕES DO PDF-BASE
+Intoxicação aguda por opioide suspeita ou confirmada, sobretudo com depressão respiratória: restabelecer ventilação e acionar atendimento de emergência sem atraso. Segundo a AHA 2025 para crianças e adultos, na parada respiratória com pulso definido a naloxona é adjuvante ao suporte ventilatório. Na parada cardíaca, não interromper nem atrasar RCP para administrá-la. Não reverte depressão por sedativos não opioides.
+A seção pediátrica da VPS apresenta 0,1 mg/kg IV para até 20 kg ou idade menor de 5 anos, e 2 mg para peso acima de 20 kg ou idade acima de 5 anos. Há sobreposição se peso e idade apontam para ramos opostos; a redação etária também não inclui exatamente 5 anos. Não resolver esse cruzamento por precedência automática. A dose subsequente descrita nessa VPS não deve virar regra universal de repetição: reconciliar indicação, produto, resposta ventilatória e protocolo toxicológico.
+Reversão pós-operatória: titulação IV monitorizada para ventilação adequada, com atenção à reversão da analgesia e a efeitos de reversão abrupta. Não aplicar o esquema de intoxicação como padrão.
+Sala de parto: embora a bula descreva depressão respiratória relacionada a opioides maternos, as diretrizes SBP 2026 para RN com menos de 34 semanas e com 34 semanas ou mais não recomendam naloxona na reanimação ao nascimento. Priorizar ventilação conforme o programa neonatal. Não extrapolar o algoritmo AHA de intoxicação para esse cenário.
+
+PREPARO E CONVERSÕES
+A ampola já é solução, não requer reconstituição. 0,4 mg/mL = 400 mcg/mL. Na seção de infusão, a bula profissional cita 2 mg e 500 mL de diluente e informa 4 mcg/mL nominais. A alíquota de 2 mg corresponde a 5 mL do produto. A concentração exata de 4 mcg/mL pressupõe 500 mL finais; ao acrescentar 5 mL a 500 mL já medidos, obtêm-se 505 mL teóricos e cerca de 3,96 mcg/mL, antes de considerar sobre-enchimento. Esta é uma conferência dimensional, não uma bolsa padrão pediátrica. Confirmar diluente, volume final, concentração, fotoproteção, estabilidade e via com a farmácia hospitalar; não calcular taxa sem esses dados e sem ordem específica.
+
+MONITORIZAÇÃO E PRECAUÇÕES
+Após resposta, manter observação em serviço de saúde pelo risco de nova depressão respiratória, sobretudo com opioides de ação prolongada. A AHA não identifica tempo mínimo seguro universal para crianças: confirmar estabilidade ventilatória, estado de consciência e sinais vitais e avaliar substância e coingestões. Hipersensibilidade aos componentes é contraindicação da bula. Dependência física e exposição materna crônica aumentam o risco de abstinência precipitada; não usar resposta à naloxona como único critério diagnóstico ou de alta.
+
+FONTES DO ESQUEMA
+Cristália — bula profissional Narcan, aprovada em 01/06/2026, seções 1, 4–8: https://www.cristalia.com.br/produto/128/bula-profissional
+Cristália — bula do paciente Narcan, identidade, vias e advertências: https://www.cristalia.com.br/produto/128/bula-paciente
+Anvisa — retificação da RE 3.024/2025, publicada em 18/02/2026: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9387&cod_modulo=630&link=S&numeroAto=00003024&orgao=RE%2FGGMED%2FANVISA%2FMS&seqAto=RET&tipo=RES&valorAno=2025
+PRN-SBP 2026 — reanimação ao nascimento, RN ≥34 semanas, seção 10: https://doi.org/10.25060/PRN-SBP-2026-1
+PRN-SBP 2026 — reanimação ao nascimento, RN <34 semanas, seção 11: https://www.sbp.com.br/wp-content/uploads/2026/06/PRN-SBP-Diretrizes-2026-Reanimacao-RN-menor-34-semanas-12junho2026.pdf
+AHA 2025 — circunstâncias especiais de reanimação, intoxicação por opioides e observação após resposta: https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/
+FDA — Narcan Nasal Spray, Drug Facts, produto dos Estados Unidos: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208411Orig1s010lbl.pdf
 323
 ```
 
