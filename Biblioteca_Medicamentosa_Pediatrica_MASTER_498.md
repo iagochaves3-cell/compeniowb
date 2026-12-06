@@ -13084,35 +13084,28 @@ FICHA 305 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 
 ```text
 306. Mometasona
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Rinite alérgica - trat
-amento/profilaxia
-≥3 anos na fonte
-regulatória consultada
-Spray 50 mcg/jato: 3-11 anos 1 jato/narina 24/24 h (100 mcg/dia).
-≥12 anos 2 jatos/narina 24/24 h (200 mcg/dia); após controle 1
-jato/narina/dia; refratária até 4 jatos/narina/dia (400 mcg/dia). Uso
-diário durante exposição; em sazonalidade previsível iniciar antes da
-exposição. [S1]
-Dermatite
-atópica/outras
-dermatoses
-inflamatórias
-≥2 anos
-Mometasona creme 0,1%: camada fina na área afetada 1 vez/dia;
-em crianças, limitar a 5 dias pela bula consultada e reavaliar. Não há
-dose sistêmica por kg para aplicação tópica. [S2]
-MONITORIZAÇÃO E PRECAUÇÕES Não usar corticoide cutâneo em micose/impetigo não tratados
-nem sob fralda/oclusão. Vigiar atrofia e supressão adrenal em área extensa. Nasal: epistaxe, técnica
-afastada do septo e crescimento no uso longo.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 40)
-Tratamento e profilaxia da rinite alérgica; dermatites atópicas e eczema cutâneo.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] Bula regulatória Nasonex (medicines.org.uk)
-[S2] Bula regulatória Elocon creme (medicines.org.uk)
-FICHA 306 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+IDENTIFICAÇÃO E VIAS • NÃO INTERCAMBIÁVEIS
+Furoato de mometasona: spray nasal dosimetrado e formulações dermatológicas são produtos diferentes. Nasonex (Organon, 1.0029.0217) fornece 50 mcg de furoato por acionamento; creme ou pomada Topison (Libbs, 1.0033.0114) contém 1 mg por g, equivalente a 0,1% m/m. A potência dermatológica não se deduz da concentração; considere o veículo e a classificação da fonte. Não converter entre aplicações cutâneas e jatos, nem calcular por peso. Sem cálculo automático ou prescrição nesta ficha. [S1–S6]
+RINITE ALÉRGICA • NASONEX BRASILEIRO
+Tratamento dos sintomas sazonais ou perenes: a seção de indicações da VPS consultada explicita uso a partir de 2 anos; a capa usa a expressão “acima de 2 anos” e a seção de contraindicações exclui menores de 2 anos. De 2 a 11 anos: 1 acionamento de 50 mcg por narina uma vez ao dia, total de 100 mcg/dia, com auxílio de adulto. A faixa adolescente habitual é 2 acionamentos por narina uma vez ao dia, total de 200 mcg/dia. Profilaxia sazonal é uma indicação separada, a partir de 12 anos, e não se estende às crianças de 2 a 11 anos pelo simples fato de o tratamento ser autorizado. [S1–S2]
+A VPS descreve uso complementar a antibióticos para rinossinusite aguda em adultos e adolescentes, com diferença de redação no limite de 12 anos entre indicações e posologia; conferir o produto e o contexto em vez de extrapolar o esquema de rinite. O item separado de rinossinusite aguda usa “acima de 12 anos”; pólipos nasais, “acima de 18 anos”. Não usar como tratamento isolado de infecção bacteriana ou alívio imediato. Avaliar epistaxe, técnica longe do septo, cirurgia ou trauma nasal recente antes de cicatrizar e crescimento em tratamento prolongado. Cerca de 100 mg de suspensão por acionamento não são 100 mg de fármaco. [S1–S2]
+DERMATITE ATÓPICA • VIA CUTÂNEA
+O PCDT nacional inclui furoato de mometasona 1 mg/g em creme ou pomada: camada fina sobre a área afetada uma vez ao dia. O quadro de elegibilidade explicita “maiores de 2 anos”; o texto clínico também usa “a partir de 2 anos”. As bulas ao paciente Topison (creme e pomada, aprovadas em 31/07/2026) usam “acima de 2” na identificação e contraindicam menores de 2 anos. No limiar exato, conferir apresentação e regra aplicável; não arredondar a idade. As bulas Topison orientam o menor tempo possível e limite de quatro semanas para esse produto, não um curso padrão pediátrico. O limite estrangeiro anterior de cinco dias não é regra universal brasileira. [S3–S5]
+Evitar oclusão rotineira, inclusive sob fralda, e uso indiscriminado em área extensa ou região periocular. Falta de resposta inicial ou lesão com suspeita de infecção requer reavaliação; não mascarar infecção com corticoide. Monitorar atrofia, reações locais e sinais de exposição sistêmica com áreas extensas, oclusão ou duração prolongada. O creme EMS 1 mg/g tem bula própria e não herda automaticamente o limite do Topison. [S3–S5, S7]
+SITUAÇÃO REGULATÓRIA • EXTRAÇÃO ANVISA DE 04/12/2026
+Nasonex Organon e creme genérico EMS 1.0235.0790 constam com DE no campo de situação das apresentações do recorte. Topison Libbs consta com CA e DE no mesmo registro: verificar a embalagem exata, sem considerar válidas todas as apresentações históricas. Elocom Hypera 1.7287.0481 consta com CA no recorte e não foi adotado como alternativa ativa. A extração não comprova estoque. Foram consultadas as duas bulas do Nasonex; para Topison, as VPs de 2026 e o PCDT fundamentam o texto; não foi recuperada a VPS correspondente à revisão de 2026. Nenhuma forma pulmonar ou associação foi equiparada a estas apresentações. [S1–S8]
+INDICAÇÕES DO PDF-BASE (registro documental)
+Rinite alérgica, dermatite atópica e eczema cutâneo. As indicações e limites antigos foram separados por produto, população e finalidade.
+FONTES DO ESQUEMA • CONSULTA EM 06/12/2026
+[S1] Organon, VPS Nasonex, aprovada em 28/04/2026, §§ 1, 4–5 e 8: https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/nasonex_bula_profissional.pdf
+[S2] Organon, VP Nasonex: https://organon.com/brazil/wp-content/uploads/sites/33/2023/06/nasonex_bula_paciente.pdf
+[S3] Libbs, VP Topison creme, TOPI v.14-26: https://www.libbs.com.br/wp-content/uploads/2015/12/Bula-Paciente_Topison-Creme.pdf
+[S4] Libbs, VP Topison pomada, TOPI v.13-26: https://www.libbs.com.br/wp-content/uploads/2015/12/Bula-Paciente_Topison-Pomada.pdf
+[S5] Ministério da Saúde, PCDT Dermatite Atópica, Portaria Conjunta 28/2025, §§ 4, 6.2 e 6.3: https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-da-dermatite-atopica/@@display-file/file
+[S6] Anvisa, extração do Sistema de Consultas: https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV
+[S7] EMS, VP do creme dermatológico, acessada pelo link do titular: https://www.sara.com.br/bula-do-paciente-furoato-de-mometasona-1mgg-creme-dermatologico-com-20g-ems/7896004715537/pdf
+[S8] Libbs, apresentação e bulas por formulação: https://www.libbs.com.br/nossos-produtos/topisonpomada-creme/
+FICHA 306 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 318
 ```
 
