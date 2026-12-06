@@ -13215,51 +13215,34 @@ FICHA 307 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 
 ```text
 308. Morfina
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Dor aguda intensa -
-trauma, queimadura,
-crise falciforme
-Crianças sem
-tolerância prévia a
-opioide
-VO (off label <2 anos): <6 meses 0,1 mg/kg/dose 4/4 h; ≥6 meses 0,2 mg/kg/dose
-3/3-4/4 h, titular na faixa 0,2-0,5 mg/kg, máximo inicial 10 mg/dose.
-EV (off label; bula Dimorf EV só adulto, contraindicada <18 anos): <6 meses 0,05 mg/kg 4/4 h; ≥6 meses 0,05-0,1 mg/kg 3/3-4/4 h,
-faixa até 0,2 mg/kg, máximo inicial 2 mg/dose; EV lento (≥5 min), diluído. Reavaliar após cada
-dose; reduzir/suspender conforme dor. [S1]
-Dor intensa - infusão
-contínua em UTI
->1 mês, equipe de
-dor/UTI
-Após dose de carga apropriada, iniciar 0,02 mg/kg/HORA EV; titular
-0,01 mg/kg/h a cada 2-4 h, faixa usual 0,01-0,04 mg/kg/h. Doses
-maiores requerem tolerância/indicação específica. Revisão diária e
-desmame após uso prolongado. [S1]
-Dor
-oncológica/cuidados
-paliativos
-Crianças
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Titular morfina de liberação imediata à analgesia e efeitos adversos;
-pacientes tolerantes podem precisar doses maiores que iniciais
-acima. Após dose diária estável, formulação prolongada (off label: bula BR só para adultos, contraindicada <18 anos; engolir com líquido; se houver dificuldade, a bula admite abrir a cápsula e misturar os microgrânulos a alimento pastoso, sem mastigar, quebrar nem triturar) pode usar
-0,2-0,8 mg/kg/dose 12/12 h como faixa inicial descrita, com ajustes
-30-50%; não há teto universal em paciente tolerante. [S2]
-Não iniciar automaticamente dose alta de liberação prolongada em
-criança sem tolerância; plano de resgate individual.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar FR, sedação, PA, náuseas/constipação; suporte e
-naloxona disponíveis. Insuficiência renal acumula metabólitos ativos: reduzir/espaciar ou escolher
-alternativa. Contraindicada em hipersensibilidade, depressão respiratória significativa em paciente não intubado, íleo paralítico ou obstrução intestinal; evitar/cautela em HIC e TCE (a bula BR contraindica) e em hipotensão/choque; oximetria em lactentes <6 meses e durante infusão contínua ou se alto risco de depressão respiratória. Não confundir mg com mcg nem EV com VO.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 40)
-Analgesia opioide para dor intensa aguda (trauma, queimaduras, crise falciforme), dor oncológica e
-cuidados paliativos pediátricos.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] IWK - morphine (dir.iwk.nshealth.ca)
-[S2] AEP/Pediamécum - morfina (aeped.es)
-FICHA 308 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+REVISÃO DOCUMENTAL • BRASIL • 06/12/2026
+IDENTIFICAÇÃO E CONTROLE ESPECIAL
+Opioide de alto risco. A morfina figura na Lista A1; a dispensação ambulatorial segue o receituário controlado aplicável. O catálogo não emite receita. Dimorf (Cristália): o registro 1.0298.0097 agrupa formas diferentes; o registro 1.0298.0363 identifica as apresentações injetáveis de menor concentração no cadastro, e Dimorf Bolsa tem registro próprio 1.0298.0605. O cadastro consultado contém situações de apresentações distintas. Conferir a embalagem, a via e a situação da apresentação exata; registro do produto não comprova estoque nem equivalência.
+APRESENTAÇÃO ORAL — DIMORF GOTAS 10 mg/mL
+Frasco de 60 mL com conta-gotas graduado. Cada mL contém 10 mg de sulfato de morfina pentaidratado, declarados como equivalentes a 8,81 mg de sulfato de morfina na bula; o segundo valor não é massa de morfina base. O fabricante informa 32 gotas/mL para este produto. Não transportar esse fator para outra apresentação ou conta-gotas. Não usar solução oral por via parenteral.
+INDICAÇÃO E LIMITES DA BULA ORAL
+A bula R_0097_03, aprovada em 25/02/2026, identifica uso oral adulto e pediátrico para alívio de dor intensa aguda e crônica. A orientação pediátrica é individualizar por intensidade, idade e peso e utilizar medida calibrada para reduzir risco de superdose até 6 anos. A mesma bula registra que segurança e eficácia pediátricas não estão definitivamente estabelecidas e alerta para maior suscetibilidade respiratória até 2 anos. Isso não define idade mínima universal, esquema neonatal ou autorização para copiar a dose de adultos.
+INJETÁVEIS — CONFERIR A VIA NA BULA DA AMPOLA
+Dimorf 1 e 10 mg/mL: soluções distintas, com diferença de dez vezes na concentração nominal. A bula R_0097_06 (05/08/2026) identifica uso adulto e distingue administração intravenosa, intramuscular, epidural e intratecal, conforme a apresentação e o contexto. Dimorf 0,1 e 0,2 mg/mL: ampola de 1 mL; a bula R_0097_0363_04-1 (27/05/2026) identifica uso adulto por via intravenosa, intratecal e epidural, sem listar via intramuscular. Uma via descrita na bula não autoriza intercâmbio entre ampolas. Uso neuraxial exige produto apropriado, equipe habilitada, monitorização e capacidade de resgate. A indicação do injetável não deriva da bula das gotas. Em pediatria, os produtos rotulados para adultos não recebem classificação brasileira on-label por extrapolação.
+OUTRAS FORMAS — NÃO INTERCAMBIÁVEIS
+O fabricante documenta comprimidos de 10 e 30 mg e cápsulas de liberação prolongada Dimorf LC de 30, 60 e 100 mg, rotulados para adultos nas bulas consultadas. O fabricante também diferencia a solução pronta para infusão Dimorf Bolsa 1 mg/mL, 100 mL. Não substituir apresentações, aplicar o fator de gotas, calcular equivalência automática por via ou iniciar esquema de liberação prolongada a partir de uma dose aguda.
+CONTEXTO CLÍNICO PEDIÁTRICO
+Dor intensa aguda por trauma, queimadura ou crise falciforme e dor oncológica/paliativa são contextos distintos da ficha histórica; a seleção, a idade, a via e a necessidade de monitorização dependem de protocolo específico. Para dor crônica pediátrica, a OMS admite considerar morfina em cuidados de fim de vida ou em condições limitantes da vida sob governança de opioides; não é recomendação ampla para dor crônica, nem valida um esquema neonatal, perioperatório, em bolus ou de infusão.
+MONITORIZAÇÃO E PRECAUÇÕES
+Olhar nível de consciência, ventilação e frequência respiratória, oxigenação, pressão e resposta analgésica. Benzodiazepínicos ou outros depressores do SNC aumentam risco de sedação profunda e depressão respiratória. Rever disfunção renal/hepática e exposição prévia; metabólitos ativos podem acumular na disfunção renal. Confirmar contraindicações na bula da apresentação. Em contexto monitorado, garantir avaliação e capacidade de suporte ventilatório e reversão conforme protocolo. Manter longe de crianças; suspeita de exposição acidental ou depressão respiratória exige atendimento de emergência.
+LIMITES DO CATÁLOGO
+Sem cálculo automático, conversão equianalgésica, preparação de infusão, dose neonatal ou receituário a partir desta ficha. Os esquemas históricos de faixas, doses de carga, velocidades e liberação prolongada ficam preservados no histórico de versões, sem serem promovidos a recomendações vigentes.
+FONTES DO ESQUEMA • ACESSO EM 06/12/2026
+[S1] Cristália, solução oral: bula profissional, identificação, §§ 1, 5 e 8. https://www.cristalia.com.br/index.php/produto/82/bula-profissional
+[S2] Cristália, solução oral: página do titular; o botão de bula do paciente retornou a versão profissional nesta consulta. https://www.cristalia.com.br/produto/solucao-oral-10-mgml
+[S3] Cristália, bulas profissionais consolidadas, seções distintas por apresentação. https://www.cristalia.com.br/produto/83/bula-profissional
+[S4] Cristália, 1 e 10 mg/mL: bula do paciente. https://cristalia.com.br/produto/81/bula-paciente
+[S5] Cristália, 0,1 e 0,2 mg/mL: bula do paciente. https://www.cristalia.com.br/produto/80/bula-paciente
+[S6] Cristália, solução em bolsa, apresentação e composição. https://www.cristalia.com.br/produto/dimorf-bolsa_dimorf-bolsa-1-mgml-solucao-para-infusao
+[S7] Anvisa, dados abertos de medicamentos, registros Cristália. https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S8] Anvisa, controle especial e Anexo da Portaria 344/98; RDC 1.036/2026, Lista A1. https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/lista-substancias
+[S9] OMS, Guidelines on the management of chronic pain in children, 2020; escopo e recomendação de opioides. https://www.who.int/publications-detail-redirect/9789240017870
+FICHA 308 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 320
 ```
 
