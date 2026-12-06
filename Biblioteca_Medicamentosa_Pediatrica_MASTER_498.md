@@ -13531,62 +13531,27 @@ FICHA 319 / 498 • REFERÊNCIAS • 06/12/2026
 
 ```text
 320. Nitazoxanida
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Giardíase;
-criptosporidiose em
-imunocompetente;
-helmintíases
-sensíveis
-≥1 ano
-VO com alimento por 3 dias: 1-3 anos 100 mg 12/12 h; 4-11 anos
-200 mg 12/12 h; ≥12 anos 500 mg 12/12 h. Helmintos
-documentados na monografia: Ascaris e Hymenolepis nana. Fasciola
-hepatica exige 7 dias. [S1]
-Não generalizar 3 dias para qualquer helminto; imunodeficiência
-pode alterar resposta.
-Gastroenterite por
-rotavírus ou
-norovírus
-≥1 ano; indicação da
-bula brasileira
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-VO com alimentos: 1-11 anos 7,5 mg/kg/dose 12/12 h por 3 dias;
-≥12 anos 500 mg 12/12 h por 3 dias. Não generalizar para todos os
-vírus nem tratar todo quadro de diarreia com nitazoxanida. [S2]
-Registro da bula brasileira; evidência limitada para benefício
-rotineiro. Reidratação continua essencial.
-Giardíase,
-helmintíases
-sensíveis e
-criptosporidiose -
-alternativa brasileira
-≥1 ano
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-VO: 1-11 anos 7,5 mg/kg/dose 12/12 h; ≥12 anos 500 mg 12/12 h.
-Usualmente 3 dias. Na criptosporidiose com imunodepressão: bula
-indica 14 dias se CD 4 >50 células/mm³; se <50, ao menos 8
-semanas ou até resolução/negativação, sob infectologia. Em ≥12
-anos com imunodepressão, bula admite 500-1000 mg 12/12 h. [S2]
-Bula cita Enterobius, Ascaris, Strongyloides, ancilostomídeos,
-Trichuris, Taenia e Hymenolepis; não é primeira escolha universal.
-Imunodepressão: eficácia depende de recuperação imune; CD 4 =50
-exige decisão especializada.
-MONITORIZAÇÃO E PRECAUÇÕES <1 ano: contraindicado na bula brasileira; doença
-renal/hepática também contraindica esse produto. Usar suspensão e peso correto em <12 anos.
-Esquema ponderal brasileiro e faixas etárias internacionais são alternativas; não somar. Pode alterar
-a cor da urina.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 42)
-Tratamento de parasitoses intestinais por protozoários (*Giardia lamblia*, *Cryptosporidium*) e helmintos,
-além de gastroenterites virais.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - nitazoxanida (aeped.es)
-[S2] Farmoquímica - bula profissional Annita, aprovada em 2021 (cópia pública) (uploads.consultaremedios.com.br)
-FICHA 320 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
-332
+APRESENTAÇÕES ORAIS — ANNITA, FARMOQUÍMICA
+Registro 1.0390.0173. Separar comprimido revestido de 500 mg por unidade e pó para suspensão de 20 mg/mL somente após reconstituição. A suspensão é descrita em frascos com volume final de 45 mL ou 100 mL; volume final não é a quantidade de água a acrescentar. O recorte Anvisa tem linhas com situações distintas; não confirma status de todas as apresentações ou disponibilidade. Conferir rótulo, seringa dosadora e instruções de preparo. Não aplicar estas especificações a produtos de outros fabricantes. [S1–S3]
+FAIXA ETÁRIA E SEGURANÇA — POR APRESENTAÇÃO
+A bula brasileira descreve a suspensão para crianças acima de 1 ano e contraindica menores de 1 ano; para o comprimido, consta uso pediátrico acima de 12 anos e contraindicação abaixo de 12 anos. Não decidir automaticamente nas idades exatas de 1 e 12 anos a partir dessa redação. Revisar contraindicações do produto, inclusive hipersensibilidade e doença hepática ou renal, e possíveis interações relevantes, particularmente com varfarina ou fenitoína. Após reconstituição, seguir conservação, prazo e técnica do rótulo específico; não extrapolar de outro produto. [S1–S2]
+INFECÇÕES INTESTINAIS — NÃO COMPARTILHAR ESQUEMAS ENTRE AGENTES
+A bula brasileira cita parasitoses específicas, entre elas giardíase, criptosporidíase e determinadas helmintíases; confirmar o agente e a diretriz aplicável. As faixas da referência norte-americana para criptosporidíase em imunocompetentes não constituem esquema comum para giardíase ou helmintíases nem substituem a bula brasileira. Em imunodeficiência, a eficácia não está estabelecida pelo CDC; as tabelas brasileiras estratificadas por CD4 são contexto especializado, não regra clínica automática. Não presumir dose para CD4 igual a um ponto de corte nem reutilizar duração para outro agente. A menção ao complexo E. histolytica/dispar na bula não significa tratar E. dispar isolada; distinguir amebíase verdadeira e doença invasiva. [S1–S2, S4–S5]
+GASTROENTERITE VIRAL — ROTULAGEM NÃO É TRATAMENTO DE ROTINA
+O texto brasileiro inclui rotavírus e norovírus; não extrapolar para toda diarreia aguda, todos os vírus ou diagnóstico apenas presumido. Priorizar avaliação da hidratação e reidratação conforme gravidade. A indicação de bula não transforma o antiparasitário em substituto do suporte hídrico nem em escolha empírica universal. [S1–S2, S6–S7]
+MONITORIZAÇÃO E PRECAUÇÕES
+Não usar esta ficha para definir primeira linha, duração ou dispensação automaticamente. Preserva consulta documental sem cálculo de dose ou conversão operacional. Consulte bula vigente da apresentação e protocolo local, particularmente em imunossupressão ou diarreia persistente. [S1–S7]
+INDICAÇÕES DO PDF-BASE (histórico, p. 42)
+A fonte histórica reunia protozoários, helmintos e gastroenterites virais. Nesta revisão os contextos ficam separados; não usar as faixas etárias de uma indicação para as outras.
+FONTES DO ESQUEMA • REFERÊNCIAS • 06/12/2026
+[S1] Farmoquímica, Annita, bulas do paciente aprovadas em 18/11/2025, texto do titular hospedado no Bula e Preço — https://www.bulaepreco.com.br/bula/annita
+[S2] Farmoquímica, Annita, bula profissional AR120524, texto do titular em cópia pública (versão de 2024, não afirmar que é a mais recente) — https://bulasderemedios.com.br/nitazoxanida
+[S3] Anvisa, cadastro aberto de produtos, registro 103900173 — https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S4] CDC, Clinical Care of Crypto — https://www.cdc.gov/cryptosporidium/hcp/clinical-care/index.html
+[S5] CDC, Amebiasis: diagnóstico e distinção de E. dispar — https://www.cdc.gov/amebiasis/about/index.html
+[S6] Ministério da Saúde, doenças diarreicas agudas e manejo da hidratação — https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dda/
+[S7] OMS, guia de manejo de pneumonia e diarreia na criança — https://www.who.int/publications/i/item/9789240103412
+FICHA 320 / 498 • REFERÊNCIAS • 06/12/2026
 ```
 
 
