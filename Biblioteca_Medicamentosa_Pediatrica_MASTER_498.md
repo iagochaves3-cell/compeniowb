@@ -13116,43 +13116,29 @@ FICHA 306 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 
 ```text
 307. Montelucaste de Sódio
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Asma - manutenção
-≥12 meses na bula
-norte-americana;
-registros internacionais
-diferem
-VO 1 vez/noite: 12 meses-5 anos 4 mg; 6-14 anos 5 mg; ≥15 anos
-10 mg. Manter conforme controle e reavaliar benefício; não substitui
-corticoide inalatório quando indicado. [S1, S2]
-Broncoespasmo
-induzido por
-exercício
-Crianças ≥6 anos
-Dose etária VO: 6-14 anos 5 mg; ≥15 anos 10 mg, pelo menos 2 h
-antes do exercício. Não repetir em 24 h; se já toma diariamente, não
-administrar dose extra pré-exercício. [S2]
-Não é medicamento de resgate.
-Rinite alérgica
-Rinite perene ≥6
-meses; sazonal ≥2
-anos
-VO 1 vez/dia: 6 meses-5 anos 4 mg; 6-14 anos 5 mg; ≥15 anos 10
-mg. Reservar para falha/intolerância de alternativas; manter
-conforme benefício e exposição. Não somar doses de rinite e asma.
-[S2]
-MONITORIZAÇÃO E PRECAUÇÕES Alertar e monitorar alterações do sono, humor, comportamento
-e ideação suicida; suspender e avaliar se surgirem. Não tratar crise asmática aguda com
-montelucaste.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 40)
-Tratamento de manutenção e controle adjuvante da asma persistente; prevenção de broncoconstrição por
-exercício; rinite alérgica.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - montelukast (aeped.es)
-[S2] DailyMed - montelucaste (dailymed.nlm.nih.gov)
-FICHA 307 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+INDICAÇÃO E APRESENTAÇÃO • NÃO É MEDICAMENTO DE RESGATE
+Antagonista do receptor de leucotrienos, via oral. Não trata crise aguda de asma e não substitui abruptamente o corticoide inalatório. Na asma pediátrica, o papel do montelucaste depende de idade, controle, alternativas e grau de evidência; a GINA 2026 prioriza esquemas contendo corticoide inalatório e exige discutir risco neuropsiquiátrico. Sem cálculo por peso ou prescrição automática. [S1, S3, S5]
+BRASIL • SINGULAIR COMPRIMIDOS E GRANULADO EUROFARMA
+Singulair Organon, registro 1.0029.0005, bula profissional aprovada em 05/05/2026: para asma crônica e rinite alérgica no escopo da bula, de 2 a 5 anos: mastigável de 4 mg; de 6 a 14 anos: mastigável de 5 mg; a partir de 15 anos: revestido de 10 mg. Uma dose oral por dia; na asma, à noite. Rinite pode ter o horário ajustado. Não somar duas doses quando coexistirem indicações. Mastigáveis do Singulair contêm aspartame e fenilalanina; verificar fenilcetonúria e excipientes. [S1–S2]
+Granulado Eurofarma, registro 1.0043.1311: sachê com 4 mg de montelucaste, equivalentes a 4,16 mg do sal sódico. A VPS descreve asma a partir de 6 meses até 5 anos, e rinite alérgica somente de 2 a 5 anos no esquema do sachê. Uma unidade oral por dia. A capa usa “acima de 6 meses” e posologia descreve “de 6 meses”; confirme o limite exato em lactentes. Evidência de eficácia em asma abaixo de 2 anos é extrapolada de crianças maiores na bula, não equivale a indicação de rotina para sibilância viral. Não estender ao mastigável nem usar para rinite abaixo de 2 anos por analogia à FDA. [S3–S4]
+Granulado: usar o conteúdo integral; a bula permite administrar diretamente ou usar veículo específico frio ou à temperatura ambiente, conforme instruções do produto. Preparar no momento e usar em até 15 minutos; não guardar e não fracionar. O veículo de 5 mL que a bula admite não transforma o produto em solução comercial de concentração padronizada. Não converter sal e fração ativa como se fossem quantidades adicionais. [S3–S4]
+ALERTA NEUROPSIQUIÁTRICO • CONVERSAR COM A FAMÍLIA
+Revisar benefício e alternativas antes de prescrever e explicar mudanças de sono, humor ou comportamento, inclusive ideação ou comportamento suicida. Se surgirem sintomas novos, orientar interrupção e avaliação médica imediata; risco de autoagressão requer atendimento urgente. A FDA recomenda reservar montelucaste para rinite quando alternativas não funcionam ou não são toleradas; este alerta de uso dos EUA não muda a bula brasileira nem autoriza extrapolação etária. [S1, S3, S5–S7]
+SEPARAÇÃO DE JURISDIÇÃO E REGISTRO
+Nos EUA a bula tem idades distintas para asma, rinite perene, rinite sazonal e broncoconstrição induzida por exercício. Não importar idade, granulado ou dose antes do exercício para a formulação brasileira por equivalência nominal. Na bula brasileira do Singulair, a prevenção de broncoconstrição induzida por exercício integra o contexto de profilaxia/tratamento crônico; não acrescentar dose de resgate ou dose extra ao tratamento diário. [S1, S6–S7]
+Na extração ANVISA de 04/12/2026, Singulair Organon contém CA e DE no mesmo registro, e o granulado Eurofarma consta com DE no campo de situação das apresentações. Conferir apresentação exata; a extração não comprova estoque. [S8]
+INDICAÇÕES DO PDF-BASE (registro documental)
+Asma em manutenção, broncoconstrição induzida por exercício e rinite alérgica. A versão anterior apresentava faixas dos EUA em bloco; esta revisão separa produtos e jurisdições.
+FONTES DO ESQUEMA • CONSULTA EM 06/12/2026
+[S1] Organon, Singulair VPS 05/05/2026, §§ 1, 4–5 e 8: https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/singulair_bula_profissional.pdf
+[S2] Organon, Singulair VP: https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/singulair_bula_paciente.pdf
+[S3] Eurofarma, VPS granulado 4 mg, padrão 27/11/2025, §§ 1, 5, 8–9: https://eurofarma.com.br/produtos/bulas/view/healthcare/pt/bula-montelucaste-de-sodio-sache.html
+[S4] Eurofarma, VP granulado 4 mg: https://eurofarma.com.br/produtos/bulas/view/patient/pt/bula-montelucaste-de-sodio-sache.html
+[S5] GINA, estratégia 2026, asma pediátrica e segurança dos antagonistas de leucotrienos: https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=103
+[S6] FDA, alerta neuropsiquiátrico e restrição para rinite, 2020: https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug
+[S7] FDA, rótulo Singulair dos EUA, seções 1, 2 e 5: https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/20829Orig1s073%2C20830Orig1s075%2C21409Orig1s075lbl.pdf
+[S8] Anvisa, extração do Sistema de Consultas: https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV
+FICHA 307 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 319
 ```
 
