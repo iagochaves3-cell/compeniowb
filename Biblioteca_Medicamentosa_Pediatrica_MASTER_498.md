@@ -13187,48 +13187,28 @@ FICHA 308 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 
 ```text
 309. Moxifloxacino
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Conjuntivite
-bacteriana
-≥1 ano na bula aberta;
-neonatal exige
-avaliação específica
-Colírio 0,5%: 1 gota no(s) olho(s) afetado(s),3 vezes/dia por 7 dias.
-Não injetar e não usar formulação sistêmica como colírio. [S1]
-Infecções
-respiratórias por
-agentes resistentes
-≥3 meses-18 anos;
-excepcional/off-label
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-10 mg/kg/dose VO/EV 24/24 h, máximo 400 mg/dia. EV: solução
-pronta infundida em 60 min. Duração vinculada ao foco, patógeno e
-resposta; uso protegido por infectologia. [S3]
-Reserva para resistência/intolerância sem alternativa; não
-cobrePseudomonas.
-Tuberculose
-drogarresistente
-≥3 meses; equipe de
-TB pediátrica
-10-15 mg/kg/dose VO 24/24 h, máximo 400 mg/dia, pelo período
-definido no regime combinadoMDR/RR. Não usar monoterapia;
-verificar elegibilidade para regimes 6 ou 9 meses ou esquema longo.
-[S3]
-DosePCH 2025; OMS dispõe de tabela por peso/formulação com
-arredondamentos específicos.
-MONITORIZAÇÃO E PRECAUÇÕES Sistema: QT, interação com outros prolongadores QT,
-hepatotoxicidade e tendinopatia. Colírio: higiene de ponta/sem lentes de contato durante infecção.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 40)
-Tratamento de conjuntivite bacteriana (colírio); infecções respiratórias em adultos e tuberculose
-multirresistente (off-label sistêmico).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] DailyMed - moxifloxacino oftálmico (dailymed.nlm.nih.gov)
-[S2] AEP/Pediamécum - moxifloxacino (aeped.es)
-[S3] PCH ChAMP 2025 - moxifloxacino (pch.health.wa.gov.au)
-FICHA 309 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+CONJUNTIVITE BACTERIANA — VIGAMOX® NOVARTIS
+O colírio é exclusivamente oftálmico: frasco de 5 mL, 5,45 mg/mL de cloridrato equivalentes a 5,0 mg/mL de moxifloxacino base (0,5%). O conta-gotas deste produto fornece 26 gotas/mL; não extrapolar para outras marcas nem converter em dose sistêmica. Bulas VPS9 e VP9 aprovadas em 22/10/2025, registro MS 1.0068.1112. No cadastro aberto de 04/12/2026, consta linha ativa da Novartis; a linha histórica Alcon 1.0023.0260 consta inativa. Isso não comprova estoque. [S1–S3]
+Para conjuntivite bacteriana por agente sensível, as bulas descrevem 1 gota por olho afetado, 3 vezes ao dia, durante 7 dias. O cabeçalho, o uso pediátrico da VPS e a VP dizem acima de 1 ano; a seção 1 da VPS menciona de 1 a 18 anos. Exatamente 1 ano: a redação diverge no próprio documento; confirmar com Bulário/titular antes de promover a regra para esse limite. Estudos em menores não tornam o uso neonatal indicado na bula brasileira. [S1–S2]
+NÃO CONFUNDIR OFTÁLMICO COM VO OU EV
+As referências sistêmicas brasileiras consultadas são de adultos: comprimido de 400 mg (exemplo EMS) e infusão Eurofarma 1,6 mg/mL base, bolsa de 250 mL (400 mg base, 436,4 mg de cloridrato, em veículo com glicose). Não intercambiar com as gotas ou associações oftálmicas. O valor de cloridrato por mL da VPS IV é arredondado; a quantidade total rotulada prevalece. A descontinuação de importação informada pela Bayer é do Avalox IV e não comprova ausência de outras marcas nem de comprimidos. [S4–S7]
+TUBERCULOSE DROGARRESISTENTE — DIRETRIZ, NÃO BULA PEDIÁTRICA
+A Nota Informativa 2/2026 do Ministério da Saúde descreve o BPaLM (bedaquilina, pretomanida, linezolida e moxifloxacino) no SUS a partir de 14 anos para casos elegíveis; a decisão depende da confirmação, do perfil de resistência e da equipe/programa de referência. OMS 2026 contextualiza a escolha entre esquemas de acordo com suscetibilidade e gravidade. Não usar monoterapia nem transpor para pneumonia pediátrica ou crianças menores por uma dose em mg/kg. Os esquemas sistêmicos antigos permanecem no histórico, não como orientação atual universal. [S8–S9]
+MONITORIZAÇÃO E PRECAUÇÕES
+Alergia à moxifloxacina, outras quinolonas ou excipientes contraindica o colírio. Não injetar, não encostar o gotejador e evitar lentes de contato durante a infecção. Em recém-nascidos com suspeita de oftalmia gonocócica ou clamidial, avaliação específica e urgente; antibiótico tópico isolado é inadequado. No uso sistêmico, consultar a bula do produto para risco de QT prolongado e interações; não deduzir monitorização sistêmica a partir da bula do colírio. Consulta documental. Sem cálculo automático. [S1–S2,S4–S6,S10–S11]
+FONTES DO ESQUEMA • CONSULTA EM 06/12/2026
+[S1] Novartis: bula profissional Vigamox VPS9 §§1, 4, 5 e 8 https://www.pro.novartis.com/br-pt/sites/pro_novartis_com_br/files/2025-11/Bula-VIGAMOX-Solucao-Oftalmica-Esteril-Medico.pdf
+[S2] Novartis: bula paciente Vigamox VP9 §§1, 3, 4 e 6 https://www.pro.novartis.com/br-pt/sites/pro_novartis_com_br/files/2025-11/Bula-VIGAMOX-Solucao-Oftalmica-Esteril-Paciente.pdf
+[S3] Anvisa: cadastro de medicamentos https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+[S4] EMS: comprimido 400 mg e população https://www.ems.com.br/medicamentos/cloridrato-de-moxifloxacino-2/
+[S5] Eurofarma: bula profissional genérico IV https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-cloridrato-moxifloxacino.pdf
+[S6] Eurofarma: bula paciente genérico IV https://eurofarma.com.br/produtos/bulas/patient/pt/bula-cloridrato-moxifloxacino.pdf
+[S7] Bayer: comunicado específico de descontinuação do Avalox IV https://www.bayer.com.br/pt-br/imprensa/comunicados/2018/comunicado-de-descontinuacao-definitiva-de-importacao-avalox-cloridrato-de-moxifloxacino
+[S8] Ministério da Saúde: atualização TB resistente no SUS https://www.gov.br/aids/pt-br/assuntos/noticias/2026/outubro/ministerio-da-saude-atualiza-recomendacoes-para-tratamento-da-tuberculose-resistente-e-amplia-opcoes-no-sus
+[S9] OMS: atualização do Módulo 4 (2026) https://www.who.int/news/item/30-09-2026-who-updates-guidelines-on-drug-resistant-tuberculosis-and-palliative-care
+[S10] CDC: oftalmia gonocócica neonatal https://www.cdc.gov/std/treatment-guidelines/gonorrhea-neonates.htm
+[S11] CDC: infecção clamidial neonatal https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm
+FICHA 309 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 321
 ```
 
