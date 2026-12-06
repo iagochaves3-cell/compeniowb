@@ -13249,23 +13249,27 @@ FICHA 309 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 ```text
 310. Mupirocina
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Impetigo; foliculite;
-infecções cutâneas
-superficiais
-Crianças
-Mupirocina 2%: camada fina na lesão limpa/seca 2-3 vezes/dia por
-5-10 dias. Reavaliar se não houver melhora em 3-5 dias. Infecção
-extensa/sistêmica exige tratamento sistêmico. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Pomada cutânea não serve para olho, nariz ou cateter;
-formulação nasal é distinta. Evitar grande área de ferida, sobretudo em insuficiência renal, pela
-absorção de macrogol da base.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 41)
-Tratamento tópico de impetigo, foliculite e infecções bacterianas superficiais da pele.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - mupirocina (aeped.es)
-FICHA 310 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+INDICAÇÃO / POPULAÇÃO DOSE, INTERVALO E DURAÇÃO
+Infecções bacterianas cutâneas suscetíveis • crianças e adultos • via dermatológica [S1–S3]
+Bactroban (GSK, registro 1.0107.0078; bisnaga de 10 g) e Mupifol (Cristália, registro 1.0298.0619; bisnaga de 15 g): pomadas dermatológicas de 20 mg/g (2% massa/massa). As bulas incluem impetigo, foliculite e furunculose. Aplicação na área afetada até três vezes por dia, por no máximo 10 dias, de acordo com a resposta. O limite superior da bula não é duração obrigatória nem indicação para lesões extensas. Não dosar em mg/kg, mg/mL ou gotas. Reavaliar se não houver melhora em 3–5 dias ou antes se houver piora.
+Impetigo localizado • regime de diretriz, separado da bula [S4]
+A IDSA descreve duas aplicações diárias por 5 dias para impetigo quando a terapia tópica é apropriada; recomenda avaliar terapia oral para numerosas lesões, surtos ou ectima. Não aplicar o esquema do impetigo a todas as dermatoses, furúnculos ou abscessos; examinar extensão, gravidade e necessidade de drenagem ou terapia sistêmica. Não generalizar a neonatos.
+Descolonização nasal • formulação específica, não intercambiável [S5]
+Não usar no nariz as pomadas dermatológicas brasileiras aqui descritas. A bula da FDA para Bactroban nasal (mupirocina cálcica equivalente a mupirocina 20 mg/g) descreve população a partir de 12 anos no contexto de controle institucional de surtos de MRSA. A referência estrangeira não confirma registro brasileiro, não autoriza adaptação da pomada cutânea e não estabelece segurança para menores de 12 anos ou neonatos. Não há esquema intranasal operacional nesta ficha.
+MONITORIZAÇÃO E PRECAUÇÕES
+Contraindicada na hipersensibilidade à mupirocina ou aos componentes. Não usar em olho, cânulas ou no sítio de acesso venoso central. Evitar uso quando houver possibilidade de absorção de grandes quantidades de macrogol por ferida aberta, sobretudo na insuficiência renal moderada ou grave; isso não equivale a ajuste de dose por TFG. Suspender e avaliar em irritação intensa ou sensibilização. Não misturar pomadas no mesmo local sem orientação, por risco de diluição e perda de atividade. Ardor local pode ocorrer; diarreia importante/prolongada, especialmente com cólica, exige avaliação. As bulas não indicam contraindicação formal por faixa etária, o que não equivale a evidência específica para recém-nascidos ou prematuros. Gestação e lactação exigem avaliação individual. Venda sob prescrição com retenção da receita conforme as bulas brasileiras revisadas.
+CADASTRO E RASTREABILIDADE [S6]
+No recorte de dados abertos Anvisa de 04/12/2026, Mupifol 1.0298.0619 tem linha ativa, distinta do registro histórico inativo 1.0298.0429. Bactroban 1.0107.0078 aparece em linhas de situação mista; a bula documenta sua apresentação, mas o CSV não confirma atividade por embalagem nem disponibilidade comercial. Outros registros com linha ativa no recorte: Mupirocina Cristália 1.0298.0268, Prati 1.2568.0157, Instituto Biochimico 1.0063.0269, Bacrocin Medquímica 1.0917.0132, Bactroneo Brainfarma 1.5584.0342 e Dermoban Cazi 1.0715.0145. Lista cadastral, não transferência de apresentações, bula ou elegibilidade clínica.
+INDICAÇÕES DO PDF-BASE (registro histórico, p. 41)
+Tratamento tópico de impetigo, foliculite e infecções bacterianas superficiais. A faixa documental anterior de 2–3 vezes/dia por 5–10 dias não é um esquema único para todas as indicações. Sem cálculo automático ou prescrição gerada. Os 20 mg/g descrevem a composição e não a quantidade a aplicar.
+FONTES DO ESQUEMA • CONSULTA EM 06/12/2026
+[S1] GSK, Bactroban, bulas profissional e paciente aprovadas em 26/08/2025: https://br.gsk.com/media/uu5fxs5d/bactroban.pdf
+[S2] Cristália, Mupifol, bula profissional atualizada conforme bula padrão de 26/08/2025: https://www.cristalia.com.br/index.php/produto/481/bula-profissional
+[S3] Cristália, Mupifol, bula paciente atualizada conforme bula padrão de 26/08/2025: https://www.cristalia.com.br/index.php/produto/481/bula-paciente
+[S4] IDSA, diretriz de pele e partes moles, 2014, seção I (impetigo/ectima): https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
+[S5] FDA, Bactroban nasal, seções 1, 3 e 8.4, revisão 2020: https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/050703s018lbl.pdf
+[S6] Anvisa, cadastro regulatório de medicamentos, recorte de 04/12/2026: https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
+FICHA 310 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 322
 ```
 
