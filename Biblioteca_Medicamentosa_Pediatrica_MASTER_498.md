@@ -13317,40 +13317,23 @@ FDA — Narcan Nasal Spray, Drug Facts, produto dos Estados Unidos: https://www.
 
 ```text
 312. Naproxeno (Sódico)
+REVISÃO DOCUMENTAL • VIA ORAL • 06/12/2026
+APRESENTAÇÕES E UNIDADES • NÃO CONFUNDIR SAL COM BASE
+Flanax® Bayer, registro 1.7056.0047: comprimido revestido de 275 mg de naproxeno sódico contém o equivalente a 250 mg de naproxeno; o de 550 mg equivale a 500 mg de naproxeno. Equivalência do rótulo, não regra de substituição terapêutica. A bula orienta não partir nem mastigar. [S1–S3, S6]
+Naproxeno Teuto, 1.0370.0446, é naproxeno (não o sal sódico declarado no Flanax); a lista de referência distingue seus comprimidos de 250 e 500 mg. Flanax XR 660 mg é de liberação prolongada e tem outro registro; não extrapolar intervalo ou fracionamento da formulação convencional. [S3, S4]
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Artrite idiopática
-juvenil
->2 anos; off-label
-conforme bula BR
-Naproxeno BASE 5 mg/kg/dose VO 12/12 h; titular conforme
-atividade, faixa total 7-20 mg/kg/DIA, máximo 1000 mg/dia. Uso
-continuado com monitorização. [S1]
-Dor musculoesquelét
-ica/inflamatória
->2 anos; uso
-selecionado
-5-7 mg/kg/dose VO 8/8-12/12 h; respeitar total ≤20 mg/kg/dia e
-1000 mg/dia. Menor dose por menor tempo; reavaliar se dor
-persistente. [S1]
-Dismenorreia
-Adolescentes
-pós-menarca
-Esquema de analgesia por peso acima; em >12 anos, alternativa de
-dose fixa 400 mg BASE inicial, depois 200 mg 8/8-12/12 h, máximo
-600 mg/dia. Usar apenas durante dias sintomáticos. [S1]
-220 mg de sal sódico equivalem 200 mg de naproxeno base; não
-somar apresentações.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar sangramento GI, rim e PA; evitar desidratação,
-doença renal e associação com outro AINE. Dose diária depende da indicação; teto 1000 mg não
-autoriza dose sem peso.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 41)
-Analgésico e anti-inflamatório em dor musculoesquelética, dismenorreia e processos inflamatórios (uso
-adulto na bula; AIJ off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - naproxeno (aeped.es)
-FICHA 312 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Artrite idiopática juvenil (AIJ) — O PCDT MS 2026, Quadro 5, descreve naproxeno oral 10–20 mg/kg/dia, dividido em duas doses, na unidade de naproxeno, não do sal. Uso sintomático, sem efeito modificador da doença. O PCDT não recomenda monoterapia com AINE por mais de dois meses. Isso não é uma indicação pediátrica de Flanax nem autoriza fracionamento de comprimidos. A suspensão de 50 mg/mL do Quadro 5 é ibuprofeno, não naproxeno. [S5]
+Dor aguda, febre e dismenorreia — O cabeçalho da bula Flanax convencional é de uso adulto. A ressalva de orientação médica abaixo de 12 anos não estabelece um esquema em mg/kg, nem libera automaticamente quem completou 12 anos. A ficha não apresenta os antigos esquemas de AIJ, dor e dismenorreia como prescrições validadas; o texto anterior permanece no histórico. [S1, S2, S5, S6]
+MONITORIZAÇÃO E PRECAUÇÕES
+Verificar história de hipersensibilidade a AINEs, asma desencadeada por AAS/AINE, úlcera ou sangramento gastrointestinal, função renal, hidratação e uso concomitante de outros AINEs. Não transpor limites da automedicação adulta ao tratamento pediátrico de AIJ. Referência documental; nenhum cálculo ou emissão automáticos adicionados. A lista oficial confirma a condição de referência para as apresentações citadas, não disponibilidade ou vigência individual de cada embalagem. [S1–S6]
+FONTES DO ESQUEMA • CONSULTA EM 06/12/2026
+[S1] Bayer, Bulário Flanax convencional (abas paciente e profissional): https://www.bulario.bayer.com.br/cuidados-com-a-saude/flanax
+[S2] Bayer, bula do paciente VE0226CCDS7.0, cópia do documento do fabricante: https://storage.googleapis.com/retailon-publico/inteliger/bulas/Bulas_Sem_Tarja/FLANAX_170560047_paciente.pdf
+[S3] Anvisa, Lista A de medicamentos de referência: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-de-referencia/arquivos/lista-a-incluidos-05022025.pdf
+[S4] Bayer, Bulário Flanax XR: https://www.bulario.bayer.com.br/cuidados-com-a-saude/flanax-xr
+[S5] Ministério da Saúde, PCDT AIJ 2026, classe de AINEs e Quadro 5: https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-idiopatica-juvenil/view
+[S6] Bayer, bula profissional VE0226CCDS7.0, cópia do documento do fabricante: https://storage.googleapis.com/retailon-publico/inteliger/bulas/Bulas_Sem_Tarja/FLANAX_170560047_profissional.pdf
+FICHA 312 / 498 • REVISÃO DOCUMENTAL • 06/12/2026
 324
 ```
 
