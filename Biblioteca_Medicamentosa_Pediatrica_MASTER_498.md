@@ -13017,39 +13017,30 @@ FICHA 302 / 498 • CONSULTA DOCUMENTAL • 06/12/2026 UTC
 ```text
 303. Milrinona
 ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Insuficiência
-cardíaca grave/baixo
-débito
-pós-operatório
-Crianças em UTI
-Milrinona EV contínua 0,25-0,75 mcg/kg/MIN; usual iniciar 0,5 e
-titular 0,25 conforme hemodinâmica. IWK admite teto 1 mcg/kg/min
-em casos selecionados. Sem bolus se hipotensão/instabilidade; usar
-pelo menor período necessário. [S1]
-Prevenção/tratamen
-to de baixo débito
-após cirurgia
-cardíaca - esquema
-estudado
-Crianças selecionadas
-Carga 75 mcg/kg EV em 60 MINUTOS, seguida 0,75 mcg/kg/min por
-35 h; alternativa carga 50-75 mcg/kg em 30-60 min e infusão
-0,25-0,75 mcg/kg/min. Manutenção dessa alternativa por até 35 h,
-conforme resposta. [S3]
-Errata de fonte secundária: não administrar carga em 30-60
-segundos. Decidir carga conforme PA/volemia.
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar ECG, PA, perfusão, diurese e plaquetas. Depuração
-renal: reduzir/titular na insuficiência renal; risco de acúmulo e hipotensão. Não é dose em mg/kg/min.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 40)
-Tratamento inotrópico e vasodilatador (inodilatador) de curto prazo na insuficiência cardíaca grave e baixo
-débito pós-cirurgia cardíaca.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] IWK - milrinone (dir.iwk.nshealth.ca)
-[S2] AEP/Pediamécum - milrinona (aeped.es)
-[S3] SmPC - milrinona, atualização 2023 (medicines.org.uk)
-FICHA 303 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+Tratamento hospitalar intravenoso de curto prazo da insuficiência cardíaca congestiva grave, inclusive baixo débito após cirurgia cardíaca: a bula profissional da Farma Vision (1.7465.0017) traz ataque de 50–75 mcg/kg em 30–60 minutos e manutenção de 0,25–0,75 mcg/kg/min em infusão contínua por até 35 horas. A bula do paciente do Primacor (1.8326.0321) descreve os mesmos intervalos e duração. São referências documentais do produto e contexto indicados, não comandos para iniciar, titular ou preparar. Não usar a tabela de ataque, manutenção ou ajuste renal do adulto em crianças. Não converter minutos em segundos, nem mcg/kg/min em mg/kg/min como se fossem iguais. [S1–S3]
+Prevenção de síndrome de baixo débito após correção de cardiopatia congênita: PRIMACORP avaliou pacientes selecionados em ambiente monitorado. O estudo não transforma todo choque, todo pós-operatório ou hipertensão pulmonar neonatal em indicação de rotina. Estudos farmacocinéticos em crianças, neonatos e prematuros descrevem variação com idade, função renal e recuperação da circulação extracorpórea; não estabelecem tabela universal ou indicação para todo recém-nascido. [S6–S8]
+APRESENTAÇÕES E SITUAÇÃO REGULATÓRIA
+Na extração Anvisa de 04/12/2026, há linhas ativas para Primacor 1.8326.0321, Farma Vision 1.7465.0017 e lactato de milrinona Newcom 1.1011.0006 (processo 25351.232735/2025-16). A RE 858/2026 registra a transferência e identifica quatro embalagens do injetável EV de 1 mg/mL em ampolas de 10 mL. A consulta direta por processo não respondeu aos pedidos deste ciclo; registro ativo no recorte não confirma estoque nem bula profissional atual de cada apresentação. A VP e VPS da Farma Vision identificam frasco-ampola de 10 mL, solução EV nominal de 1 mg/mL; a VPS do Primacor e o par VP/VPS do registro 1.1011.0006 não foram recuperados em PDF nesta revisão. Não transferir informações entre registros. [S1–S3, S9–S11]
+O registro Fresenius Kabi 1.0041.0234 consta inativo no recorte e aparece no ato sobre cancelamento por transferência de titularidade (RE 1.620/2026), embora o fabricante ainda hospede VP/VPS. Manter como documentação, não como opção comercial ativa. As bulas recuperadas de Primacor (VP) e Fresenius trazem uma equivalência de 0,699 mg de base por 1 mg de lactato ou quantidade nominal na forma de lactato, enquanto a documentação Farma Vision declara 1 mg de milrinona na forma de lactato sem esse fator na composição. Não aplicar automaticamente o fator 0,699 à Farma Vision, nem inferir equivalência operacional entre rótulos. Confirmar a base de expressão, o produto e o rótulo real com a farmácia antes de qualquer preparo. [S1–S5, S9, S12]
+MONITORIZAÇÃO E PRECAUÇÕES
+Acompanhar ECG, pressão arterial, perfusão, balanço/diurese, função renal, eletrólitos e plaquetas. Hipotensão e arritmia exigem reavaliação da infusão. As bulas de Farma Vision e Primacor não recomendam uso em crianças com insuficiência renal; não aplicar a elas a tabela adulta de depuração nem substituir a advertência por uma redução genérica de taxa. Em neonatos, especialmente prematuros, considerar ducto arterial patente, trombocitopenia e risco de hemorragia intraventricular. [S1–S3, S7–S8]
+Não administrar furosemida ou bumetanida na mesma linha e não diluir em bicarbonato de sódio nas apresentações documentadas. As respectivas bulas citam glicose 5% e NaCl 0,45% ou 0,9%; não inferir compatibilidade em Y com outros fármacos. Concentração do estoque e concentração final são campos distintos. Não converter dose em mL/h sem conferência da concentração final e da base de expressão, nem confundir duração do tratamento com prazo de uso da solução preparada. Sem cálculo automático ou prescrição nesta ficha. [S1–S5]
+INDICAÇÕES DO PDF-BASE (registro documental, p. 315)
+Inodilatador de curto prazo na insuficiência cardíaca grave e baixo débito pós-cirurgia cardíaca. A instrução antiga de titulação genérica e a recomendação indiscriminada de redução renal não são preservadas como regra operativa.
+FONTES DO ESQUEMA • CONSULTA EM 06/12/2026
+[S1] Farma Vision, bula profissional brasileira, cópia do documento do detentor, §§ 1, 4–8: https://www.bulasderemedios.com.br/bula/174650017-profissional.pdf
+[S2] Farma Vision, bula do paciente, cópia do documento do detentor: https://www.bulasderemedios.com.br/bula/174650017-paciente.pdf
+[S3] Sanofi Medley, Primacor, bula do paciente aprovada em 14/08/2025, cópia do documento do detentor: https://bula-anvisa.s3.sa-east-1.amazonaws.com/183260321_paciente.pdf
+[S4] Fresenius Kabi, bula profissional do registro 1.0041.0234, documentação histórica: https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Lactato%20de%20Milrinona%20-%20Bula%20Profissonal%20da%20Sa%C3%BAde.pdf.coredownload.inline.pdf
+[S5] Fresenius Kabi, bula do paciente do mesmo registro: https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Lactato%20de%20Milrinona%20-%20Bula%20Paciente.pdf.coredownload.inline.pdf
+[S6] Hoffman e cols., PRIMACORP, Circulation 2003: https://pubmed.ncbi.nlm.nih.gov/12600913/
+[S7] Hornik e cols., farmacocinética populacional pediátrica: https://pubmed.ncbi.nlm.nih.gov/31317556/
+[S8] Farmacocinética entre prematuros e adolescentes, PMID 38613610: https://pubmed.ncbi.nlm.nih.gov/38613610/
+[S9] Anvisa, extração regulatória oficial: https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV
+[S10] Anvisa, consulta de registro: https://www.gov.br/anvisa/pt-br/sistemas/consulta-a-registro-de-medicamentos
+[S11] Anvisa, RE 858 de 05/03/2026, transferência e apresentações Newcom: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8499&cod_modulo=293&link=S&numeroAto=00000858&orgao=RE%2FGGMED%2FANVISA%2FMS&seqAto=000&tipo=RES&valorAno=2026
+[S12] Anvisa, RE 1.620 de 17/04/2026, cancelamento por transferência do registro Fresenius: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9451&cod_modulo=134&link=S&numeroAto=00001620&orgao=RE%2FGGMED%2FANVISA%2FMS&seqAto=000&tipo=RES&valorAno=2026
+FICHA 303 / 498 • REFERÊNCIAS CLICÁVEIS • 06/12/2026
 315
 ```
 
