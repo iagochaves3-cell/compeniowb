@@ -12919,55 +12919,32 @@ FICHA 300 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 05/12/2026
 
 ```text
 301. Midazolam
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Sedação
-pré-procedimento
-Crianças/adolescentes
-VO 0,25-0,75 mg/kg dose única (máximo 20 mg)20-30 min antes; IN
-0,2-0,5 mg/kg (máximo 10 mg,5 mg/narina ) 10-20 min antes; IM
-0,1-0,15 mg/kg (máximo 10 mg)30-60 min antes. EV 6 meses-5 anos
-0,05-0,1 mg/kg, titular lentamente até total 0,6 mg/kg ou 6 mg; 6-12
-anos 0,025-0,05 mg/kg, até 0,4 mg/kg ou 10 mg; ≥12 anos 0,5-2,5
-mg, até 10 mg total. [S1, S2]
-Sedação contínua
-em UTI/ventilação
-mecânica
->1 mês; RN exigem
-esquema específico
-EV carga 0,05-0,1 mg/kg, seguida 0,05-0,1 mg/kg/HORA; titular em
-incrementos 0,05-0,1 mg/kg/h, faixa usual 0,05-0,5 mg/kg/h.
-Reavaliar diariamente; retirar gradualmente após exposição
-prolongada. [S1]
-Crise convulsiva
-prolongada
-Crianças; resgate
-IN/bucal 0,2-0,3 mg/kg, máximo 10 mg; alternativa bucal por idade:
-3 meses-<1 ano 2,5 mg; 1-<5 anos 5 mg; 5-<10 anos 7,5 mg; ≥10
-anos 10 mg. Dose única de resgate; contar benzodiazepínicos
-prévios e reavaliar em 5 min. [S2]
-3-6 meses: apenas ambiente hospitalar; não repetir
-indefinidamente.
-Indução anestésica
-Pediatria
-RESTRIÇÃO / CONTEXTO
-ESPECÍFICO
-Indução requer plano anestésico individual. A bula relata indução
-inconsistente mesmo em estudo pediátrico com 0,6 mg/kg EV após
-opioide; não recomenda usar esse número como dose de indução.
-Não há regime pediátrico universal respaldado nesta fonte. [S3]
-MONITORIZAÇÃO E PRECAUÇÕES Monitorar ventilação/capnografia, PA e sedação; suporte de via
-aérea disponível. Opioides aumentam depressão respiratória. Evitar bolus em prematuro; acúmulo de
-metabólitos na disfunção renal.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 40)
-Sedação pré-procedimento, indução anestésica, sedação contínua em UTI; crises convulsivas prolongadas
-(vias intranasal e bucal, off-label).
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] IWK - midazolam (dir.iwk.nshealth.ca)
-[S2] AEP/Pediamécum - midazolam (aeped.es)
-[S3] DailyMed - midazolam injetável (dailymed.nlm.nih.gov)
-FICHA 301 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+APRESENTAÇÕES BRASILEIRAS E USO POR CONTEXTO
+Dormire® Cristália (1.0298.0143): solução oral 2 mg/mL de midazolam, equivalente a 2,2239 mg/mL de cloridrato no rótulo. Não é xarope de 5 mg/mL nem produto oromucoso de resgate. A bula prevê sedação ou pré-medicação em adultos e crianças acima de 6 meses, em ambiente com monitorização e capacidade de resgate de via aérea. Não extrapolar a exatamente 6 meses ou a uso domiciliar. [S1–S2]
+Dormire® injetável: 1 mg/mL em ampola de 5 mL (5 mg); 5 mg/mL em ampolas de 3 mL (15 mg) e 10 mL (50 mg). As concentrações nominais são expressas em midazolam, não na massa do cloridrato. A bula inclui IV, IM e retal em contextos próprios; não equivale a autorização intranasal ou bucal. Comprimido de maleato: 15 mg equivalentes de midazolam, via oral, uso adulto; não transportar a posologia do comprimido para a solução oral pediátrica. [S3–S4]
+Midazolam Teuto (1.0370.0636): bulas próprias de ampolas de 1 e 5 mg/mL. Não transportar instrução de preparo, prazo ou equivalência de componente de um produto para outro. O cadastro aberto Anvisa de 04/12/2026 contém linhas ativas desse registro e linhas ativas e inativas para Dormire; status agregado não garante situação individual da apresentação, lote ou estoque. [S5–S7]
+SEDAÇÃO DE PROCEDIMENTO ≠ INFUSÃO DE UTI ≠ RESGATE CONVULSIVO
+MONITORIZAÇÃO E PRECAUÇÕES
+Para procedimento pediátrico, separar pré-medicação de sedação IV titulada. Avaliar via aérea e comorbidades; vigiar ventilação, oxigenação e hemodinâmica durante procedimento e recuperação. Capnografia conforme profundidade da sedação, diretriz e protocolo; equipe treinada e meios de ventilação/resgate devem estar prontos. Opioides e outros depressores aumentam o risco de apneia, hipotensão e deterioração cardiorrespiratória. Midazolam não fornece analgesia. A bula brasileira consultada não indica indução anestésica em crianças. [S3,S5,S8]
+Na UTI, distinguir criança intubada e ventilada, recém-nascido a termo, prematuro e lactente pequeno. A posologia de sedação IV em UTI da bula não autoriza dose de ataque neonatal; o corte de 32 semanas é próprio do trecho neonatal e não é uma regra genérica para qualquer lactente. Nesse trecho, para RN e crianças com menos de 15 kg a bula desaconselha soluções acima de 1 mg/mL. Isso não é instrução para infusão universal: registrar concentração final, via, contexto ventilatório e alvo da sedação. Administração IV rápida aumenta risco; observar acúmulo, especialmente na disfunção renal, e rever exposição prolongada sem suspensão abrupta. [S3,S5]
+Crise convulsiva: o protocolo SAMU 192 descreve a via intranasal em contexto de emergência pediátrica; não tem o mesmo escopo que a bula do injetável nem substitui protocolo local. O Buccolam tem formulação oromucosa própria na União Europeia; seus esquemas por idade, inclusive a restrição hospitalar entre 3 e 6 meses, não são transponíveis a ampolas brasileiras ou à solução oral. Não presumir registro brasileiro, intercambialidade entre vias, repetição de resgate ou teto universal. [S9–S10]
+CONFERÊNCIA DIMENSIONAL E LIMITE DE USO
+Para conferência de rótulo, 5 mL × 1 mg/mL = 5 mg; 3 mL × 5 mg/mL = 15 mg; 10 mL × 5 mg/mL = 50 mg; inversão massa ÷ volume recupera a concentração nominal. Não usar essas massas como doses. Para auditar unidades, 1 mcg/kg/min = 0,06 mg/kg/h. A velocidade depende da concentração final confirmada, não da ampola. Os regimes numéricos históricos ficam no backup versionado e não são apresentados como prescrição vigente. Sem cálculo automático, dose gerada ou preparo universal nesta ficha.
+INDICAÇÕES DO PDF-BASE (registro histórico, p. 40)
+Sedação de procedimento e UTI, indução e resgate convulsivo constavam do índice histórico. Os limites por população, produto e via foram revistos acima. Sem cálculo automático.
+
+FONTES DO ESQUEMA • CONSULTA EM 05/12/2026 (BRT)
+[S1] Cristália, Dormire solução oral, bula profissional: https://www.cristalia.com.br/produto/257/bula-profissional
+[S2] Cristália, Dormire solução oral, bula do paciente: https://www.cristalia.com.br/produto/257/bula-paciente
+[S3] Cristália, Dormire injetável, bula profissional: https://cristalia.com.br/produto/334/bula-profissional
+[S4] Cristália, Dormire injetável, bula do paciente: https://cristalia.com.br/produto/334/bula-paciente
+[S5] Teuto, Midazolam, bula profissional: https://teutodigital.com.br/wp-content/uploads/2023/10/Midazolam-VPS-406650-12.pdf
+[S6] Teuto, Midazolam, bula do paciente: https://teutodigital.com.br/wp-content/uploads/2023/10/midazolam-hosp-1.pdf
+[S7] ANVISA, cadastro aberto de medicamentos: https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV
+[S8] AAP/AAPD, diretriz de sedação pediátrica: https://doi.org/10.1542/peds.2019-1000
+[S9] Ministério da Saúde, SAMU 192 – APed22: https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_suporte_avancado_vida.pdf#page=465
+[S10] EMA, informação regulatória europeia do Buccolam: https://www.ema.europa.eu/en/documents/product-information/buccolam-epar-product-information_en.pdf
+FICHA 301 / 498 • REVISÃO DOCUMENTAL
 313
 ```
 
