@@ -12886,32 +12886,29 @@ FICHA 299 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 05/12/2026
 
 ```text
 300. Miconazol
-ESQUEMAS POR INDICAÇÃO • POPULAÇÃO PEDIÁTRICA
-INDICAÇÃO / POPULAÇÃO
-DOSE, INTERVALO E DURAÇÃO
-Candidíase oral
-≥6 meses segundo
-original; deglutição
-adequada
-Gel oral 20 mg/g: 6-23 meses 25 mg por aplicação,4 vezes/dia após
-refeições; ≥2 anos 50 mg por aplicação,4 vezes/dia. Dividir em
-pequenas porções na mucosa afetada; continuar ≥7 dias após
-resolução. [S1]
-Dermatomicoses/can
-didíase cutânea
-superficial
-Crianças
-Creme dermatológico: camada fina 1 vez/dia por 2-4 semanas;
-infecção mais intensa pode exigir 12/12 h. Pó: 1 aplicação/dia em
-área propensa à maceração. Reavaliar se persistente. [S1]
-MONITORIZAÇÃO E PRECAUÇÕES Não colocar gel na garganta ou mamilo para lactente: risco de
-asfixia. Interação importante com varfarina mesmo por gel oral; formulação cutânea não deve ser
-ingerida. Não usar gel se deglutição imatura.
-INDICAÇÕES DO PDF-BASE (registro documental, p. 39)
-Tratamento da candidíase oral (gel a partir de 6 meses); dermatofitoses superficiais e candidíase cutânea.
-FONTES DO ESQUEMA • CONSULTA EM 13/09/2026
-[S1] AEP/Pediamécum - miconazol (aeped.es)
-FICHA 300 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
+ALERTA REGULATÓRIO BRASIL — GEL ORAL
+A RE Anvisa nº 4.251, de 28/10/2026, publicada em 03/11/2026, cancelou a pedido o registro 1.5721.1207 do Daktarin Gel Oral (Kenvue, expediente 1125699/26-4). O cadastro oficial consultado em 04/12/2026 indica tanto este registro como o histórico 1.1236.3402 como inativos. Isto não é recolhimento de lote nem cancelamento de todas as formulações de miconazol. A presença de bula histórica ou preço na CMED não comprova vigência. [S1, S2]
+
+FORMULAÇÕES E VIAS — NÃO INTERCAMBIÁVEIS
+Gel oral histórico para mucosa bucal: miconazol 20 mg/g, isto é, por grama de gel; não usar como 20 mg/mL nem converter as medidas volumétricas da bula em mg sem equivalência documentada para o produto e o dosador. Não confundir a concentração descrita em um estudo citado pela bula com a unidade da apresentação. O creme e o pó dermatológicos de nitrato de miconazol 20 mg/g destinam-se à pele; não aplicar na boca. Creme vaginal e associações são apresentações distintas e não substituem o gel oral. [S3–S6]
+
+CANDIDÍASE BUCOFARÍNGEA — BULA HISTÓRICA, NÃO OPERACIONAL
+A bula do gel registrava risco de obstrução da via aérea abaixo de 6 meses ou com deglutição ainda imatura. Também usa expressões diferentes para os pontos de corte: cabeçalho acima de 6 meses, contraindicação abaixo de 6 meses e seção de posologia com faixas que se sobrepõem aos 24 meses. Não normalizar silenciosamente limites de idade. A aplicação descrita é em pequenas porções na mucosa afetada, nunca no fundo da garganta nem no mamilo para administrar ao lactente. A bula profissional inclui varfarina nas contraindicações e interações; não apresentar a combinação como liberada com simples monitorização. [S3, S4]
+
+DERMATOMICOSES E CANDIDÍASE CUTÂNEA
+Conferir a formulação, a via e a situação do produto escolhido. Para creme/pó de nitrato de miconazol, a IN 106/2021 traz referências de rotulagem simplificada; a bula dermatológica Prati-Donaduzzi descreve duas aplicações diárias. Não manter a regra genérica anterior de uma aplicação diária para todas as apresentações, nem inferir dose em mg ou duração fixa pelo peso. A referência documental não comprova a vigência individual de cada produto. [S5, S6]
+
+INDICAÇÕES DO PDF-BASE (p. 39, HISTÓRICO)
+Candidíase oral e micoses cutâneas. A menção ao gel oral e os esquemas históricos não são opções ativas de prescrição nesta ficha. Sem cálculo automático.
+
+FONTES DO ESQUEMA • REVISÃO 05/12/2026 (BRT)
+[S1] Anvisa — RE 4.251/2026, anexo Kenvue: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8499&cod_modulo=293&link=S&numeroAto=00004251&orgao=RE%2FGGMED%2FANVISA%2FMS&seqAto=000&tipo=RES&valorAno=2026
+[S2] Anvisa — dados abertos de medicamentos, extração 04/12/2026: https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV
+[S3] Daktarin Gel Oral — bula profissional brasileira histórica, itens 4–6 e 8: https://assets.jnjlabels.com/innovativemedicine/latam/brasil/daktarin-gel-oral-pub-vps.pdf
+[S4] Daktarin Gel Oral — bula do paciente brasileira histórica: https://assets.jnjlabels.com/innovativemedicine/latam/brasil/daktarin-gel-oral-pub-vp.pdf
+[S5] Anvisa — IN 106/2021, rotulagem simplificada para creme e pó dermatológicos: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=detalharAto&cod_menu=9451&cod_modulo=134&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00000106&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2021
+[S6] Prati-Donaduzzi — bula do nitrato de miconazol creme dermatológico, composição e posologia: https://www.pratidonaduzzi.com.br/produtos/genericos?file=bula_medicamento&id=4778&task=download
+FICHA 300 / 498 • REFERÊNCIAS CLICÁVEIS • REV. 05/12/2026
 312
 ```
 
