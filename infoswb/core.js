@@ -3,7 +3,14 @@
 const normalize=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function titleHash(s){let h=2166136261;for(const c of normalize(s)){h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;}return h.toString(16).padStart(8,'0');}
-function collect(md,re,kind){const rows=[];let m;while((m=re.exec(md)))rows.push({number:Number(m[1]),title:m[2].trim(),start:re.lastIndex,head:m.index});return rows.map((x,i)=>({id:kind+'-'+titleHash(x.title),number:x.number,title:x.title,kind,body:md.slice(x.start,i+1<rows.length?rows[i+1].head:md.length).trim()}));}
+// Preserve existing links and favorites when the three source headings are restored.
+const restoredDrugIds = new Map([[160,['61cd962a','f95f2a12']],[357,['70d92c9c','1ecc999d']],[492,['ecadabbc','2ff3bf80']]]);
+function recordId(kind, row) {
+  const hash = titleHash(row.title);
+  const restored = kind === 'medicamento' ? restoredDrugIds.get(row.number) : undefined;
+  return kind + '-' + (restored?.[0] === hash ? restored[1] : hash);
+}
+function collect(md,re,kind){const rows=[];let m;while((m=re.exec(md)))rows.push({number:Number(m[1]),title:m[2].trim(),start:re.lastIndex,head:m.index});return rows.map((x,i)=>({id:recordId(kind,x),number:x.number,title:x.title,kind,body:md.slice(x.start,i+1<rows.length?rows[i+1].head:md.length).trim()}));}
 function parseTopics(md){return collect(String(md),/^##\s+(\d+)\.\s+([^\r\n]+)$/gm,'clinica');}
 function parseDrugs(md){return collect(String(md),/^##\s+Ficha\s+(\d+):\s+(.+?)(?:\s+—\s+página\s+\d+)?\s*$/gm,'medicamento');}
 function sections(body){const lines=String(body).split(/\r?\n/);let out=[],title='Visão geral',buf=[],fenced=false;function flush(){if(buf.join('\n').trim())out.push({title,body:buf.join('\n').trim()});buf=[];}for(const line of lines){if(/^```/.test(line))fenced=!fenced;const m=!fenced&&(line.match(/^#{3,5}\s+(.+)$/)||line.match(/^\*\*([^*\n]{2,100})\*\*[ \t]*(.*)$/));if(m){flush();title=m[1].trim().replace(/[.:\s]+$/,'');if(m[2])buf.push(m[2]);}else buf.push(line);}flush();return out.length?out:[{title:'Documento',body:String(body)}];}

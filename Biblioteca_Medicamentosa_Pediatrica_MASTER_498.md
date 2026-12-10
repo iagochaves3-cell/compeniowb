@@ -7641,7 +7641,7 @@ FICHA 159 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ---
 
-## Ficha 160: Diclofenaco (Potássico / Sódico / — página 172
+## Ficha 160: Diclofenaco (Potássico / Sódico / Resinato) — página 172
 
 ```text
 160. Diclofenaco (Potássico / Sódico /
@@ -15498,7 +15498,7 @@ FICHA 356 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ---
 
-## Ficha 357: Polimixina B + Neomicina + Fluocinolona — página 369
+## Ficha 357: Polimixina B + Neomicina + Fluocinolona + Lidocaína — página 369
 
 ```text
 357. Polimixina B + Neomicina + Fluocinolona
@@ -22016,7 +22016,7 @@ FICHA 491 / 498 • REFERÊNCIAS CLICÁVEIS • 13/09/2026
 
 ---
 
-## Ficha 492: Imunoglobulina Humana — página 504
+## Ficha 492: Imunoglobulina Humana Antivaricela-Zóster (VZIG) — página 504
 
 ```text
 492. Imunoglobulina Humana
